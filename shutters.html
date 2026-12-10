@@ -1,0 +1,2415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shutters | ONYX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600&family=Libre+Baskerville:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-raised: #f4f3f1;
+      --bg-showroom: #f4f3f1;
+      --bg-closing: #f4f3f1;
+      --bg-hero-fallback: #e8e6e3;
+      --bg-custom-fallback: #f4f3f1;
+      --bg-photo-fallback: #e8e6e3;
+
+      --ink-primary: #231c16;
+      --ink-white: #000000;
+      --ink-dark: #231c16;
+      --ink-muted: #54483e;
+      --ink-tab-inactive: #5f5247;
+      --ink-tab-active: #33291f;
+      --ink-showroom: #33291f;
+      --ink-legal: #5f5247;
+
+      --rule-main: #d6d3cf;
+      --rule-custom: #e6e4e1;
+      --rule-active: #5f5247;
+
+      --btn-bg: transparent;
+      --btn-arrow: #231c16;
+
+      --accent: #e3672d;
+      --accent-hover: #7f320b;
+
+      --text-label: 14px;
+      --text-body: 18px;
+      --text-card-title: 30px;
+
+      --gutter: 40px;
+      --font-sans: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif: 'Libre Baskerville', Georgia, serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--ink-primary);
+      overflow-x: hidden;
+      line-height: 1.25;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0;
+    }
+
+    /* Container */
+    .container {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding-left: var(--gutter);
+      padding-right: var(--gutter);
+    }
+
+    /* Arrow Icon */
+    .arrow-icon {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      color: var(--btn-arrow);
+      transition: transform 180ms ease-out;
+    }
+
+    /* Black Arrow Button */
+    .btn-arrow {
+      display: inline-flex;
+      align-items: center;
+      background-color: var(--btn-bg);
+      border: 1px solid var(--rule-main);
+      padding: 12px 22px;
+      min-height: 52px;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--btn-arrow);
+      transition: border-color 180ms ease, background-color 120ms ease;
+    }
+
+    .btn-arrow .arrow-icon {
+      margin-left: 10px;
+    }
+
+    .btn-arrow:hover {
+      border-color: var(--rule-active);
+    }
+
+    .btn-arrow:hover .arrow-icon {
+      transform: translateX(4px);
+    }
+
+    .btn-arrow:active {
+      background-color: var(--ink-dark);
+    }
+
+    /* Header */
+    .site-header {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px var(--gutter);
+    }
+
+    .header-rule {
+      position: absolute;
+      left: var(--gutter);
+      right: var(--gutter);
+      bottom: 0;
+      height: 1px;
+      background-color: var(--rule-main);
+      transform-origin: left center;
+      transform: scaleX(0);
+      animation: drawRule 600ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .wordmark {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 34px;
+      letter-spacing: -2px;
+      color: var(--ink-primary);
+      line-height: 1;
+      user-select: none;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      margin-left: 48px;
+      gap: 28px;
+    }
+
+    .main-nav a {
+      font-size: var(--text-label);
+      line-height: 20px;
+      color: var(--ink-muted);
+      font-size: 16px;
+      transition: color 150ms ease;
+    }
+
+    .main-nav a:hover {
+      color: var(--ink-primary);
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .sign-in-link {
+      font-size: 16px;
+      line-height: 20px;
+      color: var(--ink-muted);
+      transition: color 150ms ease;
+    }
+
+    .sign-in-link:hover {
+      color: var(--ink-primary);
+    }
+
+    .btn-header-partner {
+      background-color: var(--accent-text);
+      color: var(--bg-page);
+      font-size: var(--text-label);
+      line-height: 20px;
+      font-weight: 400;
+      padding: 10px 16px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 150ms ease;
+    }
+
+    .btn-header-partner:hover {
+      opacity: 0.9;
+    }
+
+    .mobile-menu-toggle {
+      display: none;
+      font-size: var(--text-label);
+      line-height: 20px;
+      color: var(--ink-primary);
+      padding: 8px 0;
+    }
+
+
+    /* Menu icon: three lines that turn into an X when the menu is open */
+    .mobile-menu-toggle .menu-icon { display: block; stroke: currentColor; stroke-width: 2; stroke-linecap: round; fill: none; overflow: visible; }
+    .mobile-menu-toggle .menu-icon path { transition: transform 200ms ease, opacity 150ms ease; transform-box: fill-box; transform-origin: center; }
+    .mobile-menu-toggle[aria-expanded="true"] .menu-icon__top { transform: translateY(5px) rotate(45deg); }
+    .mobile-menu-toggle[aria-expanded="true"] .menu-icon__mid { opacity: 0; }
+    .mobile-menu-toggle[aria-expanded="true"] .menu-icon__bot { transform: translateY(-5px) rotate(-45deg); }
+    @media (prefers-reduced-motion: reduce) { .mobile-menu-toggle .menu-icon path { transition: none; } }
+
+    /* Shared */
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    section[id] { scroll-margin-top: 16px; }
+
+    .btn-primary { background-color: var(--accent-text); border-color: var(--accent-text); color: var(--bg-page); }
+    .btn-primary .arrow-icon { color: var(--bg-page); }
+    .btn-primary:hover { background-color: var(--accent-hover); border-color: var(--accent-hover); }
+    .btn-primary:active { background-color: var(--accent-text); }
+
+    .media { position: relative; overflow: hidden; background-color: var(--bg-photo-fallback); }
+
+    .standin-tag {
+      position: absolute; top: 12px; right: 12px; z-index: 2;
+      background: var(--bg-closing); color: var(--ink-primary);
+      border: 1px dashed var(--accent);
+      font-size: var(--text-label); line-height: 20px; padding: 4px 10px;
+    }
+
+    .photo-needed {
+      width: 100%; height: 100%; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 8px; padding: 24px; text-align: center;
+      border: 2px dashed var(--rule-main); font-size: var(--text-body); line-height: 26px; color: var(--ink-muted);
+    }
+    .photo-needed strong { color: var(--accent); }
+
+    /* Hero */
+    .hero { padding-top: 56px; }
+    .hero-top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: end; }
+    .hero-headline { font-size: 80px; line-height: 82px; font-weight: 300; letter-spacing: -1.6px; }
+    .hero-headline em { font-style: normal; color: var(--accent); }
+    .hero-sub { font-size: 20px; line-height: 30px; color: var(--ink-muted); }
+    .hero-cta-wrap { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+    .hero-gallery {
+      margin-top: 40px; display: grid; gap: 12px;
+      grid-template-columns: 1.9fr 1fr; grid-template-rows: 290px 290px;
+    }
+    .hero-tile { display: block; }
+    .hero-tile--main { grid-row: span 2; }
+    .hero-tile img { animation: heroSettle 1600ms cubic-bezier(0.22, 1, 0.36, 1) both; transition: transform 500ms ease; }
+    .hero-tile:hover img { transform: scale(1.03); }
+    .hero-tile-label {
+      position: absolute; left: 0; bottom: 0; z-index: 2; display: flex; align-items: center; gap: 12px;
+      background: var(--bg-page); padding: 14px 20px; font-size: 22px; line-height: 28px;
+    }
+
+    /* Partner Statement */
+    .partner-statement {
+      padding-top: 96px;
+      padding-bottom: 84px;
+    }
+
+    .partner-statement-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 64px;
+      align-items: end;
+    }
+
+    .partner-statement-inner {
+      max-width: 620px;
+      min-width: 0;
+    }
+
+    .section-headline {
+      font-size: 56px;
+      line-height: 58px;
+      font-weight: 300;
+      letter-spacing: -1.6px;
+      color: var(--ink-primary);
+    }
+
+    .partner-statement-sub {
+      margin-top: 24px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    .partner-statement .btn-arrow {
+      margin-top: 28px;
+    }
+
+    /* Ethos Pillars (Authorized Dealers + Family-Owned) */
+    .ethos-stack {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--rule-main);
+    }
+
+    .ethos-item {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--rule-custom);
+    }
+
+    .ethos-label {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-active);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .ethos-index {
+      font-size: var(--text-label);
+      line-height: 20px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0;
+    }
+
+    .ethos-copy {
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+      max-width: 460px;
+    }
+
+    /* Stats Band */
+    .stats-section {
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+
+    .stats-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--rule-main);
+      padding-bottom: 18px;
+      margin-bottom: 0;
+    }
+
+    .stats-kicker {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-active);
+    }
+
+    .stats-note {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-inactive);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border-left: 1px solid var(--rule-custom);
+    }
+
+    .stat-cell {
+      padding: 36px 28px 34px;
+      border-right: 1px solid var(--rule-custom);
+      border-bottom: 1px solid var(--rule-custom);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 176px;
+      transition: background-color 180ms ease;
+    }
+
+    .stat-cell:hover {
+      background-color: var(--bg-raised);
+    }
+
+    .stat-value {
+      font-size: 56px;
+      line-height: 58px;
+      font-weight: 300;
+      letter-spacing: -1.6px;
+      color: var(--ink-primary);
+    }
+
+    .stat-label {
+      margin-top: 20px;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-muted);
+      max-width: 220px;
+    }
+
+    /* Shared text styles */
+    .lead-text { font-size: var(--text-body); line-height: 28px; color: var(--ink-muted); }
+    .card-title { font-size: var(--text-card-title); line-height: 36px; font-weight: 300; }
+
+    /* Showroom Band */
+    .showroom-band { display: grid; grid-template-columns: 1.5fr 1fr; background: var(--bg-showroom); }
+    .showroom-band .media { min-height: 600px; }
+    .showroom-band .media img { position: absolute; inset: 0; }
+    .showroom-content { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 28px; padding: 56px var(--gutter); }
+    .showroom-text { font-size: var(--text-body); line-height: 28px; color: var(--ink-primary); }
+
+    /* Why Onyx Section */
+    .why-section { padding-top: 110px; padding-bottom: 40px; }
+    .why-grid { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px 24px; }
+    .why-photo { height: 340px; margin-bottom: 24px; }
+    .why-col-title { font-size: var(--text-card-title); line-height: 36px; font-weight: 300; margin-bottom: 12px; }
+    .why-col-copy { font-size: var(--text-body); line-height: 28px; color: var(--ink-muted); max-width: 560px; }
+
+    /* Editorial / SEO Articles Section */
+    .insights-section {
+      padding-top: 110px;
+      padding-bottom: 100px;
+      border-top: 1px solid var(--rule-custom);
+    }
+
+    .insights-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 52px;
+    }
+
+    .insights-sub {
+      max-width: 420px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    .insights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .article-card {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--rule-main);
+      padding-top: 24px;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-inactive);
+      margin-bottom: 18px;
+    }
+
+    .article-photo {
+      height: 280px;
+      background-color: var(--bg-photo-fallback);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .article-photo.is-visible {
+      clip-path: inset(0 0 0 0);
+    }
+
+    .article-photo img {
+      transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .article-card:hover .article-photo img {
+      transform: scale(1.03);
+    }
+
+    .article-title {
+      font-size: 26px;
+      line-height: 30px;
+      font-weight: 300;
+      letter-spacing: -0.6px;
+      color: var(--ink-primary);
+      margin-bottom: 14px;
+    }
+
+    .article-excerpt {
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .article-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-tab-active);
+      padding-top: 14px;
+      border-top: 1px solid var(--rule-custom);
+      transition: color 150ms ease;
+    }
+
+    .article-link:hover {
+      color: var(--ink-primary);
+    }
+
+    .article-link:hover .arrow-icon {
+      transform: translateX(4px);
+    }
+
+    /* FAQ Section */
+    .faq-answer a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+    .faq-todo { display: block; margin-top: 12px; padding: 8px 12px; border: 1px dashed var(--btn-border); font-size: var(--text-label); color: var(--ink-muted); }
+    .faq-section {
+      padding-top: 110px;
+      padding-bottom: 120px;
+      border-top: 1px solid var(--rule-custom);
+    }
+
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.4fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .faq-intro-text {
+      margin-top: 24px;
+      max-width: 360px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    .faq-intro .btn-arrow {
+      margin-top: 28px;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--rule-main);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--rule-custom);
+      transition: border-color 180ms ease;
+    }
+
+    .faq-item.is-open {
+      border-bottom-color: var(--rule-active);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      padding: 28px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      text-align: left;
+      font-size: 20px;
+      line-height: 26px;
+      font-weight: 300;
+      letter-spacing: -0.3px;
+      color: var(--ink-primary);
+      transition: color 150ms ease;
+    }
+
+    .faq-trigger:hover {
+      color: var(--ink-white);
+    }
+
+    .faq-plus {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      position: relative;
+      color: var(--ink-tab-active);
+    }
+
+    .faq-plus::before,
+    .faq-plus::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background-color: currentColor;
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), opacity 220ms ease;
+    }
+
+    .faq-plus::after {
+      transform: rotate(90deg);
+    }
+
+    .faq-item.is-open .faq-plus::after {
+      transform: rotate(0deg);
+      opacity: 0;
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+
+    .faq-answer {
+      padding-bottom: 28px;
+      padding-right: 40px;
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      min-height: 500px;
+      padding-top: 20px;
+      padding-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .footer-cols {
+      display: grid;
+      grid-template-columns: 1.5fr 0.7fr 0.7fr 0.7fr;
+      gap: 40px;
+    }
+
+    .footer-tagline {
+      font-size: 30px;
+      line-height: 31px;
+      font-weight: 300;
+      letter-spacing: -1px;
+      color: var(--ink-primary);
+    }
+
+    .footer-col-heading {
+      font-size: var(--text-label);
+      line-height: 20px;
+      letter-spacing: 0;
+      color: var(--ink-showroom);
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a {
+      font-size: var(--text-body);
+      line-height: 28px;
+      color: var(--ink-tab-inactive);
+      transition: color 150ms ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-primary);
+    }
+
+    .footer-legal {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: var(--text-label);
+      line-height: 20px;
+      color: var(--ink-legal);
+    }
+
+    /* Keyframes */
+    @keyframes drawRule { to { transform: scaleX(1); } }
+    @keyframes heroSettle { from { transform: scale(1.08); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
+
+    /* Nav collapses before it can wrap */
+    @media (max-width: 1180px) {
+      .site-header { height: auto; min-height: 72px; flex-wrap: wrap; gap: 12px 20px; padding: 24px var(--gutter); }
+      .header-rule { left: var(--gutter); right: var(--gutter); }
+      .header-left { display: contents; }
+      .wordmark { order: 1; margin-right: auto; }
+      .header-right { order: 2; }
+      .mobile-menu-toggle { display: inline-flex; align-items: center; justify-content: center; order: 3; min-height: 44px; min-width: 44px; padding: 0; }
+      .main-nav { display: none; order: 5; width: 100%; flex-direction: column; align-items: flex-start; margin-left: 0; gap: 0; }
+      .main-nav.is-open { display: flex; }
+      .main-nav a { width: 100%; line-height: 48px; border-top: 1px solid var(--rule-custom); }
+    }
+
+    @media (max-width: 1100px) {
+      .hero-headline { font-size: 60px; line-height: 64px; }
+      .hero-top, .showroom-band, .partner-statement-grid, .faq-layout { grid-template-columns: 1fr; gap: 32px; }
+      .showroom-band { gap: 0; }
+      .showroom-band .media { min-height: 440px; }
+      .stats-grid, .insights-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 760px) {
+      :root { --gutter: 20px; --text-card-title: 26px; }
+      .header-rule { left: var(--gutter); right: var(--gutter); }
+      .hero { padding-top: 32px; }
+      .hero-headline { font-size: 44px; line-height: 48px; }
+      .hero-gallery { grid-template-columns: 1fr; grid-template-rows: 340px 220px 220px; }
+      .hero-tile--main { grid-row: auto; }
+      .partner-statement { padding-top: 60px; padding-bottom: 56px; }
+      .section-headline { font-size: 38px; line-height: 42px; }
+      .stats-header { flex-direction: column; gap: 8px; }
+      .stat-cell { padding: 24px 14px; min-height: 144px; }
+      .stat-value { font-size: 38px; line-height: 40px; }
+      .why-photo { height: 280px; }
+      .showroom-band .media { min-height: 300px; }
+      .why-section { padding-top: 70px; }
+      .why-grid, .insights-grid { grid-template-columns: 1fr; gap: 44px; }
+      .insights-section, .faq-section { padding-top: 70px; padding-bottom: 70px; }
+      .insights-head { flex-direction: column; align-items: flex-start; gap: 16px; margin-bottom: 36px; }
+      .faq-trigger { padding: 22px 0; }
+      .faq-answer { padding-right: 0; }
+      .footer-cols { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+      .footer-legal { flex-direction: column; align-items: flex-start; gap: 8px; }
+    }
+
+    @media (max-width: 480px) {
+      .header-right { order: 4; width: 100%; justify-content: space-between; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+      .header-rule { transform: none; }
+      .article-photo { clip-path: none; }
+    }
+
+    /* Legibility and touch targets */
+    :root { --btn-border: #7d7873; --target: 44px; }
+    .btn-arrow { border-color: var(--btn-border); font-size: 16px; }
+    .btn-arrow:hover { border-color: var(--ink-primary); }
+    .btn-primary { border-color: var(--accent-text); }
+    .btn-primary:hover { border-color: var(--accent-hover); }
+    .btn-header-partner { font-size: 16px; }
+    .wordmark, .sign-in-link { display: inline-flex; align-items: center; min-height: var(--target); }
+    .main-nav a { line-height: var(--target); }
+    .footer-links { gap: 0; }
+    .footer-links a { display: inline-flex; align-items: center; min-height: var(--target); min-width: var(--target); }
+    .stat-label, .ethos-label, .stats-kicker, .stats-note { font-size: 16px; line-height: 22px; }
+
+    .why-section { padding-bottom: 100px; }
+
+    /* Closing paths */
+    .paths { background: var(--bg-closing); padding: 100px 0; }
+    .paths-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+    .path-card { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding: 40px; background: var(--bg-raised); border-top: 4px solid var(--accent); scroll-margin-top: 24px; }
+    .path-card p { flex-grow: 1; }
+    @media (max-width: 760px) {
+      .paths { padding: 64px 0; }
+      .paths-grid { grid-template-columns: 1fr; }
+      .path-card { padding: 28px 22px; }
+    }
+
+    /* Headings */
+    :root { --font-display: 'Archivo', var(--font-sans); }
+    .hero-headline, .section-headline, .card-title, .why-col-title, .article-title, .footer-tagline, .hero-tile-label {
+      font-family: var(--font-display); font-weight: 600; font-stretch: 112%; letter-spacing: -0.015em;
+    }
+    .hero-headline { font-size: 64px; line-height: 72px; }
+    .section-headline { font-size: 46px; line-height: 54px; }
+    .card-title, .why-col-title { font-size: 28px; line-height: 36px; }
+    .article-title { font-size: 24px; line-height: 32px; }
+    @media (max-width: 1100px) { .hero-headline { font-size: 52px; line-height: 60px; } }
+    @media (max-width: 760px) {
+      .hero-headline { font-size: 36px; line-height: 44px; }
+      .section-headline { font-size: 30px; line-height: 38px; }
+      .card-title, .why-col-title { font-size: 24px; line-height: 32px; }
+    }
+
+    /* Light theme: darker orange for small text, which needs more contrast */
+    :root { --accent-text: #9c3e0d; color-scheme: light; }
+    .photo-needed strong, .ethos-index { color: var(--accent-text); }
+    .btn-arrow:active { background-color: var(--bg-raised); }
+    .btn-primary:active { background-color: var(--accent-text); }
+    :focus-visible { outline-color: var(--accent-text); }
+    .path-card { background: var(--bg-page); }
+
+    /* Landing stage */
+    :root { --on-photo: #faf6f0; --scrim: 22, 16, 11; --louver: #231c16; --slide-time: 6s; }
+    .stage-view { position: relative; height: clamp(520px, calc(100svh - 215px), 780px); overflow: hidden; background: var(--louver); }
+    .scenes, .scene, .louvers { position: absolute; inset: 0; }
+    .scene { opacity: 0; transition: opacity 1100ms ease; }
+    .scene.is-active { opacity: 1; }
+    .scene img { transform: scale(1.01); }
+    .scene.is-active img { animation: drift 9s ease-out both; }
+    .scene::after { content: ''; position: absolute; inset: 0; z-index: 1;
+      background: linear-gradient(to top, rgba(var(--scrim), .88) 0%, rgba(var(--scrim), .45) 38%, rgba(var(--scrim), 0) 70%),
+                  linear-gradient(to right, rgba(var(--scrim), .45), rgba(var(--scrim), 0) 65%); }
+    /* Daylight photo: shade only the corner behind the text so the pool stays bright */
+    .scene--daylight::after { background: radial-gradient(120% 105% at 0% 100%, rgba(var(--scrim), .94) 0%, rgba(var(--scrim), .82) 38%, rgba(var(--scrim), .4) 58%, rgba(var(--scrim), 0) 76%); }
+    @media (max-width: 760px) {
+      .scene--daylight::after { background: linear-gradient(to top, rgba(var(--scrim), .94) 0%, rgba(var(--scrim), .76) 46%, rgba(var(--scrim), .3) 64%, rgba(var(--scrim), 0) 80%); }
+    }
+    .stage-standin { top: 16px; left: 16px; right: auto; }
+
+    .louvers { display: grid; grid-template-rows: repeat(9, 1fr); z-index: 2; pointer-events: none; }
+    .louvers span { background: var(--louver); transform-origin: top; animation: openLouver 900ms cubic-bezier(.65, 0, .25, 1) calc(150ms + var(--i) * 70ms) both; }
+
+    .stage-copy { position: absolute; left: 0; right: 0; bottom: 48px; z-index: 3; color: var(--on-photo); }
+    .stage-proof { font-size: 18px; line-height: 28px; margin-bottom: 16px; animation: lift 800ms ease 900ms both; }
+    .stage-title { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; letter-spacing: -0.015em; font-size: 72px; line-height: 80px; max-width: 900px; }
+    .stage-title em { font-style: normal; color: var(--accent); }
+    .rise { display: block; text-wrap: balance; animation: lift 900ms cubic-bezier(.22, 1, .36, 1) 650ms both; }
+    .rise-2 { animation-delay: 800ms; }
+    .stage-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; animation: lift 800ms ease 1100ms both; }
+    .btn-on-photo { color: var(--on-photo); border-color: var(--on-photo); background: rgba(var(--scrim), .35); }
+    .btn-on-photo .arrow-icon { color: var(--on-photo); }
+    .btn-on-photo:hover, .btn-on-photo:active { background: rgba(var(--scrim), .75); border-color: var(--on-photo); }
+    .stage :focus-visible { outline-color: var(--accent); }
+
+    .motion-toggle { position: absolute; top: 16px; right: 16px; z-index: 4; min-height: var(--target); padding: 0 16px; color: var(--on-photo); background: rgba(var(--scrim), .7); font-size: 16px; }
+    .motion-toggle[hidden] { display: none; }
+
+    .picks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-top: 16px; padding-bottom: 8px; }
+    .pick { position: relative; display: flex; align-items: center; gap: 18px; padding: 16px 0 8px; text-align: left; border-top: 3px solid var(--rule-main); font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 20px; line-height: 26px; color: var(--ink-muted); }
+    .pick img { width: 96px; height: 64px; flex-shrink: 0; opacity: .75; transition: opacity 300ms ease; }
+    .pick:hover img, .pick.is-active img { opacity: 1; }
+    .pick.is-active { color: var(--ink-primary); }
+    .pick-progress { position: absolute; top: -3px; left: 0; height: 3px; width: 100%; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+    .pick.is-active .pick-progress { transform: scaleX(1); }
+    .stage.is-playing .pick.is-active .pick-progress { animation: progress var(--slide-time) linear both; }
+
+    @keyframes openLouver { from { transform: scaleY(1.02); } to { transform: scaleY(0); } }
+    @keyframes drift { from { transform: scale(1.1); } to { transform: scale(1.01); } }
+    @keyframes lift { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+    @keyframes progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+    @media (max-width: 1100px) { .stage-title { font-size: 56px; line-height: 64px; } }
+    @media (max-width: 760px) {
+      .stage-view { height: clamp(460px, calc(100svh - 285px), 640px); }
+      .stage-copy { bottom: 24px; }
+      .stage-proof { font-size: 16px; line-height: 24px; }
+      .stage-title { font-size: 36px; line-height: 44px; }
+      .picks { gap: 8px; }
+      .pick { flex-direction: column; align-items: flex-start; gap: 8px; font-size: 14px; line-height: 20px; }
+      .pick img { width: 100%; height: 56px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .louvers { display: none; }
+      .scene img, .rise, .stage-proof, .stage-actions { animation: none !important; }
+    }
+
+    /* Logo: the file has a white background, so multiply blends it into the page */
+    .wordmark img, .footer-logo img { height: auto; object-fit: contain; mix-blend-mode: multiply; }
+    .wordmark img { width: 140px; }
+    .footer-logo { display: flex; justify-content: center; margin-top: 72px; }
+    .footer-logo img { width: 280px; max-width: 100%; }
+    @media (max-width: 760px) { .wordmark img { width: 120px; } .footer-logo { margin-top: 48px; } .footer-logo img { width: 220px; } }
+
+    /* Seven nav links need tighter spacing to stay on one row */
+    .main-nav { margin-left: 28px; gap: 20px; white-space: nowrap; }
+    @media (max-width: 1180px) { .main-nav { margin-left: 0; gap: 0; } }
+
+    /* Product line sections */
+    .line-section { padding: 100px 0; scroll-margin-top: 0; }
+    .line-section--raised { background: var(--bg-raised); }
+    section.line-section[id] { scroll-margin-top: 0; }
+    .line-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .pick-label { display: inline-flex; align-items: center; gap: 8px; }
+    .pick-arrow { width: 18px; height: 18px; flex-shrink: 0; color: var(--accent-text); }
+    .pick:hover { color: var(--ink-primary); border-top-color: var(--ink-primary); }
+
+    @media (max-width: 760px) {
+      .pick-arrow { width: 14px; height: 14px; }
+      .pick-label { gap: 4px; }
+    }
+
+    /* Product sections: photo explorer, feature tiles, spec strip */
+    .line-section--compact { padding: 64px 0; }
+    .explorer { display: grid; grid-template-columns: 1.35fr 1fr; gap: 40px; }
+    .explorer-side { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; gap: 12px; }
+    .material-tabs { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+    .material-tab { display: grid; grid-template-columns: 76px 1fr; align-items: center; gap: 16px; min-height: 66px; padding: 6px 16px 6px 6px; text-align: left; border: 1px solid var(--rule-main); }
+    .material-tab img { width: 76px; height: 52px; }
+    .material-tab:hover { border-color: var(--ink-primary); }
+    .material-tab[aria-selected="true"] { background: var(--bg-raised); border-color: var(--ink-primary); box-shadow: inset 4px 0 0 var(--accent); }
+    .material-name { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 18px; line-height: 24px; }
+    .material-panel { grid-column: 1; grid-row: 1; display: flex; flex-direction: column; background: var(--bg-raised); }
+    .material-panel[hidden] { display: none; }
+    .material-panel .media { flex: 1; min-height: 400px; }
+    .material-panel .media img { position: absolute; inset: 0; }
+    .material-caption { padding: 16px 20px; min-height: 120px; }
+    .material-caption h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 28px; margin-bottom: 4px; }
+    .material-caption p { font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .material-caption strong { color: var(--ink-primary); white-space: nowrap; }
+    .feature-tiles { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 32px; background: var(--rule-main); border: 1px solid var(--rule-main); }
+    .feature-tiles li { background: var(--bg-page); padding: 16px 20px; font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .feature-tiles strong { display: block; color: var(--ink-primary); }
+    .feature-tiles--two { grid-template-columns: 1fr 1fr; }
+    .spec-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; margin-top: 32px; }
+    .spec-strip dl { display: flex; flex-wrap: wrap; gap: 16px 40px; }
+    .spec-strip dt { font-size: 16px; line-height: 22px; color: var(--ink-muted); margin-bottom: 4px; }
+    .spec-strip dd { font-size: var(--text-body); line-height: 26px; }
+    .spec-strip .line-actions { margin-top: 0; }
+    /* Primary button and its one-line explanation stay together as one column */
+    .line-actions { align-items: flex-start; }
+    .action-lead { display: flex; flex-direction: column; gap: 8px; }
+    .action-lead .btn-arrow { justify-content: center; }
+    .action-note { font-size: var(--text-label); line-height: 20px; color: var(--ink-muted); text-align: center; }
+
+    @media (max-width: 1100px) {
+      .explorer { grid-template-columns: 1fr; gap: 16px; }
+      .explorer-side, .material-panel { grid-column: 1; grid-row: auto; }
+      .material-tabs { display: grid; grid-template-columns: repeat(5, 1fr); }
+      .material-tab { display: flex; flex-direction: column; justify-content: flex-start; gap: 6px; padding: 6px; text-align: center; }
+      .material-tab img { width: 100%; height: 56px; }
+      .material-tab[aria-selected="true"] { box-shadow: inset 0 -4px 0 var(--accent); }
+      .material-name { font-size: 16px; line-height: 20px; }
+      .material-panel .media { flex: none; height: 360px; min-height: 0; }
+    }
+    @media (max-width: 760px) {
+      .line-section--compact { padding: 48px 0; }
+      .material-tabs { grid-template-columns: repeat(3, 1fr); }
+      .material-name { font-size: 14px; line-height: 18px; }
+      .material-panel .media { height: 210px; }
+      .material-caption { padding: 14px 16px; min-height: 0; }
+      .material-caption p { font-size: 16px; line-height: 24px; }
+      .feature-tiles { grid-template-columns: 1fr 1fr; margin-top: 24px; }
+      .feature-tiles li { padding: 12px; font-size: 16px; line-height: 22px; }
+      .spec-strip { margin-top: 24px; gap: 20px; }
+      .spec-strip dl { flex-direction: column; gap: 12px; }
+      .spec-strip .line-actions, .spec-strip .action-lead, .spec-strip .btn-arrow { width: 100%; }
+      .spec-strip .btn-arrow { justify-content: center; }
+    }
+
+    /* Shade sections */
+    .not-listed { display: inline-block; border: 1px dashed var(--accent-text); padding: 0 10px; font-size: 16px; color: var(--ink-muted); }
+    .line-section--raised .material-panel, .line-section--raised .material-tab[aria-selected="true"] { background: var(--bg-page); }
+    .explorer--six .material-tab { grid-template-columns: 76px 1fr; min-height: 58px; padding-top: 4px; padding-bottom: 4px; }
+    .explorer--six .material-tab img { height: 48px; }
+    .showcase { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto 1fr; gap: 20px 40px; }
+    .showcase-head { grid-column: 2; display: flex; flex-direction: column; gap: 12px; }
+    .gallery { grid-column: 1; grid-row: 1 / span 2; display: flex; flex-direction: column; gap: 8px; }
+    .gallery .material-panel .media { flex: none; height: 440px; min-height: 0; }
+    .gallery-tabs.material-tabs { display: grid; grid-template-columns: repeat(5, 1fr); margin-top: 0; }
+    .gallery-tabs .material-tab { display: block; min-height: 0; padding: 4px; }
+    .gallery-tabs .material-tab img { width: 100%; height: 68px; }
+    .gallery-tabs .material-tab[aria-selected="true"] { box-shadow: inset 0 0 0 3px var(--accent); }
+    .showcase-details { grid-column: 2; }
+    .showcase-details .feature-tiles { grid-template-columns: 1fr 1fr; margin-top: 0; }
+    .showcase-details .feature-tiles li { padding: 14px 16px; }
+    .showcase-details .spec-strip { margin-top: 20px; gap: 20px; }
+
+    @media (max-width: 1100px) {
+      .explorer--six .material-tabs { grid-template-columns: repeat(6, 1fr); }
+      .explorer--six .material-tab { display: flex; }
+      .showcase { grid-template-columns: 1fr; grid-template-rows: none; }
+      .showcase-head, .gallery, .showcase-details { grid-column: 1; grid-row: auto; }
+      .gallery .material-panel .media { height: 360px; }
+    }
+    @media (max-width: 760px) {
+      .explorer--six .material-tabs { grid-template-columns: repeat(3, 1fr); }
+      .gallery .material-panel .media { height: 220px; }
+      .gallery-tabs .material-tab img { height: 44px; }
+    }
+    /* Longer style names need two columns on very narrow phones */
+    @media (max-width: 360px) { .explorer--six .material-tabs { grid-template-columns: repeat(2, 1fr); } }
+
+    /* Shutter tiles and spec strip */
+    .feature-tiles .not-listed { margin-top: 4px; }
+
+    /* Product options */
+    .options-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 1px; margin-top: 32px; background: var(--rule-main); border: 1px solid var(--rule-main); }
+    .option-card { background: var(--bg-page); padding: 16px 20px; }
+    .option-card h3 { font-size: var(--text-body); line-height: 26px; }
+    .option-card p { font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .swatches { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 10px; }
+    .swatches--two { grid-template-columns: repeat(2, 1fr); }
+    .swatches img, .swatch-missing { width: 100%; height: 120px; margin-bottom: 8px; }
+    .swatch-missing { display: flex; align-items: center; justify-content: center; text-align: center; border: 2px dashed var(--rule-main); font-size: 16px; }
+    .swatches li { font-size: 16px; line-height: 22px; color: var(--ink-muted); }
+    .showcase-details .feature-tiles .tile-last { grid-column: span 2; }
+    @media (max-width: 1100px) { .options-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 760px) {
+      .options-grid { margin-top: 24px; }
+      .option-card { padding: 14px 12px; }
+      .option-card p { font-size: 16px; line-height: 24px; }
+      .swatches { grid-template-columns: repeat(2, 1fr); }
+      .swatches img, .swatch-missing { height: 100px; }
+      .feature-tiles .tile-last { grid-column: span 2; }
+    }
+
+    /* Four shutter materials fill the row evenly on smaller screens */
+    @media (max-width: 1100px) { .explorer:not(.explorer--six) .material-tabs { grid-template-columns: repeat(4, 1fr); } }
+    @media (max-width: 760px) { .explorer:not(.explorer--six) .material-tabs { grid-template-columns: repeat(2, 1fr); } }
+
+    /* USA made chip, to the right of the name; it wraps below only where a tile is too narrow */
+    .material-label, .caption-title { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+    .chip { display: inline-block; border: 1px solid var(--btn-border); border-radius: 0; padding: 0 8px; font-family: var(--font-sans); font-size: var(--text-label); font-weight: 400; line-height: 20px; color: var(--ink-muted); white-space: nowrap; }
+    .caption-title { margin-bottom: 4px; }
+    .caption-title h3 { margin-bottom: 0; }
+    @media (max-width: 1100px) { .material-label { justify-content: center; } }
+
+    /* Sticky header: stays at the top and gets shorter once the page is scrolled */
+    html { scroll-padding-top: 72px; }
+    .site-header { position: sticky; top: 0; z-index: 50; background: var(--bg-page); transition: padding 180ms ease; }
+    .wordmark img { transition: width 180ms ease; }
+    .site-header.is-scrolled { padding-top: 12px; padding-bottom: 12px; }
+    .site-header.is-scrolled .wordmark img { width: 112px; }
+    .site-header.is-scrolled .header-rule { left: 0; right: 0; }
+    .main-nav .nav-sign-in, .main-nav .nav-find { display: none; }
+    .btn-header-find { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; margin-right: -12px; border: 1px solid var(--btn-border); font-size: 16px; line-height: 20px; color: var(--ink-primary); white-space: nowrap; transition: border-color 150ms ease; }
+    .btn-header-find:hover { border-color: var(--ink-primary); }
+    @media (max-width: 1180px) {
+      html { scroll-padding-top: 128px; }
+      .site-header.is-scrolled { padding-top: 10px; padding-bottom: 10px; }
+      .main-nav.is-open { max-height: calc(100vh - 140px); overflow-y: auto; }
+    }
+    @media (min-width: 761px) and (max-width: 1180px) { html { scroll-padding-top: 72px; } }
+    /* Phones: Sign In lives in the menu so both buttons fit. While scrolled, Find a Dealer joins it. */
+    @media (max-width: 480px) {
+      html { scroll-padding-top: 72px; }
+      .site-header.is-scrolled { column-gap: 10px; }
+      .site-header.is-scrolled .wordmark img { width: 92px; }
+      .site-header.is-scrolled .header-right { order: 2; width: auto; }
+      .sign-in-link { display: none; }
+      .main-nav .nav-sign-in { display: block; }
+      .header-right { justify-content: flex-start; }
+      .btn-header-find { margin-right: -12px; }
+      .site-header .btn-header-find, .site-header .btn-header-partner { flex: 1; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
+      .site-header.is-scrolled .btn-header-find { display: none; }
+      .site-header.is-scrolled .btn-header-partner { flex: none; }
+      .site-header.is-scrolled .main-nav .nav-find { display: block; }
+    }
+    @media (max-width: 359px) { html { scroll-padding-top: 128px; } }
+    @media (prefers-reduced-motion: reduce) { .site-header, .wordmark img { transition: none; } }
+    /* Stacked on phones, the primary button still comes first */
+    @media (max-width: 760px) { .spec-strip .action-lead { order: -1; } }
+    @media (max-width: 480px) { .stage-actions .btn-primary { order: -1; } }
+    @media (min-width: 360px) and (max-width: 380px) {
+      .site-header.is-scrolled { column-gap: 8px; }
+      .site-header.is-scrolled .wordmark img { width: 80px; }
+    }
+
+    /* Dealer highlights: centered headline over three equal columns */
+    .why-strip { background: var(--bg-raised); color: var(--ink-primary); padding: 56px 0; text-align: center; }
+    .why-strip .section-headline { font-size: 34px; line-height: 42px; }
+    .why-strip ul { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 32px; }
+    .why-strip li { display: flex; flex-direction: column; align-items: center; }
+    .why-strip h3 { margin-top: 14px; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 19px; line-height: 26px; }
+    .why-strip p { margin-top: 2px; font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+    .why-strip .why-icon { width: 36px; height: 36px; color: var(--accent-text); }
+    .why-icon { width: 40px; height: 40px; flex-shrink: 0; color: var(--accent); }
+
+    /* Why Dealers Choose Onyx: photo beside an even two-by-two grid */
+    .why-dealers { background: var(--ink-primary); color: var(--bg-page); padding: 100px 0; }
+    section.why-dealers[id] { scroll-margin-top: 0; }
+    .why-split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: stretch; }
+    .why-photo-large { position: relative; min-height: 420px; }
+    .why-photo-large img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% center; }
+    .why-dealers .section-headline { color: var(--bg-page); }
+    .why-lead { margin-top: 16px; font-size: var(--text-body); line-height: 28px; color: var(--rule-custom); }
+    .why-grid-four { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 36px 32px; margin: 40px 0; }
+    .why-grid-four h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 28px; margin: 14px 0 4px; }
+    .why-grid-four p { font-size: var(--text-body); line-height: 28px; color: var(--rule-custom); }
+    .why-dealers .action-lead { width: max-content; max-width: 100%; }
+    .why-dealers .action-note { color: var(--rule-custom); }
+    .why-dealers .btn-primary { background: var(--bg-page); border-color: var(--bg-page); color: var(--ink-primary); }
+    .why-dealers .btn-primary:hover { background: var(--rule-custom); border-color: var(--rule-custom); }
+    .why-dealers .btn-primary .arrow-icon { color: var(--ink-primary); }
+    @media (max-width: 1100px) {
+      .why-split { grid-template-columns: 1fr; gap: 40px; }
+      .why-photo-large { min-height: 320px; }
+    }
+    @media (max-width: 760px) { .why-strip ul { grid-template-columns: 1fr; margin-top: 32px; } }
+    @media (max-width: 760px) {
+      .why-strip { padding: 44px 0; }
+      .why-strip .section-headline { font-size: 28px; line-height: 34px; }
+      .why-strip h3 { margin-top: 10px; font-size: 18px; line-height: 24px; }
+      .why-strip .why-icon { width: 32px; height: 32px; }
+    }
+    @media (max-width: 760px) {
+      .why-dealers { padding: 64px 0; }
+      .why-photo-large { min-height: 220px; }
+      .why-grid-four { gap: 28px 16px; }
+      .why-grid-four h3 { font-size: 18px; line-height: 24px; }
+      .why-grid-four p { font-size: 16px; line-height: 24px; }
+      .why-dealers .action-lead { width: 100%; }
+    }
+    /* Showroom and factory highlights */
+    .showroom-list { list-style: none; width: 100%; max-width: 520px; }
+    .showroom-list li { padding: 14px 0; border-top: 1px solid var(--rule-main); }
+    .showroom-list li:last-child { border-bottom: 1px solid var(--rule-main); }
+    .showroom-list h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 19px; line-height: 26px; }
+    .showroom-list p { font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+
+    /* Open product layout: dividers and space instead of boxes */
+    .material-tabs { gap: 0; }
+    .material-tab { border: 0; border-bottom: 1px solid var(--rule-main); padding-left: 12px; }
+    .material-tab:hover { background: var(--bg-raised); }
+    .material-tab[aria-selected="true"], .line-section--raised .material-tab[aria-selected="true"] { background: transparent; }
+    .material-tab .material-name { color: var(--ink-muted); }
+    .material-tab[aria-selected="true"] .material-name { color: var(--ink-primary); }
+    .material-panel, .line-section--raised .material-panel { background: transparent; }
+    .material-caption { padding-left: 0; padding-right: 0; }
+    .gallery-tabs .material-tab { border-bottom: 0; padding: 4px; }
+    @media (max-width: 760px) {
+      .material-tab { padding-left: 6px; }
+      .material-caption { padding: 14px 0 0; }
+    }
+
+    /* Grouped specs inside the original box */
+    .spec-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 32px; background: var(--rule-main); border: 1px solid var(--rule-main); }
+    .spec-group { background: var(--bg-page); }
+    .spec-group h4 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 28px; padding: 16px 20px; border-bottom: 1px solid var(--rule-main); }
+    .spec-group ul { list-style: none; }
+    .spec-group li { padding: 16px 20px; font-size: var(--text-body); line-height: 26px; color: var(--ink-muted); }
+    .spec-group li + li { border-top: 1px solid var(--rule-main); }
+    .spec-group strong { display: block; color: var(--ink-primary); }
+    .spec-group .not-listed { margin-top: 4px; }
+    @media (max-width: 760px) {
+      .spec-groups { grid-template-columns: 1fr; margin-top: 24px; }
+      .spec-group h4, .spec-group li { padding: 12px; }
+      .spec-group li { font-size: 16px; line-height: 22px; }
+    }
+  
+    /* Smaller text inside the spec boxes */
+    .spec-group h4 { font-size: 18px; line-height: 24px; padding: 12px 16px; }
+    .spec-group li, .feature-tiles li, .showcase-details .feature-tiles li { font-size: 16px; line-height: 22px; padding: 12px 16px; }
+    @media (max-width: 760px) {
+      .spec-group h4, .spec-group li, .feature-tiles li, .showcase-details .feature-tiles li { padding: 12px; }
+    }
+  
+    /* Floating dividers; the material list fills the height of the photo and caption */
+    .explorer .material-tab { position: relative; border: 0; }
+    @media (min-width: 1101px) {
+      .explorer .material-tabs { flex: 1; }
+      .explorer .material-tab { flex: 1 1 0; grid-template-columns: 112px 1fr; grid-template-rows: minmax(0, 1fr); align-items: stretch; padding-top: 8px; padding-bottom: 8px; }
+      .explorer .material-tab img { width: 112px; height: 100%; min-height: 0; object-fit: cover; }
+      .explorer .material-tab > span { align-self: center; }
+      .explorer .material-tab:first-child { padding-top: 0; }
+      .explorer .material-tab:last-child { padding-bottom: 0; }
+      .explorer .material-tab:not(:last-child)::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 1px; background: var(--rule-custom); }
+      /* fixed panel height: the photo takes up the slack when a caption is only one line */
+      .explorer .material-panel { height: 504px; }
+      .explorer .material-panel[hidden] { display: none; }
+      .explorer .material-panel .media { min-height: 0; }
+      .explorer .material-caption { padding-bottom: 0; min-height: 0; }
+    }
+  
+    /* One shared frame: the selected material connects straight to its photo */
+    @media (min-width: 1101px) {
+      .explorer { gap: 0; background: var(--bg-page); border: 1px solid var(--rule-main); }
+      .explorer .explorer-side { padding-top: 28px; }
+      .explorer .explorer-side > .section-headline, .explorer .explorer-side > .lead-text { padding: 0 32px; }
+      .explorer .material-panel, .line-section--raised .explorer .material-panel { height: 524px; }
+      .explorer .material-caption { padding: 16px 24px 20px; }
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child { padding: 8px 32px 8px 24px; }
+      .explorer .material-tab[aria-selected="true"], .line-section--raised .explorer .material-tab[aria-selected="true"] { background: var(--bg-raised); }
+      .explorer .material-tab:not(:last-child)::after { left: 24px; right: 32px; }
+      .explorer .material-tab[aria-selected="true"]::after { display: none; }
+    }
+  
+    /* The list carries the name and description; only the selected row shows its description */
+    .tab-text, .tab-name { display: block; }
+    .tab-desc { display: none; }
+    @media (min-width: 1101px) {
+      .explorer .material-panel, .line-section--raised .explorer .material-panel { height: 560px; }
+      .explorer .material-caption { display: none; }
+      .explorer .material-tab[aria-selected="true"] { flex: 0 0 auto; padding-top: 14px; padding-bottom: 14px; }
+      .explorer .material-tab[aria-selected="true"] img { height: 80px; align-self: center; }
+      .explorer .material-tab[aria-selected="true"] .tab-desc { display: block; margin-top: 4px; font-size: 16px; line-height: 22px; color: var(--ink-muted); }
+    }
+    @media (max-width: 1100px) { .tab-name .material-label { justify-content: center; } }
+  
+    /* Text-only material list beside the photo; the phone and tablet picker keeps its pictures */
+    @media (min-width: 1101px) {
+      .explorer .material-tab img, .explorer .material-tab[aria-selected="true"] img { display: none; }
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child { grid-template-columns: 1fr; padding-left: 32px; }
+      .explorer .material-tab:not(:last-child)::after { left: 32px; }
+    }
+  
+    /* Rows keep one height whether or not they are selected, so nothing moves while switching */
+    @media (min-width: 1101px) {
+      .explorer .material-panel, .line-section--raised .explorer .material-panel { height: auto; min-height: 560px; }
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { flex: 1 1 0; min-height: 96px; padding-top: 12px; padding-bottom: 12px; }
+      /* every description holds its space; only the selected one is visible */
+      .explorer .material-tab .tab-desc { display: block; visibility: hidden; margin-top: 4px; font-size: 16px; line-height: 22px; color: var(--ink-muted); }
+      .explorer .material-tab[aria-selected="true"] .tab-desc { visibility: visible; }
+    }
+    @media (min-width: 1101px) and (max-width: 1279px) {
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { min-height: 118px; }
+    }
+  
+    /* Shaded header row for the spec table */
+    .spec-group h4 { background: var(--bg-photo-fallback); }
+  
+    /* Selected material: soft fill, orange bar and a dark name. The others have a lighter name. */
+    :root { --ink-unselected: #736d68; }
+    .explorer .material-tab .material-name { color: var(--ink-unselected); }
+    .explorer .material-tab[aria-selected="true"] .material-name,
+    .explorer .material-tab:hover .material-name { color: var(--ink-primary); }
+    .explorer .material-tab[aria-selected="false"]:hover { background: transparent; }
+    @media (min-width: 1101px) {
+      /* top-align the text so names stay put while switching */
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { align-content: start; grid-template-rows: auto; padding-top: 16px; padding-bottom: 8px; }
+      .explorer .material-tab .tab-text { align-self: start; }
+      .explorer .material-tab:has(+ .material-tab[aria-selected="true"])::after { display: none; }
+    }
+  
+    /* Option: brand orange fill for the selected material. Dark text keeps it readable. */
+    .explorer .material-tab[aria-selected="true"], .line-section--raised .explorer .material-tab[aria-selected="true"] { background: var(--accent); }
+    .explorer .material-tab[aria-selected="true"] .material-name,
+    .explorer .material-tab[aria-selected="true"] .tab-desc { color: var(--ink-dark); }
+    .explorer .material-tab[aria-selected="true"] .chip { color: var(--ink-dark); border-color: var(--ink-dark); }
+  
+    /* Name sits in the middle of its row; once selected, name and description are centered together */
+    @media (min-width: 1101px) {
+      .explorer .material-tab, .explorer .material-tab:first-child, .explorer .material-tab:last-child,
+      .explorer .material-tab[aria-selected="true"] { align-content: center; padding-top: 12px; padding-bottom: 12px; }
+      .explorer .material-tab .tab-desc { display: none; }
+      .explorer .material-tab[aria-selected="true"] .tab-desc { display: block; }
+    }
+  
+    /* Pale orange fill for the selected material */
+    :root { --accent-pale: #fdebe0; }
+    .explorer .material-tab[aria-selected="true"], .line-section--raised .explorer .material-tab[aria-selected="true"] { background: var(--accent-pale); }
+  
+    /* ---- Shutters page ---- */
+    html { scroll-padding-top: 136px; }
+    .main-nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+    .sh-intro { padding: 48px 0; }
+    .sh-intro-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 40px; align-items: center; }
+    .sh-intro-copy .lead-text { margin-top: 16px; }
+    .sh-intro-photo { height: 480px; } .sh-intro-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .page-nav { position: sticky; top: var(--header-height, 68px); z-index: 40; background: var(--bg-page); border-top: 1px solid var(--rule-main); border-bottom: 1px solid var(--rule-main); }
+    .page-nav .container { display: flex; gap: 32px; overflow-x: auto; }
+    .page-nav a { flex: none; display: flex; align-items: center; min-height: 52px; font-size: 16px; color: var(--ink-primary); }
+    .page-nav a:hover { color: var(--accent-text); }
+    .page-nav a:focus-visible { outline-offset: -3px; }
+    .sh-section { padding: 88px 0; }
+    .sh-section--raised { background: var(--bg-raised); }
+    .sh-head { margin-bottom: 32px; } .sh-head .lead-text { margin-top: 8px; }
+    .sh-sub + .sh-sub { margin-top: 48px; }
+    .sh-sub > h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 24px; line-height: 32px; }
+    .sh-sub > p { margin-top: 4px; font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+    .sh-grid { list-style: none; display: grid; gap: 24px; margin-top: 16px; }
+    .sh-grid--two { grid-template-columns: repeat(2, minmax(0, 360px)); }
+    .sh-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .sh-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 0; }
+    .sh-grid--five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .sh-grid--six { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .sh-material { display: flex; flex-direction: column; }
+    /* Materials: each card reads like a table column; rows line up across cards */
+    #materials .sh-grid--four { row-gap: 48px; }
+    #materials .sh-material { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; }
+    #materials .sh-material-name { margin: 16px 0 8px; }
+    .sh-facts { display: contents; }
+    .sh-facts > div { padding: 20px 0 0; }
+    .sh-facts dt { margin-bottom: 4px; font-size: 13px; line-height: 18px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-muted); }
+    .sh-facts dd { font-size: 16px; line-height: 24px; color: var(--ink-primary); }
+    .sh-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
+    .sh-tags li { padding: 2px 10px; border-radius: 999px; background: #f1eee9; font-size: 14px; line-height: 20px; color: var(--ink-primary); white-space: nowrap; }
+    .sh-material .media { aspect-ratio: 4 / 3; } .sh-material .media img { width: 100%; height: 100%; object-fit: cover; }
+    .sh-material-name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: 16px 0 4px; }
+    .sh-material h3, .sh-card h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 18px; line-height: 24px; }
+    .sh-material p, .sh-card p { font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+    .sh-card h3 { margin: 12px 0 4px; }
+    .sh-art { display: block; width: 100%; height: 128px; padding: 14px 0; background: var(--bg-page); border: 1px solid var(--rule-main); }
+    .sh-art .ln { fill: var(--bg-page); stroke: var(--ink-primary); stroke-width: 2; }
+    .sh-art .ln--open { fill: none; }
+    .sh-art .slat { stroke: var(--btn-border); stroke-width: 3; }
+    .sh-art .mark { stroke: var(--accent); stroke-width: 4; }
+    .sh-art .post { fill: var(--ink-primary); }
+    .sh-standin { display: flex; align-items: center; justify-content: center; min-height: 128px; padding: 8px; text-align: center; border: 1px dashed var(--btn-border); background: var(--bg-photo-fallback); font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+    .sh-swatches { list-style: none; display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .sh-swatches li { width: 64px; height: 64px; border: 1px dashed var(--btn-border); background: var(--bg-photo-fallback); }
+    .sh-confirm { display: inline-block; border: 1px dashed var(--accent-text); padding: 0 8px; font-size: 14px; }
+    .sh-table { width: 100%; max-width: 800px; border-collapse: collapse; background: var(--bg-page); font-size: 16px; line-height: 24px; text-align: left; }
+    .sh-table th, .sh-table td { padding: 12px 16px; border: 1px solid var(--rule-main); text-align: left; }
+    .sh-table thead th { background: var(--bg-photo-fallback); }
+    .louver .sizes { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+    /* pan-y keeps the page scrollable while a sideways drag turns the shutters */
+    .louver canvas { display: block; width: 100%; max-width: 300px; margin: 0 auto; aspect-ratio: 40 / 66; touch-action: pan-y; cursor: grab; }
+    .louver figcaption { text-align: center; font-size: 16px; line-height: 24px; }
+    .louver .controls { display: flex; flex-wrap: wrap; gap: 16px 40px; padding-top: 16px; }
+    .louver .control { flex: 1 1 240px; }
+    .louver .control label { display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 16px; }
+    .louver .control output { font-weight: 400; color: var(--ink-muted); }
+    .louver input[type="range"] { width: 100%; height: 44px; accent-color: var(--accent-text); cursor: pointer; }
+    .louver-status { margin-bottom: 16px; font-weight: 700; } .louver-status[hidden] { display: none; }
+    .louver .note { margin-top: 16px; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+    @media (max-width: 1100px) {
+      .sh-intro-grid { grid-template-columns: 1fr; gap: 24px; }
+      .sh-intro-photo { height: 360px; }
+      .sh-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sh-grid--five, .sh-grid--six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 760px) {
+      .sh-intro { padding: 32px 0; } .sh-intro-photo { height: 240px; }
+      .sh-section { padding: 64px 0; }
+      .page-nav .container { gap: 24px; }
+      .sh-grid { gap: 20px 16px; }
+      .sh-grid--two, .sh-grid--three, .sh-grid--five, .sh-grid--six { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .louver .sizes { grid-template-columns: repeat(2, 1fr); }
+      .sh-intro .line-actions .action-lead, .sh-intro .line-actions .btn-arrow { width: 100%; justify-content: center; }
+    }
+    @media (max-width: 520px) { .sh-grid--four { grid-template-columns: 1fr; } }
+    @media (max-width: 359px) { .page-nav { position: static; } }
+  
+    /* Short title so the options start right away */
+    .sh-title { padding: 32px 0 24px; } .sh-title .lead-text { margin-top: 4px; }
+    #materials { padding-top: 40px; }
+  
+    /* Side nav on wide screens; narrower screens keep the row of links under the header */
+    @media (min-width: 1101px) {
+      html { scroll-padding-top: 92px; }
+      .sh-layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 48px; align-items: start; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 var(--gutter); }
+      .sh-layout > section { grid-column: 2; }
+      .sh-layout .container { max-width: none; padding: 0; }
+      .sh-layout .page-nav { grid-column: 1; grid-row: 1 / span 7; align-self: start; top: calc(var(--header-height, 68px) + 24px); margin: 32px 0; border: 1px solid var(--rule-main); box-shadow: 0 8px 24px rgba(35, 28, 22, 0.08); }
+      .sh-layout .page-nav .container { flex-direction: column; gap: 0; overflow: visible; padding: 8px 0; }
+      .page-nav-title { padding: 8px 16px; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+      .sh-layout .page-nav a { min-height: 44px; padding: 8px 16px; line-height: 22px; }
+      .sh-layout .page-nav a:hover { background: var(--bg-raised); }
+      .sh-layout .page-nav a[aria-current="true"] { background: var(--accent-pale); box-shadow: inset 4px 0 0 var(--accent); color: var(--ink-primary); }
+      .sh-layout .sh-section, .sh-layout .sh-section--raised, .sh-layout #materials { background: transparent; padding: 96px 0; border-top: 1px solid var(--rule-main); }
+      .sh-layout #materials { padding-top: 32px; }
+    }
+    @media (max-width: 1100px) { .page-nav-title { display: none; } }
+    /* On this page: each group shows its subsections while you're reading it */
+    .page-nav-group { display: contents; }
+    .page-nav-subs { display: none; }
+    @media (min-width: 1101px) {
+      .sh-layout .page-nav .page-nav-group { display: block; }
+      .sh-layout .page-nav .page-nav-group.is-active .page-nav-subs { display: block; padding-bottom: 6px; }
+      .sh-layout .page-nav a.page-nav-sub { min-height: 36px; padding: 6px 16px 6px 32px; font-size: 15px; line-height: 22px; color: var(--ink-muted); }
+      .sh-layout .page-nav a.page-nav-sub:hover { color: var(--ink-primary); }
+      .sh-layout .page-nav .page-nav-group.has-sub-current > a.page-nav-main[aria-current="true"] { background: transparent; box-shadow: none; }
+      .sh-layout .page-nav a.page-nav-sub[aria-current="true"] { color: var(--ink-primary); background: var(--accent-pale); box-shadow: inset 4px 0 0 var(--accent); }
+    }
+
+    @media (min-width: 1101px) and (max-width: 1360px) {
+      .sh-layout .sh-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sh-layout .sh-grid--five, .sh-layout .sh-grid--six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+  
+    /* Heading sizes step down: page title, section, sub-group, item */
+    #page-title { font-size: 52px; line-height: 60px; }
+    .sh-section .sh-head .section-headline, .showroom-band .section-headline, .paths .section-headline { font-size: 30px; line-height: 38px; }
+    .sh-sub > h3 { font-size: 21px; line-height: 28px; }
+    .sh-head { margin-bottom: 24px; }
+    @media (max-width: 760px) {
+      #page-title { font-size: 38px; line-height: 46px; }
+      .sh-section .sh-head .section-headline, .showroom-band .section-headline, .paths .section-headline { font-size: 26px; line-height: 32px; }
+      .sh-sub > h3 { font-size: 20px; line-height: 26px; }
+    }
+  
+    /* Panel layouts share the louver preview's look; wider canvases suit wider windows */
+    .pl-3d { margin-top: 16px; }
+    .pl-3d .sizes { grid-template-columns: repeat(3, 1fr); gap: 32px 16px; }
+    .pl-3d canvas { aspect-ratio: 90 / 70; max-width: 360px; }
+    .pl-3d figcaption strong { display: block; }
+    .pl-3d figcaption span { display: block; color: var(--ink-muted); }
+    @media (max-width: 760px) { .pl-3d .sizes { grid-template-columns: repeat(2, 1fr); gap: 24px 8px; } }
+  
+    /* Five small windows in one row, so they and the sliders fit on screen together */
+    @media (min-width: 1101px) {
+      .pl-3d { margin-top: 8px; }
+      .pl-3d .sizes { grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 16px; }
+      .pl-3d canvas { max-width: 220px; }
+      .pl-3d .controls { padding-top: 12px; }
+      .pl-3d .note { margin-top: 8px; }
+    }
+  
+    /* Sliding door previews: three tall openings */
+    .door-3d .sizes { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .door-3d canvas { aspect-ratio: 70 / 92; max-width: 230px; }
+    .door-note { display: block; min-height: 24px; font-style: normal; font-weight: 700; color: var(--accent-text); }
+    @media (max-width: 760px) { .door-3d .sizes { grid-template-columns: 1fr; gap: 32px; } .door-3d canvas { max-width: 240px; } }
+    .pb-grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 28px 20px; margin-top: 16px; text-align: center; }
+    .pb-art { display: flex; align-items: flex-end; justify-content: center; height: 104px; margin-bottom: 12px; }
+    .pb-art img, .pb-feature img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; mix-blend-mode: multiply; }
+    .pb-name { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 16px; line-height: 22px; }
+    .pb-note { font-size: 15px; line-height: 22px; color: var(--ink-muted); }
+    .pb-group { margin-top: 40px; font-size: 18px; line-height: 24px; font-weight: 500; }
+    .pb-grid--tall .pb-art { height: 168px; }
+    .pb-grid--mount { grid-template-columns: repeat(2, minmax(0, 320px)); gap: 28px 32px; }
+    .pb-grid--mount .pb-art { height: 200px; }
+    .pb-grid--photo { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .pb-grid--photo .pb-art { height: 240px; }
+    .pb-grid--pair { grid-template-columns: repeat(2, minmax(0, 300px)); }
+    .pb-grid--close { grid-template-columns: repeat(2, minmax(0, 220px)); }
+    .pb-grid--close .pb-art { height: 176px; }
+
+
+    /* Tilt and Panels: roomier grid so each picture and its text read as one */
+    #operation .sh-sub + .sh-sub { margin-top: 72px; }
+    #operation .pb-grid--photo { gap: 48px 24px; margin-top: 24px; }
+    #operation .pb-grid--photo > li { display: flex; flex-direction: column; align-items: center; }
+    #operation .pb-grid--photo .pb-art { width: 100%; height: 220px; margin-bottom: 16px; }
+    #operation .pb-name { font-size: 17px; line-height: 24px; }
+    #operation .pb-note { margin-top: 4px; max-width: 260px; }
+    #operation .pl-3d { margin-top: 24px; }
+    #operation .pl-3d .sizes { gap: 24px 16px; }
+    /* Panel layouts: 3 on top, 2 centered below, so each shutter is larger */
+    @media (min-width: 761px) {
+      #operation .pl-3d:not(.door-3d) .sizes { grid-template-columns: repeat(6, 1fr); gap: 28px 24px; }
+      #operation .pl-3d:not(.door-3d) .sizes > li { grid-column: span 2; }
+      #operation .pl-3d:not(.door-3d) .sizes > li:nth-child(4) { grid-column: 2 / span 2; }
+      #operation .pl-3d:not(.door-3d) canvas { max-width: 270px; }
+    }
+    #operation .pl-3d figcaption { margin-top: 12px; }
+    #operation .pl-3d figcaption span { margin-top: 2px; font-size: 14px; line-height: 20px; }
+    /* Interactive previews: sliders sit right under the pictures they move, with no line or box between */
+    .louver .sizes { margin-bottom: 20px; }
+    .louver .controls { padding-top: 8px; border-top: 0; }
+    @media (max-width: 760px) {
+      #operation .sh-sub + .sh-sub { margin-top: 56px; }
+      #operation .pb-grid--photo { gap: 36px 12px; }
+      #operation .pb-grid--photo .pb-art { height: 170px; margin-bottom: 12px; }
+      #operation .pb-name { font-size: 16px; line-height: 22px; }
+      #operation .pb-note { font-size: 14px; line-height: 20px; }
+    }
+
+    /* Close-up detail: a marker on the panel links to round magnifier views below it */
+    .pb-mark-wrap { position: relative; display: inline-block; max-height: 100%; }
+    .pb-mark-wrap img { max-height: inherit; }
+    .pb-grid--photo .pb-mark-wrap { height: 100%; }
+    .pb-grid--photo .pb-mark-wrap img { height: 100%; width: auto; }
+    .pb-marker { position: absolute; left: 81%; top: 45%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border: 2px solid var(--accent); border-radius: 50%; background: rgba(255,255,255,0.25); box-shadow: 0 0 0 3px rgba(255,255,255,0.7); }
+    .pb-has-detail .pb-art { position: relative; }
+    .pb-loupes { position: absolute; top: 50%; right: 2%; transform: translateY(-50%); list-style: none; display: flex; flex-direction: column; gap: 16px; }
+    .pb-loupes li { position: relative; display: flex; flex-direction: column; align-items: center; }
+    .pb-loupe { display: block; width: 84px; height: 84px; border-radius: 50%; overflow: hidden; border: 2px solid var(--accent); background: #fff; box-shadow: 0 0 0 3px #fff, 0 4px 14px rgba(0,0,0,0.18); }
+    .pb-loupe img { display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: normal; }
+    .pb-loupe-name { position: absolute; bottom: -8px; white-space: nowrap; padding: 1px 8px; border-radius: 999px; background: var(--accent); color: #fff; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 12px; line-height: 16px; }
+    @media (max-width: 1100px) { .pb-marker { left: 19%; } }
+    @media (max-width: 760px) {
+      .pb-loupes { right: 0; gap: 12px; }
+      .pb-loupe { width: 56px; height: 56px; }
+      .pb-loupe-name { font-size: 11px; line-height: 14px; padding: 0 6px; bottom: -6px; }
+    }
+    .pb-feature { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; align-items: center; }
+    .pb-feature h3 { font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 21px; line-height: 28px; }
+    .pb-feature p { margin-top: 8px; font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+    .pb-feature img { margin: 0 auto; }
+    @media (max-width: 760px) {
+      .pb-grid, .pb-grid--mount, .pb-grid--photo, .pb-grid--pair, .pb-grid--close { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+      .pb-grid--photo .pb-art { height: 200px; }
+      .pb-grid--mount .pb-art, .pb-grid--close .pb-art { height: 160px; }
+      .pb-feature { grid-template-columns: 1fr; gap: 20px; }
+    }
+      /* Phone menu: Sign In and Find a Dealer are actions, so they read differently from page links */
+    @media (max-width: 480px) {
+      .main-nav .nav-sign-in, .main-nav .nav-find { color: var(--accent-text); font-weight: 500; }
+      .site-header:not(.is-scrolled) .main-nav .nav-sign-in,
+      .site-header.is-scrolled .main-nav .nav-find { margin-top: 12px; border-top: 2px solid var(--ink-primary); }
+    }
+</style>
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
+  </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Shutters or Shades: Which Should I Choose?", "acceptedAnswer": {"@type": "Answer", "text": "Shutters are rigid panels with tilting louvers. They’re the more permanent, long-lasting choice and give windows a built-in, architectural look. Shades are fabric that rolls or folds up, with more options for light control, color and motorization. Choose shutters for durability and a classic look, and shades for softer light and more styles."}}, {"@type": "Question", "name": "What Shutter Materials Does Onyx Offer?", "acceptedAnswer": {"@type": "Answer", "text": "Onyx makes shutters in four materials: premium basswood, sycamore, polyvinyl and MDF Hybrid. Basswood is light with a smooth grain. Sycamore is a sustainable, affordable wood. Polyvinyl is best for bathrooms and kitchens. MDF Hybrid is light and easy to install. Compare materials."}}, {"@type": "Question", "name": "What’s the Difference Between Solid and Hollow Vinyl Shutters?", "acceptedAnswer": {"@type": "Answer", "text": "Hollow vinyl shutters can sag and warp in heat because they have no internal support. Onyx polyvinyl shutters are solid vinyl, reinforced with aluminum in the stiles and louvers, so they stay straight in hot, humid rooms. They’re made in the USA, with a 2–3 week lead time."}}, {"@type": "Question", "name": "Are Vinyl or Wood Shutters Better for Bathrooms and Kitchens?", "acceptedAnswer": {"@type": "Answer", "text": "Polyvinyl shutters are the better choice for bathrooms, kitchens and other humid rooms. They won’t fade, warp or crack, and they wipe clean. Wood shutters like basswood and sycamore are best in dry rooms such as bedrooms and living rooms."}}, {"@type": "Question", "name": "How Long Do Plantation Shutters Last?", "acceptedAnswer": {"@type": "Answer", "text": "Quality plantation shutters usually last 15 to 25 years or more, depending on the material and the room. Wood shutters can last 20 years or more in dry rooms like bedrooms and living rooms. Solid polyvinyl holds up best in bathrooms and kitchens. Onyx shutters come with a limited lifetime warranty on parts."}}, {"@type": "Question", "name": "How Much Do Custom Shutters Cost?", "acceptedAnswer": {"@type": "Answer", "text": "The price of custom shutters depends on the size of your windows, the material and the options you choose. An authorized Onyx dealer can measure your windows and give you a quote. Find a Dealer near you."}}, {"@type": "Question", "name": "Can Shutters Fit Arched or Unusual Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Onyx makes custom shutters in 13 specialty shapes, including arches, circles, ovals and rakes, plus bi-fold, bypass, French door and double-hung setups. See specialty shapes."}}]}</script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="index.html" class="wordmark"><img src="images/onyx-logo.svg" width="322" height="119" alt="Onyx home"></a>
+      <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path class="menu-icon__top" d="M4 7h16"/><path class="menu-icon__mid" d="M4 12h16"/><path class="menu-icon__bot" d="M4 17h16"/></svg></button>
+      <nav id="main-nav" class="main-nav" aria-label="Primary">
+        <a href="shutters.html" aria-current="page">Shutters</a>
+        <a href="indoor-shades.html">Indoor Shades</a>
+        <a href="outdoor-shades.html">Outdoor Shades</a>
+        <a href="index.html#why-onyx">Why Onyx</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="guides.html">Guides</a>
+        <a href="https://www.onyxshutters.com/dealer-locator" class="nav-find">Find a Dealer</a>
+        <a href="#sign-in" class="nav-sign-in">Sign In</a>
+      </nav>
+    </div>
+    <div class="header-right">
+      <a href="#sign-in" class="sign-in-link">Sign In</a>
+      <a href="https://www.onyxshutters.com/dealer-locator" class="btn-header-find">Find a Dealer</a>
+      <a href="dealers.html" class="btn-header-partner">Become a Dealer</a>
+    </div>
+    <div class="header-rule" aria-hidden="true"></div>
+  </header>
+
+  
+  <div class="sh-layout">
+  <section class="sh-title" aria-labelledby="page-title">
+    <div class="container">
+      <h1 class="section-headline" id="page-title">Shutters</h1>
+      <p class="lead-text">Custom built with mortise-and-tenon construction. Explore every option below.</p>
+    </div>
+  </section>
+  <nav class="page-nav" aria-label="On this page">
+    <div class="container">
+      <p class="page-nav-title" aria-hidden="true">On This Page</p>
+      <div class="page-nav-group"><a class="page-nav-main" href="#materials">Materials</a></div><div class="page-nav-group"><a class="page-nav-main" href="#louvers">Louver Sizes</a></div><div class="page-nav-group"><a class="page-nav-main" href="#design">Mounting and Style</a><div class="page-nav-subs"><a class="page-nav-sub" href="#mounting">Mounting</a><a class="page-nav-sub" href="#colors">Colors</a><a class="page-nav-sub" href="#frames">Frame Styles</a><a class="page-nav-sub" href="#shapes">Specialty Shapes</a></div></div><div class="page-nav-group"><a class="page-nav-main" href="#operation">Tilt and Panels</a><div class="page-nav-subs"><a class="page-nav-sub" href="#tilt">Tilt Options</a><a class="page-nav-sub" href="#panel-layouts">Panel Layouts</a><a class="page-nav-sub" href="#t-posts">T-Posts</a></div></div><div class="page-nav-group"><a class="page-nav-main" href="#doors">Doors and Sills</a><div class="page-nav-subs"><a class="page-nav-sub" href="#sliding-doors">Sliding Doors</a><a class="page-nav-sub" href="#french-doors">French Doors</a><a class="page-nav-sub" href="#sill-plates">Sill Plates</a></div></div><div class="page-nav-group"><a class="page-nav-main" href="#lead-times">Lead Times and Warranty</a></div><div class="page-nav-group"><a class="page-nav-main" href="#faq">FAQs</a></div>
+    </div>
+  </nav>
+  <section id="materials" class="sh-section" aria-labelledby="materials-title">
+    <div class="container">
+      <div class="sh-head"><h2 class="section-headline" id="materials-title">Materials</h2><p class="lead-text">Compare all four side by side.</p></div>
+      <ul class="sh-grid sh-grid--four"><li class="sh-material"><div class="media"><img src="images/site/shutter-basswood.webp" alt="White basswood shutters beside a sofa" loading="lazy"></div><div class="sh-material-name"><h3>Premium Basswood</h3></div><dl class="sh-facts"><div><dt>Best for</dt><dd class="sh-facts-best">Traditional or modern rooms</dd></div><div><dt>Features</dt><dd><ul class="sh-tags"><li>Light</li><li>Smooth grain</li><li>Insulating</li></ul></dd></div><div><dt>Lead time</dt><dd>6&ndash;8 weeks</dd></div></dl></li><li class="sh-material"><div class="media"><img src="images/site/shutter-sycamore.webp" alt="Sycamore shutters in a bright living room" loading="lazy"></div><div class="sh-material-name"><h3>Sycamore</h3></div><dl class="sh-facts"><div><dt>Best for</dt><dd class="sh-facts-best">Barn doors and tighter budgets</dd></div><div><dt>Features</dt><dd><ul class="sh-tags"><li>Sustainable</li><li>Fine grain</li><li>Sturdy</li></ul></dd></div><div><dt>Lead time</dt><dd>6&ndash;8 weeks</dd></div></dl></li><li class="sh-material"><div class="media"><img src="images/site/shutter-us-polyvinyl.webp" alt="White shutters on tall windows and a French door" loading="lazy"></div><div class="sh-material-name"><h3>Polyvinyl</h3><span class="chip">USA Made</span></div><dl class="sh-facts"><div><dt>Best for</dt><dd class="sh-facts-best">Bathrooms and kitchens</dd></div><div><dt>Features</dt><dd><ul class="sh-tags"><li>Moisture-proof</li><li>Won&rsquo;t warp</li><li>Wipes clean</li></ul></dd></div><div><dt>Lead time</dt><dd>2&ndash;3 weeks</dd></div></dl></li><li class="sh-material"><div class="media"><img src="images/site/shutter-mdf-hybrid.webp" alt="Dark shutters on a charcoal paneled wall" loading="lazy"></div><div class="sh-material-name"><h3>MDF Hybrid</h3></div><dl class="sh-facts"><div><dt>Best for</dt><dd class="sh-facts-best">Easy installs</dd></div><div><dt>Features</dt><dd><ul class="sh-tags"><li>MDF louvers</li><li>Wood frame</li><li>Light</li></ul></dd></div><div><dt>Lead time</dt><dd>6&ndash;8 weeks</dd></div></dl></li></ul>
+    </div>
+  </section>
+  <section id="louvers" class="sh-section sh-section--raised" aria-labelledby="louvers-title">
+    <div class="container">
+      <div class="sh-head"><h2 class="section-headline" id="louvers-title">Louver Sizes</h2><p class="lead-text">Louvers are the angled slats. Wider ones open up more of the view. Move the sliders to compare.</p></div>
+      <div class="louver"><p class="louver-status" role="status">Loading the 3D preview&hellip;</p>
+
+    <ul class="sizes">
+      <li><figure><canvas data-size="2.5" role="img" aria-label="Shutter with 2 and a half inch louvers"></canvas><figcaption>2 1/2 inch</figcaption></figure></li>
+      <li><figure><canvas data-size="3.5" role="img" aria-label="Shutter with 3 and a half inch louvers"></canvas><figcaption>3 1/2 inch</figcaption></figure></li>
+      <li><figure><canvas data-size="4.5" role="img" aria-label="Shutter with 4 and a half inch louvers"></canvas><figcaption>4 1/2 inch</figcaption></figure></li>
+      <li><figure><canvas data-size="5.5" role="img" aria-label="Shutter with 5 and a half inch louvers"></canvas><figcaption>5 1/2 inch</figcaption></figure></li>
+    </ul>
+
+    <div class="controls">
+      <div class="control">
+        <label for="top">Top louvers <output id="top-value" for="top"></output></label>
+        <input type="range" id="top" min="-10" max="80" value="-10">
+      </div>
+      <div class="control">
+        <label for="bottom">Bottom louvers <output id="bottom-value" for="bottom"></output></label>
+        <input type="range" id="bottom" min="-10" max="80" value="78">
+      </div>
+      <div class="control">
+        <label for="turn">Viewing angle <output id="turn-value" for="turn"></output></label>
+        <input type="range" id="turn" min="-35" max="35" value="0">
+      </div>
+    </div>
+
+    </div>
+    </div>
+  </section>
+  <section id="design" class="sh-section" aria-labelledby="design-title">
+    <div class="container">
+      <div class="sh-head"><h2 class="section-headline" id="design-title">Mounting and Style</h2><p class="lead-text">How the shutter sits in the window, and how it looks.</p></div>
+      
+      <div class="sh-sub" id="mounting"><h3>Mounting</h3><ul class="pb-grid pb-grid--mount"><li><div class="pb-art"><img src="images/shutters/render-mount-inside.webp" alt="Two shutter panels fitted inside a window opening" width="238" height="242" loading="lazy"></div><p class="pb-name">Inside Mount</p><p class="pb-note">For windows with enough depth. A sleek look that saves space.</p></li><li><div class="pb-art"><img src="images/shutters/render-mount-outside.webp" alt="Two shutter panels with a frame that sits outside the window opening" width="238" height="257" loading="lazy"></div><p class="pb-name">Outside Mount</p><p class="pb-note">For windows with little or no depth. The frame extends into the room for extra clearance.</p></li></ul></div>
+      <div class="sh-sub" id="colors"><h3>Colors</h3><p>Color names and swatches are coming from our product book.</p><ul class="sh-swatches" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ul></div>
+      <div class="sh-sub" id="frames"><h3>18 Frame Styles</h3><p>The frame is the border that holds the shutter in your window. Sizes are in inches.</p><h4 class="pb-group">Decor and L Frames</h4><ul class="pb-grid"><li><div class="pb-art"><img src="images/shutters/frame-decor-2.svg" alt="Side profile of the Decor 2&Prime; frame" width="122" height="77" loading="lazy"></div><p class="pb-name">Decor 2&Prime;</p><p class="pb-note">2&Prime; face, 2&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-decor-3.svg" alt="Side profile of the Decor 3&Prime; frame" width="149" height="69" loading="lazy"></div><p class="pb-name">Decor 3&Prime;</p><p class="pb-note">3&Prime; face, 3&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-l-bullnose.svg" alt="Side profile of the L Bullnose frame" width="105" height="95" loading="lazy"></div><p class="pb-name">L Bullnose</p><p class="pb-note">1&Prime; face, 1&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-l.svg" alt="Side profile of the L Frame frame" width="108" height="95" loading="lazy"></div><p class="pb-name">L Frame</p><p class="pb-note">1&Prime; face, 1&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-decor-2.svg" alt="Side profile of the Flat Decor 2&Prime; frame" width="127" height="88" loading="lazy"></div><p class="pb-name">Flat Decor 2&Prime;</p><p class="pb-note">2&Prime; face, 2&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-decor-3.svg" alt="Side profile of the Flat Decor 3&Prime; frame" width="160" height="78" loading="lazy"></div><p class="pb-name">Flat Decor 3&Prime;</p><p class="pb-note">3&Prime; face, 3&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-l.svg" alt="Side profile of the Flat L Frame frame" width="106" height="101" loading="lazy"></div><p class="pb-name">Flat L Frame</p><p class="pb-note">1&Prime; face, 1&frac34;&Prime; back</p></li></ul><h4 class="pb-group">Z Frames</h4><ul class="pb-grid"><li><div class="pb-art"><img src="images/shutters/frame-z-crown.svg" alt="Side profile of the Z Crown frame" width="127" height="65" loading="lazy"></div><p class="pb-name">Z Crown</p><p class="pb-note">3&Prime; face, 3&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-z-fine.svg" alt="Side profile of the Z Fine frame" width="99" height="67" loading="lazy"></div><p class="pb-name">Z Fine</p><p class="pb-note">1&frac34;&Prime; face, 2&frac12;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-z-bullnose.svg" alt="Side profile of the Z Bullnose frame" width="104" height="70" loading="lazy"></div><p class="pb-name">Z Bullnose</p><p class="pb-note">1&frac12;&Prime; face, 2&frac14;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-z-trim.svg" alt="Side profile of the Z Trim frame" width="94" height="74" loading="lazy"></div><p class="pb-name">Z Trim</p><p class="pb-note">1&frac14;&Prime; face, 1&#8541;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-z-crest.svg" alt="Side profile of the Z Crest frame" width="143" height="74" loading="lazy"></div><p class="pb-name">Z Crest</p><p class="pb-note">2&frac12;&Prime; face, 3&frac14;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-z-crown.svg" alt="Side profile of the Flat Z Crown frame" width="132" height="71" loading="lazy"></div><p class="pb-name">Flat Z Crown</p><p class="pb-note">3&Prime; face, 3&frac34;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-z-fine.svg" alt="Side profile of the Flat Z Fine frame" width="103" height="76" loading="lazy"></div><p class="pb-name">Flat Z Fine</p><p class="pb-note">1&frac34;&Prime; face, 2&frac12;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-z-trim.svg" alt="Side profile of the Flat Z Trim frame" width="95" height="82" loading="lazy"></div><p class="pb-name">Flat Z Trim</p><p class="pb-note">1&frac14;&Prime; face, 1&#8541;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-z-crest.svg" alt="Side profile of the Flat Z Crest frame" width="149" height="79" loading="lazy"></div><p class="pb-name">Flat Z Crest</p><p class="pb-note">2&frac12;&Prime; face, 3&frac14;&Prime; back</p></li></ul><h4 class="pb-group">T-Posts</h4><ul class="pb-grid"><li><div class="pb-art"><img src="images/shutters/frame-t-post.svg" alt="Side profile of the T-Post frame" width="95" height="80" loading="lazy"></div><p class="pb-name">T-Post</p><p class="pb-note">2&Prime; face, 3&frac12;&Prime; back</p></li><li><div class="pb-art"><img src="images/shutters/frame-flat-t-post.svg" alt="Side profile of the Flat T-Post frame" width="93" height="78" loading="lazy"></div><p class="pb-name">Flat T-Post</p><p class="pb-note">2&Prime; face, 3&frac12;&Prime; back</p></li></ul></div>
+      <div class="sh-sub" id="shapes"><h3>13 Specialty Shapes</h3><p>For windows that aren&rsquo;t simple rectangles.</p><h4 class="pb-group">Arches and Bursts</h4><ul class="pb-grid"><li><div class="pb-art"><img src="images/shutters/shape-sunburst.svg" alt="Drawing of a sunburst shutter" width="186" height="113" loading="lazy"></div><p class="pb-name">Sunburst</p></li><li><div class="pb-art"><img src="images/shutters/shape-half-circle.svg" alt="Drawing of a half circle shutter" width="187" height="114" loading="lazy"></div><p class="pb-name">Half Circle</p></li><li><div class="pb-art"><img src="images/shutters/shape-eyebrow.svg" alt="Drawing of a eyebrow shutter" width="212" height="102" loading="lazy"></div><p class="pb-name">Eyebrow</p></li><li><div class="pb-art"><img src="images/shutters/shape-elongated-eyebrow.svg" alt="Drawing of a elongated eyebrow shutter" width="119" height="67" loading="lazy"></div><p class="pb-name">Elongated Eyebrow</p></li><li><div class="pb-art"><img src="images/shutters/shape-quarterburst.svg" alt="Drawing of a quarterburst shutter" width="118" height="118" loading="lazy"></div><p class="pb-name">Quarterburst</p></li></ul><h4 class="pb-group">Rounds and Angles</h4><ul class="pb-grid"><li><div class="pb-art"><img src="images/shutters/shape-circle.svg" alt="Drawing of a circle shutter" width="140" height="140" loading="lazy"></div><p class="pb-name">Circle</p></li><li><div class="pb-art"><img src="images/shutters/shape-oval.svg" alt="Drawing of a oval shutter" width="66" height="85" loading="lazy"></div><p class="pb-name">Oval</p></li><li><div class="pb-art"><img src="images/shutters/shape-octagon.svg" alt="Drawing of a octagon shutter" width="111" height="111" loading="lazy"></div><p class="pb-name">Octagon</p></li><li><div class="pb-art"><img src="images/shutters/shape-half-rake.svg" alt="Drawing of a half rake shutter" width="79" height="62" loading="lazy"></div><p class="pb-name">Half Rake</p></li><li><div class="pb-art"><img src="images/shutters/shape-full-rake.svg" alt="Drawing of a full rake shutter" width="118" height="91" loading="lazy"></div><p class="pb-name">Full Rake</p></li></ul><h4 class="pb-group">Full Window Combinations</h4><ul class="pb-grid pb-grid--tall"><li><div class="pb-art"><img src="images/shutters/shape-sunburst-shutters.svg" alt="Drawing of a sunburst shutters shutter" width="126" height="169" loading="lazy"></div><p class="pb-name">Sunburst Shutters</p></li><li><div class="pb-art"><img src="images/shutters/shape-arch-shutters.svg" alt="Drawing of a arch shutters shutter" width="157" height="210" loading="lazy"></div><p class="pb-name">Arch Shutters</p></li><li><div class="pb-art"><img src="images/shutters/shape-elongated-eyebrow-shutters.svg" alt="Drawing of a elongated eyebrow shutters shutter" width="118" height="158" loading="lazy"></div><p class="pb-name">Elongated Eyebrow Shutters</p></li></ul></div>
+    </div>
+  </section>
+  <section id="operation" class="sh-section sh-section--raised" aria-labelledby="operation-title">
+    <div class="container">
+      <div class="sh-head"><h2 class="section-headline" id="operation-title">Tilt and Panels</h2><p class="lead-text">How you move the louvers, and how the panels swing open.</p></div>
+      
+      <div class="sh-sub" id="tilt"><h3>Tilt Options</h3><p>Tilt is how you open and close the louvers.</p><ul class="pb-grid pb-grid--photo"><li><div class="pb-art"><img src="images/shutters/render-tilt-center.webp" alt="Shutter panel with one rod down the center" width="224" height="310" loading="lazy"></div><p class="pb-name">Center Tilt Rod</p><p class="pb-note">A visible rod down the middle moves the louvers.</p></li><li><div class="pb-art"><img src="images/shutters/render-tilt-center-split.webp" alt="Shutter panel with separate rods on the top and bottom halves" width="219" height="310" loading="lazy"></div><p class="pb-name">Center Split Tilt</p><p class="pb-note">Two rods, so top and bottom tilt separately.</p></li><li><div class="pb-art"><img src="images/shutters/render-tilt-divider.webp" alt="Shutter panel with a rail across the middle" width="231" height="308" loading="lazy"></div><p class="pb-name">Split Tilt Divider</p><p class="pb-note">A middle rail divides the top and bottom louvers.</p></li><li class="pb-has-detail"><div class="pb-art"><span class="pb-mark-wrap"><img src="images/shutters/render-tilt-hidden-12.webp" alt="Shutter panel with no visible rod" width="234" height="342" loading="lazy"><span class="pb-marker" aria-hidden="true"></span></span><ul class="pb-loupes" aria-label="Edge styles up close"><li><span class="pb-loupe"><img src="images/shutters/render-tilt-h1.webp" alt="Flat end close-up: flat louver ends tuck into the side frame" width="96" height="96" loading="lazy"></span><span class="pb-loupe-name">Flat end</span></li><li><span class="pb-loupe"><img src="images/shutters/render-tilt-h2.webp" alt="Round pivot close-up: rounded louver ends with a round pivot" width="96" height="96" loading="lazy"></span><span class="pb-loupe-name">Round pivot</span></li></ul></div><p class="pb-name">Hidden Tilt 1 and 2</p><p class="pb-note">No visible rod, for a clean view.</p></li><li><div class="pb-art"><img src="images/shutters/render-tilt-hidden-3.webp" alt="Shutter panel with no visible rod, third option" width="240" height="342" loading="lazy"></div><p class="pb-name">Hidden Tilt 3</p><p class="pb-note">A third hidden tilt option.</p></li><li><div class="pb-art"><img src="images/shutters/render-tilt-hidden-split.webp" alt="Shutter panel with the top half open and bottom half closed" width="226" height="308" loading="lazy"></div><p class="pb-name">Hidden Split Tilt</p><p class="pb-note">Top and bottom tilt separately with no visible rod.</p></li></ul></div>
+      <div class="sh-sub" id="panel-layouts"><h3>Panel Layouts</h3><p>L means a panel hinged on the left, R on the right, and T is a post between panels.</p><div class="louver pl-3d">
+        <p class="louver-status pl-status" role="status">Loading the 3D preview&hellip;</p>
+        <ul class="sizes">
+          <li><figure><canvas data-layout="L" role="img" aria-label="Shutter with one panel hinged on the left"></canvas><figcaption><strong>Left Open (L)</strong><span>One panel that swings from the left.</span></figcaption></figure></li>
+          <li><figure><canvas data-layout="R" role="img" aria-label="Shutter with one panel hinged on the right"></canvas><figcaption><strong>Right Open (R)</strong><span>One panel that swings from the right.</span></figcaption></figure></li>
+          <li><figure><canvas data-layout="LR" role="img" aria-label="Shutter with two panels opening from the center"></canvas><figcaption><strong>Center Open (LR)</strong><span>Two panels that part in the middle.</span></figcaption></figure></li>
+          <li><figure><canvas data-layout="LLRR" role="img" aria-label="Shutter with two panels folding to each side"></canvas><figcaption><strong>LLRR</strong><span>Two panels fold back to each side.</span></figcaption></figure></li>
+          <li><figure><canvas data-layout="LTLRTR" role="img" aria-label="Shutter with four panels separated by two posts"></canvas><figcaption><strong>LTLRTR</strong><span>Posts divide a wide window into sections.</span></figcaption></figure></li>
+        </ul>
+        <div class="controls">
+          <div class="control">
+            <label for="swing">Open the Panels <output id="swing-value" for="swing"></output></label>
+            <input type="range" id="swing" min="0" max="100" value="45">
+          </div>
+          <div class="control">
+            <label for="panel-turn">Viewing angle <output id="panel-turn-value" for="panel-turn"></output></label>
+            <input type="range" id="panel-turn" min="-35" max="35" value="0">
+          </div>
+        </div>
+      </div></div><div class="sh-sub pb-feature" id="t-posts"><div><h3>T-Posts</h3><p>Dividers for wider windows that need extra support. They prevent sagging and help panels hold their position over time.</p><p>We can customize T-posts from 1&Prime; to 5&Prime;.</p></div><div><img src="images/shutters/render-t-post.webp" alt="Four shutter panels in one frame, with labels on the two T-posts between them" width="903" height="527" loading="lazy"></div></div>
+    </div>
+  </section>
+  <section id="doors" class="sh-section" aria-labelledby="doors-title">
+    <div class="container">
+      <div class="sh-head"><h2 class="section-headline" id="doors-title">Doors and Sills</h2><p class="lead-text">Options for sliding doors, French doors and window sills.</p></div>
+      <div class="sh-sub" id="sliding-doors"><h3>Sliding Doors</h3>
+      <div class="louver pl-3d door-3d">
+        <p class="louver-status door-status" role="status">Loading the 3D preview&hellip;</p>
+        <ul class="sizes">
+          <li><figure><canvas data-door="closed" role="img" aria-label="Sliding door shutters on a closed bypass track"></canvas><figcaption><strong>Closed Bypass</strong><span>Panels sit close together, so close the louvers to slide them.</span><em class="door-note" aria-live="polite"></em></figcaption></figure></li>
+          <li><figure><canvas data-door="open" role="img" aria-label="Sliding door shutters on an open bypass track"></canvas><figcaption><strong>Open Bypass</strong><span>Panels are spaced apart, so they slide with the louvers open.</span></figcaption></figure></li>
+          <li><figure><canvas data-door="bifold" role="img" aria-label="Bi-fold shutters folding to each side"></canvas><figcaption><strong>Bi-Fold 90&deg;</strong><span>Panels fold together and turn out to each side.</span></figcaption></figure></li>
+        </ul>
+        <div class="controls">
+          <div class="control">
+            <label for="slide">Open the Doors <output id="slide-value" for="slide"></output></label>
+            <input type="range" id="slide" min="0" max="100" value="50">
+          </div>
+          <div class="control">
+            <label for="door-tilt">Tilt the Louvers <output id="door-tilt-value" for="door-tilt"></output></label>
+            <input type="range" id="door-tilt" min="-10" max="80" value="0">
+          </div>
+          <div class="control">
+            <label for="door-turn">Viewing angle <output id="door-turn-value" for="door-turn"></output></label>
+            <input type="range" id="door-turn" min="-35" max="35" value="22">
+          </div>
+        </div>
+      </div></div><div class="sh-sub" id="french-doors"><h3>French Doors</h3><p>Block light and add privacy, with a cutout that fits around the door handle.</p><ul class="pb-grid pb-grid--photo pb-grid--pair"><li><div class="pb-art"><img src="images/shutters/render-french-circle.webp" alt="Round cutout in a shutter around two door knobs" width="204" height="269" loading="lazy"></div><p class="pb-name">Circle Cutout</p></li><li><div class="pb-art"><img src="images/shutters/render-french-square.webp" alt="Square cutout in a shutter around a door lever" width="230" height="300" loading="lazy"></div><p class="pb-name">Square Cutout</p></li></ul></div><div class="sh-sub" id="sill-plates"><h3>Sill Plates</h3><p>Fit around your window sill so the two blend together. Also offered for windows with a wall on one side.</p><ul class="pb-grid pb-grid--photo pb-grid--pair"><li><div class="pb-art"><img src="images/shutters/render-sill-bottom.webp" alt="Two shutter panels sitting on a bottom sill plate" width="204" height="269" loading="lazy"></div><p class="pb-name">3SP Bottom</p></li><li><div class="pb-art"><img src="images/shutters/render-sill-side.webp" alt="Two shutter panels with a sill plate on the right side" width="208" height="298" loading="lazy"></div><p class="pb-name">3SP Side (Right)</p></li></ul></div>
+    </div>
+  </section>
+  <section id="lead-times" class="sh-section sh-section--raised" aria-labelledby="lead-times-title">
+    <div class="container">
+      <div class="sh-head"><h2 class="section-headline" id="lead-times-title">Lead Times and Warranty</h2><p class="lead-text">What to tell your customer before they order.</p></div>
+      
+      <table class="sh-table">
+        <caption class="visually-hidden">Shutter lead times and warranty</caption>
+        <thead><tr><th scope="col">Product or Coverage</th><th scope="col">What to Expect</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">USA Made Shutters</th><td>2&ndash;3 Week Lead Time</td></tr>
+          <tr><th scope="row">All Other Shutters</th><td>6&ndash;8 Week Lead Time</td></tr>
+          <tr><th scope="row">Parts Warranty</th><td>Limited Lifetime</td></tr>
+          <tr><th scope="row">Paint Warranty</th><td>5 Years</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="faq" class="sh-section" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sh-head"><h2 class="section-headline" id="faq-title">FAQs</h2></div>
+      <div class="faq-list">
+        <div class="faq-item is-open">
+          <button class="faq-trigger" aria-expanded="true" aria-controls="sfaq-panel-1" id="sfaq-trigger-1">
+            <span>Shutters or Shades: Which Should I Choose?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="sfaq-panel-1" role="region" aria-labelledby="sfaq-trigger-1">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">Shutters are rigid panels with tilting louvers. They&rsquo;re the more permanent, long-lasting choice and give windows a built-in, architectural look. Shades are fabric that rolls or folds up, with more options for light control, color and motorization. Choose shutters for durability and a classic look, and <a href="indoor-shades.html">shades</a> for softer light and more styles.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="sfaq-panel-2" id="sfaq-trigger-2">
+            <span>What Shutter Materials Does Onyx Offer?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="sfaq-panel-2" role="region" aria-labelledby="sfaq-trigger-2">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">Onyx makes shutters in four materials: premium basswood, sycamore, polyvinyl and MDF Hybrid. Basswood is light with a smooth grain. Sycamore is a sustainable, affordable wood. Polyvinyl is best for bathrooms and kitchens. MDF Hybrid is light and easy to install. <a href="#materials">Compare materials</a>.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="sfaq-panel-3" id="sfaq-trigger-3">
+            <span>What&rsquo;s the Difference Between Solid and Hollow Vinyl Shutters?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="sfaq-panel-3" role="region" aria-labelledby="sfaq-trigger-3">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">Hollow vinyl shutters can sag and warp in heat because they have no internal support. Onyx polyvinyl shutters are solid vinyl, reinforced with aluminum in the stiles and louvers, so they stay straight in hot, humid rooms. They&rsquo;re made in the USA, with a 2&ndash;3 week lead time.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="sfaq-panel-4" id="sfaq-trigger-4">
+            <span>Are Vinyl or Wood Shutters Better for Bathrooms and Kitchens?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="sfaq-panel-4" role="region" aria-labelledby="sfaq-trigger-4">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">Polyvinyl shutters are the better choice for bathrooms, kitchens and other humid rooms. They won&rsquo;t fade, warp or crack, and they wipe clean. Wood shutters like basswood and sycamore are best in dry rooms such as bedrooms and living rooms.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="sfaq-panel-5" id="sfaq-trigger-5">
+            <span>How Long Do Plantation Shutters Last?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="sfaq-panel-5" role="region" aria-labelledby="sfaq-trigger-5">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">Quality plantation shutters usually last 15 to 25 years or more, depending on the material and the room. Wood shutters can last 20 years or more in dry rooms like bedrooms and living rooms. Solid polyvinyl holds up best in bathrooms and kitchens. Onyx shutters come with a limited lifetime warranty on parts.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="sfaq-panel-6" id="sfaq-trigger-6">
+            <span>How Much Do Custom Shutters Cost?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="sfaq-panel-6" role="region" aria-labelledby="sfaq-trigger-6">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">The price of custom shutters depends on the size of your windows, the material and the options you choose. An authorized Onyx dealer can measure your windows and give you a quote. <a href="https://www.onyxshutters.com/dealer-locator">Find a Dealer</a> near you.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="sfaq-panel-7" id="sfaq-trigger-7">
+            <span>Can Shutters Fit Arched or Unusual Windows?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="sfaq-panel-7" role="region" aria-labelledby="sfaq-trigger-7">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">Yes. Onyx makes custom shutters in 13 specialty shapes, including arches, circles, ovals and rakes, plus bi-fold, bypass, French door and double-hung setups. <a href="#shapes">See specialty shapes</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+  <section class="showroom-band">
+    <div class="media"><img src="images/juice/juice-b993d7c7-12.jpg" alt="Display of wood shutter finishes beside a consultation table"><span class="standin-tag">Stand-In: Your Showroom Photo</span></div>
+    <div class="showroom-content">
+      <h2 class="section-headline">Visit Our Showroom and Factory</h2>
+      <p class="showroom-text">Come see our products where we make them, in Walnut,&nbsp;California.</p>
+      <ul class="showroom-list">
+        <li><h3>Light Display</h3><p>View samples against a lit backdrop to see how light comes through.</p></li>
+        <li><h3>Shutter Factory</h3><p>Watch how our shutters are manufactured.</p></li>
+        <li><h3>Sample Books</h3><p>Browse our sample books in person.</p></li>
+      </ul>
+      <a href="dealers.html" class="btn-arrow btn-primary">Schedule a Visit <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+    </div>
+  </section>
+  <section class="paths" aria-labelledby="paths-title">
+    <div class="container">
+      <h2 class="section-headline" id="paths-title">Ready to Purchase Our Shutters?</h2>
+      <div class="paths-grid">
+        <div class="path-card" id="get-started">
+          <h3 class="card-title">For Homeowners</h3>
+          <p class="lead-text">Our shutters are sold through local dealers. Find one near you for a quote and measurements.</p>
+          <a href="https://www.onyxshutters.com/dealer-locator" class="btn-arrow btn-primary">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+        <div class="path-card" id="dealer-path">
+          <h3 class="card-title">For Dealers</h3>
+          <p class="lead-text">Request samples, visit our showroom or sign up to carry Onyx shutters.</p>
+          <a href="#contact-dealer" class="btn-arrow btn-primary">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer container">
+    <div class="footer-cols">
+      <div>
+        <p class="footer-tagline">The New Standard in<br>Window Coverings</p>
+      </div>
+      <div>
+        <h3 class="footer-col-heading">Products</h3>
+        <ul class="footer-links">
+          <li><a href="shutters.html" aria-current="page">Shutters</a></li>
+          <li><a href="indoor-shades.html">Indoor Shades</a></li>
+          <li><a href="outdoor-shades.html">Outdoor Shades</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-heading">Company</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#why-onyx">Why Onyx</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="dealers.html">For Dealers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer-col-heading">Connect</h3>
+        <ul class="footer-links">
+          <li><a href="#get-started">Contact</a></li>
+          <li><a href="#instagram">Instagram</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms of Use</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-logo">
+      <a href="index.html" style="display:inline-block"><img src="images/onyx-logo.svg" width="322" height="119" alt="Onyx home"></a>
+    </div>
+
+    <div class="footer-legal">
+      <span>© 2025 Onyx. All Rights Reserved.</span>
+      <span>Southern California Authorized Dealer Network</span>
+      <span>Made in the USA</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var menuBtn = document.querySelector('.mobile-menu-toggle');
+      var mainNav = document.getElementById('main-nav');
+      function setMenu(open) {
+        menuBtn.setAttribute('aria-expanded', String(open));
+        mainNav.classList.toggle('is-open', open);
+      }
+      menuBtn.addEventListener('click', function () {
+        setMenu(menuBtn.getAttribute('aria-expanded') !== 'true');
+      });
+      mainNav.addEventListener('click', function (event) {
+        if (event.target.closest('a')) setMenu(false);
+      });
+
+      // Shorten the header after scrolling. Two different thresholds stop it flickering,
+      // because shrinking the header shifts the page by a few pixels.
+      var header = document.querySelector('.site-header');
+      function sizeHeader() {
+        if (window.scrollY > 80) header.classList.add('is-scrolled');
+        else if (window.scrollY < 10) header.classList.remove('is-scrolled');
+      }
+      window.addEventListener('scroll', sizeHeader, { passive: true });
+      sizeHeader();
+
+      // Keeps the in-page links parked just under the header, whatever its height
+      new ResizeObserver(function () {
+        document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+      }).observe(header, { box: 'border-box' });  // padding changes count too
+    })();
+  </script>
+  <script type="module">
+    const status = document.querySelector('.louver-status');
+
+    // All measurements are in inches
+    const FRAME = { width: 36, height: 62, face: 1.4, depth: 1.7 };
+    const PANEL = { width: 33, height: 59, stile: 2.1, depth: 1.15 };
+    // Louver count and spacing for each size; the top and bottom rails take up the rest
+    const LAYOUTS = {
+      2.5: { count: 23, pitch: 2.26, top: 12 },
+      3.5: { count: 17, pitch: 3.1, top: 8 },
+      4.5: { count: 12, pitch: 4.35, top: 6 },
+      5.5: { count: 9, pitch: 5.15, top: 4 },
+    };
+    const FINISH = 0x8d746b;
+
+    try {
+      const THREE = await import('three');
+      const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
+      const { RoundedBoxGeometry } = await import('three/addons/geometries/RoundedBoxGeometry.js');
+
+      const grain = makeGrainTexture(THREE);
+      const wood = new THREE.MeshStandardMaterial({ color: FINISH, map: grain, bumpMap: grain, bumpScale: 0.35, roughness: 0.52 });
+      const metal = new THREE.MeshStandardMaterial({ color: 0xd8d6d2, metalness: 0.9, roughness: 0.3 });
+      const shared = { THREE, RoomEnvironment, RoundedBoxGeometry, wood, metal };
+      const previews = [...document.querySelectorAll('canvas[data-size]')].map((canvas) => makePreview(canvas, shared));
+
+      const inputs = ['top', 'bottom', 'turn'].map((id) => document.getElementById(id));
+      const [topInput, bottomInput, turnInput] = inputs;
+      const tiltWords = (tilt) => (tilt <= 10 ? 'Open' : tilt >= 70 ? 'Closed' : 'Partly open');
+
+      function update() {
+        const turn = Number(turnInput.value);
+        document.getElementById('top-value').textContent = tiltWords(Number(topInput.value));
+        document.getElementById('bottom-value').textContent = tiltWords(Number(bottomInput.value));
+        document.getElementById('turn-value').textContent = turn === 0 ? 'Straight on' : Math.abs(turn) + '° ' + (turn > 0 ? 'right' : 'left');
+        previews.forEach((preview) => preview.draw(Number(topInput.value), Number(bottomInput.value), turn));
+      }
+
+      inputs.forEach((input) => input.addEventListener('input', update));
+      new ResizeObserver(update).observe(document.querySelector('.sizes'));
+
+      // Dragging any shutter turns all four together
+      previews.forEach(({ canvas }) => {
+        let lastX = null;
+        canvas.addEventListener('pointerdown', (event) => { lastX = event.clientX; canvas.setPointerCapture(event.pointerId); });
+        canvas.addEventListener('pointermove', (event) => {
+          if (lastX === null) return;
+          const step = Math.round((event.clientX - lastX) / 3);
+          if (!step) return;
+          lastX = event.clientX;
+          turnInput.value = Number(turnInput.value) + step;
+          update();
+        });
+        ['pointerup', 'pointercancel'].forEach((type) => canvas.addEventListener(type, () => { lastX = null; }));
+      });
+
+      update();
+      status.hidden = true;
+
+      const layouts = [...document.querySelectorAll('canvas[data-layout]')].map((canvas) => makeLayout(canvas, shared));
+      const swingInput = document.getElementById('swing');
+      const panelTurnInput = document.getElementById('panel-turn');
+      function updateLayouts() {
+        const open = Number(swingInput.value);
+        const turn = Number(panelTurnInput.value);
+        document.getElementById('swing-value').textContent = open === 0 ? 'Closed' : open >= 90 ? 'Open' : 'Partly open';
+        document.getElementById('panel-turn-value').textContent = turn === 0 ? 'Straight on' : Math.abs(turn) + '\u00b0 ' + (turn > 0 ? 'right' : 'left');
+        layouts.forEach((layout) => layout.draw(open, turn));
+      }
+      [swingInput, panelTurnInput].forEach((input) => input.addEventListener('input', updateLayouts));
+      new ResizeObserver(updateLayouts).observe(document.querySelector('.pl-3d .sizes'));
+      updateLayouts();
+      document.querySelector('.pl-status').hidden = true;
+
+      const doors = [...document.querySelectorAll('canvas[data-door]')].map((canvas) => makeDoor(canvas, shared));
+      const [slideInput, doorTiltInput, doorTurnInput] = ['slide', 'door-tilt', 'door-turn'].map((id) => document.getElementById(id));
+      function updateDoors() {
+        const slide = Number(slideInput.value), tilt = Number(doorTiltInput.value), turn = Number(doorTurnInput.value);
+        document.getElementById('slide-value').textContent = slide === 0 ? 'Closed' : slide >= 90 ? 'Open' : 'Partly open';
+        document.getElementById('door-tilt-value').textContent = tiltWords(tilt);
+        document.getElementById('door-turn-value').textContent = turn === 0 ? 'Straight on' : Math.abs(turn) + '\u00b0 ' + (turn > 0 ? 'right' : 'left');
+        document.querySelector('.door-note').textContent = slide > 0 && tilt < 70 ? 'Louvers closed so the panels can pass.' : '';
+        doors.forEach((door) => door.draw(slide, tilt, turn));
+      }
+      [slideInput, doorTiltInput, doorTurnInput].forEach((input) => input.addEventListener('input', updateDoors));
+      new ResizeObserver(updateDoors).observe(document.querySelector('.door-3d .sizes'));
+      updateDoors();
+      document.querySelector('.door-status').hidden = true;
+
+    } catch (error) {
+      console.error(error);
+      status.textContent = 'The 3D preview couldn’t load. Check your internet connection, then reload the page.';
+      document.querySelector('.pl-status').textContent = status.textContent;
+      document.querySelector('.door-status').textContent = status.textContent;
+    }
+
+    function makePreview(canvas, { THREE, RoomEnvironment, RoundedBoxGeometry, wood, metal }) {
+      const size = Number(canvas.dataset.size);
+      const layout = LAYOUTS[size];
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.NeutralToneMapping;
+
+      const scene = new THREE.Scene();
+      // Soft light bouncing around a room, which gives surfaces natural shading
+      const pmrem = new THREE.PMREMGenerator(renderer);
+      scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environmentIntensity = 0.55;
+
+      // A long lens keeps the shutter looking straight, like a catalog photo
+      const camera = new THREE.PerspectiveCamera(12, 40 / 66, 10, 1000);
+
+      const sun = new THREE.DirectionalLight(0xfff4e6, 2.4);
+      sun.position.set(-34, 62, 80);
+      sun.castShadow = true;
+      sun.shadow.mapSize.set(2048, 2048);
+      Object.assign(sun.shadow.camera, { left: -36, right: 36, top: 44, bottom: -44, near: 20, far: 220 });
+      sun.shadow.bias = -0.0004;
+      sun.shadow.normalBias = 0.05;
+      scene.add(sun);
+
+      const shutter = new THREE.Group();
+      scene.add(shutter);
+
+      function addMesh(geometry, material, x, y, z = 0) {
+        const mesh = new THREE.Mesh(geometry, material);
+        mesh.position.set(x, y, z);
+        mesh.castShadow = mesh.receiveShadow = true;
+        shutter.add(mesh);
+        return mesh;
+      }
+
+      // Wood grain runs along the length of each piece
+      function alignGrain(geometry, lengthAxis) {
+        const position = geometry.attributes.position;
+        const uv = geometry.attributes.uv;
+        for (let i = 0; i < position.count; i++) {
+          const x = position.getX(i), y = position.getY(i), z = position.getZ(i);
+          uv.setXY(i, (lengthAxis === 'x' ? x : y) / 28, ((lengthAxis === 'x' ? y : x) + z) / 9);
+        }
+        return geometry;
+      }
+
+      const board = (width, height, depth, axis) => alignGrain(new RoundedBoxGeometry(width, height, depth, 2, 0.14), axis);
+
+      // Outer frame with mitered corners
+      const outerX = FRAME.width / 2, outerY = FRAME.height / 2;
+      const innerX = outerX - FRAME.face, innerY = outerY - FRAME.face;
+      [
+        { points: [[-outerX, outerY], [outerX, outerY], [innerX, innerY], [-innerX, innerY]], axis: 'x' },
+        { points: [[-outerX, -outerY], [-innerX, -innerY], [innerX, -innerY], [outerX, -outerY]], axis: 'x' },
+        { points: [[-outerX, outerY], [-innerX, innerY], [-innerX, -innerY], [-outerX, -outerY]], axis: 'y' },
+        { points: [[outerX, outerY], [outerX, -outerY], [innerX, -innerY], [innerX, innerY]], axis: 'y' },
+      ].forEach(({ points, axis }) => {
+        const shape = new THREE.Shape(points.map(([x, y]) => new THREE.Vector2(x, y)));
+        const geometry = new THREE.ExtrudeGeometry(shape, { depth: FRAME.depth, bevelEnabled: true, bevelThickness: 0.18, bevelSize: 0.14, bevelOffset: -0.14, bevelSegments: 3 });
+        geometry.translate(0, 0, -FRAME.depth / 2);
+        addMesh(alignGrain(geometry, axis), wood, 0, 0);
+      });
+
+      // Panel: two upright stiles and a rail at the top and bottom
+      const openWidth = PANEL.width - PANEL.stile * 2;
+      const openHeight = layout.count * layout.pitch;
+      const railHeight = (PANEL.height - openHeight) / 2;
+      [-1, 1].forEach((side) => {
+        addMesh(board(PANEL.stile, PANEL.height, PANEL.depth, 'y'), wood, side * (PANEL.width - PANEL.stile) / 2, 0);
+        addMesh(board(openWidth, railHeight, PANEL.depth, 'x'), wood, 0, side * (PANEL.height - railHeight) / 2);
+      });
+
+      // Hinges on the left side
+      [-0.34, 0, 0.34].forEach((place) => {
+        addMesh(new THREE.CylinderGeometry(0.17, 0.17, 2.4, 16), metal, -PANEL.width / 2 - 0.1, PANEL.height * place, FRAME.depth / 2 + 0.12);
+      });
+
+      // Louvers have an oval cross-section, like a real shutter slat
+      const oval = new THREE.Shape();
+      oval.absellipse(0, 0, size / 2, 0.22, 0, Math.PI * 2);
+      const length = openWidth - 0.08;
+      const slat = new THREE.ExtrudeGeometry(oval, { depth: length, bevelEnabled: false, curveSegments: 32 });
+      slat.translate(0, 0, -length / 2);
+      slat.rotateY(Math.PI / 2);
+      alignGrain(slat, 'x');
+
+      const louvers = [];
+      for (let i = 0; i < layout.count; i++) {
+        louvers.push(addMesh(slat, wood, 0, openHeight / 2 - layout.pitch * (i + 0.5)));
+      }
+
+      function draw(topTilt, bottomTilt, turn) {
+        const width = canvas.clientWidth;
+        const height = canvas.clientHeight;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.setSize(width, height, false);
+        camera.aspect = width / height;
+        camera.position.set(0, 0, 66 / 2 / Math.tan(THREE.MathUtils.degToRad(6)));
+        camera.updateProjectionMatrix();
+        shutter.rotation.y = THREE.MathUtils.degToRad(turn);
+        louvers.forEach((louver, i) => {
+          louver.rotation.x = THREE.MathUtils.degToRad(i < layout.top ? topTilt : bottomTilt);
+        });
+        renderer.render(scene, camera);
+      }
+      return { canvas, draw };
+    }
+
+    // A window with swinging panels. L = hinged left, R = hinged right, T = post.
+    function makeLayout(canvas, { THREE, RoomEnvironment, RoundedBoxGeometry, wood, metal }) {
+      const code = canvas.dataset.layout;
+      const HEIGHT = 59, FACE = 1.4, DEPTH = 1.7, THICK = 1.15, POST = 2;
+      const panelWidth = { L: 30, R: 30, LR: 24, LLRR: 18, LTLRTR: 18 }[code];
+
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.NeutralToneMapping;
+      const scene = new THREE.Scene();
+      scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environmentIntensity = 0.55;
+      const camera = new THREE.PerspectiveCamera(12, 90 / 70, 10, 1000);
+      const sun = new THREE.DirectionalLight(0xfff4e6, 2.4);
+      sun.position.set(-34, 62, 80);
+      sun.castShadow = true;
+      sun.shadow.mapSize.set(1024, 1024);
+      Object.assign(sun.shadow.camera, { left: -50, right: 50, top: 44, bottom: -44, near: 20, far: 220 });
+      sun.shadow.bias = -0.0004;
+      sun.shadow.normalBias = 0.05;
+      scene.add(sun);
+
+      const unit = new THREE.Group();
+      scene.add(unit);
+
+      function addMesh(parent, geometry, material, x, y, z = 0) {
+        const mesh = new THREE.Mesh(geometry, material);
+        mesh.position.set(x, y, z);
+        mesh.castShadow = mesh.receiveShadow = true;
+        parent.add(mesh);
+        return mesh;
+      }
+      function alignGrain(geometry, lengthAxis) {
+        const position = geometry.attributes.position, uv = geometry.attributes.uv;
+        for (let i = 0; i < position.count; i++) {
+          const x = position.getX(i), y = position.getY(i), z = position.getZ(i);
+          uv.setXY(i, (lengthAxis === 'x' ? x : y) / 28, ((lengthAxis === 'x' ? y : x) + z) / 9);
+        }
+        return geometry;
+      }
+      const board = (width, height, depth, axis) => alignGrain(new RoundedBoxGeometry(width, height, depth, 2, 0.14), axis);
+
+      // 3.5 inch oval louvers, held partly open
+      function makePanel(parent, direction) {
+        const stile = 1.8, openHeight = 17 * 3.1, rail = (HEIGHT - openHeight) / 2;
+        const centre = direction * panelWidth / 2;
+        [-1, 1].forEach((side) => {
+          addMesh(parent, board(stile, HEIGHT, THICK, 'y'), wood, centre + side * (panelWidth - stile) / 2, 0);
+          addMesh(parent, board(panelWidth - stile * 2, rail, THICK, 'x'), wood, centre, side * (HEIGHT - rail) / 2);
+        });
+        const oval = new THREE.Shape();
+        oval.absellipse(0, 0, 1.75, 0.22, 0, Math.PI * 2);
+        const length = panelWidth - stile * 2 - 0.08;
+        const slat = new THREE.ExtrudeGeometry(oval, { depth: length, bevelEnabled: false, curveSegments: 24 });
+        slat.translate(0, 0, -length / 2);
+        slat.rotateY(Math.PI / 2);
+        alignGrain(slat, 'x');
+        for (let i = 0; i < 17; i++) {
+          addMesh(parent, slat, wood, centre, openHeight / 2 - 3.1 * (i + 0.5)).rotation.x = THREE.MathUtils.degToRad(35);
+        }
+      }
+      function addHinges(parent, x) {
+        [-0.34, 0, 0.34].forEach((place) => addMesh(parent, new THREE.CylinderGeometry(0.3, 0.3, 3, 16), metal, x, HEIGHT * place, THICK / 2 + 0.25));
+      }
+
+      const folding = code === 'LLRR';
+      const parts = [...code];
+      const innerWidth = parts.reduce((sum, part) => sum + (part === 'T' ? POST : panelWidth), 0);
+      const swinging = [];
+      let x = -innerWidth / 2;
+      parts.forEach((part, index) => {
+        if (part === 'T') {
+          addMesh(unit, board(POST, HEIGHT, DEPTH, 'y'), wood, x + POST / 2, 0);
+          x += POST;
+          return;
+        }
+        // direction is the way the panel reaches from its hinge: right for L, left for R
+        const direction = part === 'L' ? 1 : -1;
+        const isSecondOfPair = folding && (index === 1 || index === 2);
+        if (!isSecondOfPair) {
+          const hinge = new THREE.Group();
+          hinge.position.set(part === 'L' ? x : x + panelWidth, 0, DEPTH / 2);
+          unit.add(hinge);
+          makePanel(hinge, direction);
+          addHinges(hinge, 0);
+          swinging.push({ group: hinge, turn: -direction });
+          if (folding) {
+            // the partner panel hangs off the free edge and folds back, like an accordion
+            const partner = new THREE.Group();
+            partner.position.x = direction * panelWidth;
+            hinge.add(partner);
+            makePanel(partner, direction);
+            addHinges(partner, 0);
+            swinging.push({ group: partner, turn: direction * 2 });
+          }
+        }
+        x += panelWidth;
+      });
+
+      // Outer frame with mitered corners
+      const innerX = innerWidth / 2, innerY = HEIGHT / 2, outerX = innerX + FACE, outerY = innerY + FACE;
+      [
+        { points: [[-outerX, outerY], [outerX, outerY], [innerX, innerY], [-innerX, innerY]], axis: 'x' },
+        { points: [[-outerX, -outerY], [-innerX, -innerY], [innerX, -innerY], [outerX, -outerY]], axis: 'x' },
+        { points: [[-outerX, outerY], [-innerX, innerY], [-innerX, -innerY], [-outerX, -outerY]], axis: 'y' },
+        { points: [[outerX, outerY], [outerX, -outerY], [innerX, -innerY], [innerX, innerY]], axis: 'y' },
+      ].forEach(({ points, axis }) => {
+        const shape = new THREE.Shape(points.map(([px, py]) => new THREE.Vector2(px, py)));
+        const geometry = new THREE.ExtrudeGeometry(shape, { depth: DEPTH, bevelEnabled: true, bevelThickness: 0.18, bevelSize: 0.14, bevelOffset: -0.14, bevelSegments: 3 });
+        geometry.translate(0, 0, -DEPTH / 2);
+        addMesh(unit, alignGrain(geometry, axis), wood, 0, 0);
+      });
+
+      function draw(open, turn) {
+        const width = canvas.clientWidth, height = canvas.clientHeight;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.setSize(width, height, false);
+        camera.aspect = width / height;
+        // viewed from slightly above, so the swing toward you is easy to see
+        const distance = 76 / 2 / Math.tan(THREE.MathUtils.degToRad(6));
+        const lift = THREE.MathUtils.degToRad(12);
+        camera.position.set(0, distance * Math.sin(lift), distance * Math.cos(lift));
+        camera.lookAt(0, 0, 0);
+        camera.updateProjectionMatrix();
+        unit.rotation.y = THREE.MathUtils.degToRad(turn);
+        const angle = THREE.MathUtils.degToRad(open * 0.75);
+        swinging.forEach(({ group, turn: way }) => { group.rotation.y = way * angle; });
+        renderer.render(scene, camera);
+      }
+
+      // Dragging a window turns them all, as with the louvers
+      let lastX = null;
+      canvas.addEventListener('pointerdown', (event) => { lastX = event.clientX; canvas.setPointerCapture(event.pointerId); });
+      canvas.addEventListener('pointermove', (event) => {
+        if (lastX === null) return;
+        const step = Math.round((event.clientX - lastX) / 3);
+        if (!step) return;
+        lastX = event.clientX;
+        const input = document.getElementById('panel-turn');
+        input.value = Number(input.value) + step;
+        input.dispatchEvent(new Event('input'));
+      });
+      ['pointerup', 'pointercancel'].forEach((type) => canvas.addEventListener(type, () => { lastX = null; }));
+      return { draw };
+    }
+
+    // Tall shutters for sliding doors: two bypass tracks and a bi-fold
+    function makeDoor(canvas, { THREE, RoomEnvironment, RoundedBoxGeometry, wood, metal }) {
+      const kind = canvas.dataset.door;
+      const WIDTH = 47, HEIGHT = 76, FACE = 1.4, THICK = 1.15, PITCH = 3.1, COUNT = 22;
+      // distance between the two tracks: nearly touching, or wide enough to clear open louvers
+      const GAP = kind === 'open' ? 4.4 : 1.3;
+      const depth = kind === 'bifold' ? 1.7 : GAP + 1.9;
+
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.NeutralToneMapping;
+      const scene = new THREE.Scene();
+      scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environmentIntensity = 0.55;
+      const camera = new THREE.PerspectiveCamera(12, 70 / 92, 10, 2000);
+      const sun = new THREE.DirectionalLight(0xfff4e6, 2.4);
+      sun.position.set(-34, 62, 80);
+      sun.castShadow = true;
+      sun.shadow.mapSize.set(1024, 1024);
+      Object.assign(sun.shadow.camera, { left: -45, right: 45, top: 55, bottom: -55, near: 20, far: 240 });
+      sun.shadow.bias = -0.0004;
+      sun.shadow.normalBias = 0.05;
+      scene.add(sun);
+
+      const unit = new THREE.Group();
+      scene.add(unit);
+      const louvers = [];
+
+      function addMesh(parent, geometry, material, x, y, z = 0) {
+        const mesh = new THREE.Mesh(geometry, material);
+        mesh.position.set(x, y, z);
+        mesh.castShadow = mesh.receiveShadow = true;
+        parent.add(mesh);
+        return mesh;
+      }
+      function alignGrain(geometry, lengthAxis) {
+        const position = geometry.attributes.position, uv = geometry.attributes.uv;
+        for (let i = 0; i < position.count; i++) {
+          const x = position.getX(i), y = position.getY(i), z = position.getZ(i);
+          uv.setXY(i, (lengthAxis === 'x' ? x : y) / 28, ((lengthAxis === 'x' ? y : x) + z) / 9);
+        }
+        return geometry;
+      }
+      const board = (width, height, thickness, axis) => alignGrain(new RoundedBoxGeometry(width, height, thickness, 2, 0.14), axis);
+
+      function makePanel(parent, width, centre) {
+        const stile = 1.8, openHeight = COUNT * PITCH, rail = (HEIGHT - openHeight) / 2;
+        [-1, 1].forEach((side) => {
+          addMesh(parent, board(stile, HEIGHT, THICK, 'y'), wood, centre + side * (width - stile) / 2, 0);
+          addMesh(parent, board(width - stile * 2, rail, THICK, 'x'), wood, centre, side * (HEIGHT - rail) / 2);
+        });
+        const oval = new THREE.Shape();
+        oval.absellipse(0, 0, 1.75, 0.22, 0, Math.PI * 2);
+        const length = width - stile * 2 - 0.08;
+        const slat = new THREE.ExtrudeGeometry(oval, { depth: length, bevelEnabled: false, curveSegments: 24 });
+        slat.translate(0, 0, -length / 2);
+        slat.rotateY(Math.PI / 2);
+        alignGrain(slat, 'x');
+        for (let i = 0; i < COUNT; i++) louvers.push(addMesh(parent, slat, wood, centre, openHeight / 2 - PITCH * (i + 0.5)));
+      }
+
+      // Frame: head and sill run the depth of the tracks, with a jamb on each side
+      [-1, 1].forEach((side) => {
+        addMesh(unit, board(WIDTH + FACE * 2, FACE, depth, 'x'), wood, 0, side * (HEIGHT + FACE) / 2);
+        addMesh(unit, board(FACE, HEIGHT, depth, 'y'), wood, side * (WIDTH + FACE) / 2, 0);
+      });
+
+      let slideTo;
+      if (kind === 'bifold') {
+        const width = WIDTH / 4;
+        const folds = [1, -1].map((direction) => {
+          const hinge = new THREE.Group();
+          hinge.position.set(-direction * WIDTH / 2, 0, depth / 2);
+          unit.add(hinge);
+          makePanel(hinge, width, direction * width / 2);
+          const partner = new THREE.Group();
+          partner.position.x = direction * width;
+          hinge.add(partner);
+          makePanel(partner, width, direction * width / 2);
+          [-0.32, 0, 0.32].forEach((place) => addMesh(partner, new THREE.CylinderGeometry(0.3, 0.3, 3, 16), metal, 0, HEIGHT * place, THICK / 2 + 0.2));
+          return { hinge, partner, direction };
+        });
+        slideTo = (amount) => folds.forEach(({ hinge, partner, direction }) => {
+          const angle = THREE.MathUtils.degToRad(amount * 86);
+          hinge.rotation.y = -direction * angle;
+          partner.rotation.y = direction * angle * 2;
+        });
+      } else {
+        const width = WIDTH / 2 + 0.6;
+        const back = new THREE.Group(), front = new THREE.Group();
+        back.position.set(-(WIDTH - width) / 2, 0, -GAP / 2);
+        front.position.z = GAP / 2;
+        unit.add(back, front);
+        makePanel(back, width, 0);
+        makePanel(front, width, 0);
+        // the front panel travels from the right side across to the left
+        slideTo = (amount) => { front.position.x = (WIDTH - width) / 2 - amount * (WIDTH - width); };
+      }
+
+      function draw(slide, tilt, turn) {
+        const width = canvas.clientWidth, height = canvas.clientHeight;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+        renderer.setSize(width, height, false);
+        camera.aspect = width / height;
+        const distance = 92 / 2 / Math.tan(THREE.MathUtils.degToRad(6));
+        const lift = THREE.MathUtils.degToRad(10);
+        camera.position.set(0, distance * Math.sin(lift), distance * Math.cos(lift));
+        camera.lookAt(0, 0, 0);
+        camera.updateProjectionMatrix();
+        unit.rotation.y = THREE.MathUtils.degToRad(turn);
+        slideTo(slide / 100);
+        // a closed bypass cannot move with open louvers, so they shut as soon as it slides
+        const shown = kind === 'closed' && slide > 0 ? 80 : tilt;
+        louvers.forEach((louver) => { louver.rotation.x = THREE.MathUtils.degToRad(shown); });
+        renderer.render(scene, camera);
+      }
+      return { draw };
+    }
+
+    // Fine streaks drawn on a small canvas stand in for brushed wood grain
+    function makeGrainTexture(THREE) {
+      const art = document.createElement('canvas');
+      art.width = 1024;
+      art.height = 512;
+      const brush = art.getContext('2d');
+      brush.fillStyle = '#ececec';
+      brush.fillRect(0, 0, art.width, art.height);
+      let seed = 7;
+      const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      for (let i = 0; i < 5200; i++) {
+        const shade = random() > 0.5 ? 255 : 120;
+        brush.fillStyle = `rgba(${shade}, ${shade}, ${shade}, ${0.06 + random() * 0.11})`;
+        const x = random() * art.width, y = random() * art.height, length = 20 + random() * 220, thickness = 0.6 + random() * 1.6;
+        // Draw each streak twice so the texture repeats without a visible seam
+        brush.fillRect(x, y, length, thickness);
+        brush.fillRect(x - art.width, y, length, thickness);
+      }
+      const texture = new THREE.CanvasTexture(art);
+      texture.wrapS = texture.wrapT = THREE.RepeatWrapping;
+      texture.colorSpace = THREE.SRGBColorSpace;
+      texture.anisotropy = 8;
+      return texture;
+    }
+  </script>
+  <script>
+    // Marks the side-nav group and subsection being read
+    (function () {
+      var groups = Array.prototype.slice.call(document.querySelectorAll('.page-nav-group'));
+      var items = groups.map(function (group) {
+        var main = group.querySelector('.page-nav-main');
+        var subs = Array.prototype.slice.call(group.querySelectorAll('.page-nav-sub')).map(function (link) {
+          return { link: link, target: document.querySelector(link.getAttribute('href')) };
+        });
+        return { group: group, main: main, target: document.querySelector(main.getAttribute('href')), subs: subs };
+      });
+      function passed(el) { return el && el.getBoundingClientRect().top <= window.innerHeight * 0.35; }
+      function mark() {
+        var current = 0;
+        items.forEach(function (item, i) { if (passed(item.target)) current = i; });
+        items.forEach(function (item, i) {
+          var active = i === current, subCurrent = -1;
+          if (active) item.subs.forEach(function (sub, j) { if (passed(sub.target)) subCurrent = j; });
+          item.group.classList.toggle('is-active', active);
+          item.group.classList.toggle('has-sub-current', subCurrent > -1);
+          if (active) item.main.setAttribute('aria-current', 'true'); else item.main.removeAttribute('aria-current');
+          item.subs.forEach(function (sub, j) {
+            if (j === subCurrent) sub.link.setAttribute('aria-current', 'true'); else sub.link.removeAttribute('aria-current');
+          });
+        });
+      }
+      window.addEventListener('scroll', mark, { passive: true });
+      window.addEventListener('resize', mark);
+      mark();
+    })();
+  </script>
+
+  <script>
+    document.querySelectorAll('.faq-trigger').forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        var item = trigger.closest('.faq-item');
+        var isOpen = item.classList.contains('is-open');
+        item.classList.toggle('is-open', !isOpen);
+        trigger.setAttribute('aria-expanded', String(!isOpen));
+      });
+    });
+  </script>
+</body>
+</html>
