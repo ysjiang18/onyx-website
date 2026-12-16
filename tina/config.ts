@@ -2,6 +2,7 @@
 // page content files. It is safe to edit by hand from here on.
 import { defineConfig } from "tinacms";
 
+// Edits save to the staging branch (set in netlify.toml). Merge staging into main to publish.
 const branch = process.env.TINA_BRANCH || process.env.HEAD || process.env.VERCEL_GIT_COMMIT_REF || "main";
 
 export default defineConfig({

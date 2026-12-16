@@ -4,6 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # TinaCMS saves every edit to the staging branch, on both the live site and the staging preview.
+  TINA_BRANCH = "staging"
 
 # Old live URLs that were merged into other pages
 [[redirects]]

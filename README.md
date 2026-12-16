@@ -1,12 +1,12 @@
 # onyx-website
 
-The Onyx US website. [Eleventy](https://www.11ty.dev/) builds the pages, and [TinaCMS](https://tina.io/) lets the team edit text, images, blog posts, FAQs and the dealer list without touching code. Every edit made in TinaCMS is saved to this GitHub repo, and the site rebuilds on its own.
+The Onyx US website. [Eleventy](https://www.11ty.dev/) builds the pages, and [TinaCMS](https://tina.io/) lets the team edit text, images, blog posts, FAQs and the dealer list without touching code. Every edit made in TinaCMS is saved to the `staging` branch of this repo for review, then published by merging into `main`.
 
 Page file names match the live URLs on onyxshutters.com (for example `shutters.html` is served at `/shutters`), so search rankings carry over.
 
 ## Editing the site
 
-Go to `/admin` on the live site (for example `https://www.onyxshutters.com/admin`) and sign in with your Tina Cloud account. You'll see:
+Go to `/admin` on the live site (for example `https://www.onyxshutters.com/admin`) and sign in with your Tina Cloud account. Edits go to the staging preview first (see **Staging and publishing** below). You'll see:
 
 | In TinaCMS | What it controls |
 | --- | --- |
@@ -42,6 +42,17 @@ Connect the repo, then add two environment variables: `TINA_CLIENT_ID` and `TINA
 - **Vercel:** `vercel.json` (same build, clean URLs, redirects).
 
 Without the two variables the site still builds; only `/admin` is skipped.
+
+### 3. Staging and publishing
+
+Edits in TinaCMS save to the `staging` branch, not straight to the live site.
+
+1. In Netlify, go to **Site configuration > Build & deploy > Branches and deploy contexts**. Set the production branch to `main`, and under **Branch deploys** add `staging`.
+2. In Tina Cloud, make sure the project indexes the `staging` branch.
+
+Netlify then keeps a private preview at `staging--<your-site>.netlify.app`, which updates about a minute after each save. Staging and pull request previews are hidden from search engines. Reviewers can leave comments on preview pages with Netlify's comment toolbar.
+
+**To publish,** open a pull request from `staging` into `main` on GitHub and merge it. The live site updates in about a minute.
 
 ### Running it locally
 
