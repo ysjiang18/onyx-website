@@ -1,0 +1,16 @@
+{
+  "question": "What Happens If an Order Isn’t Right?",
+  "answer": "More than 98% of Onyx orders are right the first time. When one isn’t, you reach a real person, with no phone trees. [Apply to become a dealer](window-treatment-dealers.html) to learn more about our support.",
+  "audience": [
+    "dealers"
+  ],
+  "topic": "Ordering and Support",
+  "onFaqPage": true,
+  "faqPageOrder": 24,
+  "pages": [
+    {
+      "page": "index",
+      "position": 7
+    }
+  ]
+}

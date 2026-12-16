@@ -1,0 +1,24 @@
+[build]
+  command = "npm run build"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Old live URLs that were merged into other pages
+[[redirects]]
+  from = "/become-a-dealer"
+  to = "/window-treatment-dealers#apply"
+  status = 301
+[[redirects]]
+  from = "/roller-shades"
+  to = "/shades#roller"
+  status = 301
+[[redirects]]
+  from = "/shutters-shades-faq-products-lead-times-dealer-support-onyx"
+  to = "/faq"
+  status = 301
+[[redirects]]
+  from = "/blog/shutter-shade-blog-1/tag/*"
+  to = "/blog"
+  status = 301

@@ -1,49 +1,114 @@
 # onyx-website
 
-Static HTML for the ONYX US website redesign. Each file is named after the page's live URL on onyxshutters.com, so search rankings carry over.
+The Onyx US website. [Eleventy](https://www.11ty.dev/) builds the pages, and [TinaCMS](https://tina.io/) lets the team edit text, images, blog posts, FAQs and the dealer list without touching code. Every edit made in TinaCMS is saved to this GitHub repo, and the site rebuilds on its own.
+
+Page file names match the live URLs on onyxshutters.com (for example `shutters.html` is served at `/shutters`), so search rankings carry over.
+
+## Editing the site
+
+Go to `/admin` on the live site (for example `https://www.onyxshutters.com/admin`) and sign in with your Tina Cloud account. You'll see:
+
+| In TinaCMS | What it controls |
+| --- | --- |
+| **Blog articles** | Each article's text, images, cover, topics, date and search details. Add or delete articles here. |
+| **FAQs** | Every question and answer on the site. **Show on the FAQ page** and **Also show on** decide where each one appears, and **Who it's for** sets the Homeowners and Dealers filter on `/faq`. |
+| **Dealers (Find a Dealer)** | The dealer list on `/dealer-locator`, including service areas and sort order. |
+| **Header, footer and blog labels** | Menu, footer and labels shared by every page. |
+| **Blog topics** | The topic filters on `/blog`. |
+| **Page: ...** | All the copy and photos on each page, grouped by section. Field names start with a preview of the current text so it's easy to find. |
+
+Text fields marked "Supports **bold**, _italic_ and [links](page.html)" use Markdown. A few fields contain HTML tags; edit the words and leave the tags in place. Upload or replace photos from any image field. They're stored in `public/images`.
+
+### What needs a developer
+
+- Adding a new section, card or row to a page (existing text and photos are editable, but the layout is fixed).
+- Text that a script writes on the page, such as Find a Dealer messages, form error messages and the shade fabric and color lists.
+- Link destinations on buttons and menu items.
+
+## Setup
+
+### 1. Tina Cloud (free plan)
+
+1. Sign in at [app.tina.io](https://app.tina.io) with GitHub and create a project from this repo.
+2. Under **Configuration**, set the site URL, and add the branch you deploy from.
+3. Copy the **Client ID**, and create a **Content (read-only) token** under **Tokens**.
+4. Invite editors under **Collaborators**.
+
+### 2. Netlify or Vercel
+
+Connect the repo, then add two environment variables: `TINA_CLIENT_ID` and `TINA_TOKEN`. Settings are already in the repo:
+
+- **Netlify:** `netlify.toml` (build `npm run build`, publish `_site`, Node 22, redirects).
+- **Vercel:** `vercel.json` (same build, clean URLs, redirects).
+
+Without the two variables the site still builds; only `/admin` is skipped.
+
+### Running it locally
+
+```bash
+npm install
+npm run dev        # site at http://localhost:8080, editor at http://localhost:8080/admin/
+```
+
+Locally, TinaCMS saves straight to the files in `content/`, with no sign-in. Commit and push the changes as usual.
+
+## How it's organized
+
+| Folder | What's in it |
+| --- | --- |
+| `content/pages/` | Copy and image paths for each page, one JSON file per page |
+| `content/blog/` | Blog articles, one Markdown file each |
+| `content/faqs/` | FAQs, one JSON file each |
+| `content/dealers/dealers.json` | Dealer list (also published at `/data/dealers.json`) |
+| `content/site/` | Header, footer, blog labels and blog topics |
+| `src/` | Page templates. Placeholders like `{{ c.hero.f3 }}` pull text from `content/pages/` |
+| `public/` | Images and the Find a Dealer ZIP and city data, copied to the site as is |
+| `tina/config.ts` | The TinaCMS editor setup |
+| `eleventy.config.js` | Build setup: Markdown, FAQ placement, blog list and related articles |
+| `tools/` | `compare.py` checks a build against a saved copy of the site. `migration/` has the one-time scripts that converted the static HTML |
 
 ## Pages
 
-| Live URL | File | Notes |
+| Live URL | Template | Notes |
 | --- | --- | --- |
-| / | index.html | Home |
-| /shutters | shutters.html | |
-| /shades | shades.html | Indoor shades |
-| /outdoor-shades | outdoor-shades.html | |
-| /blog | blog.html | Blog index ("Guides" in the nav). Article links point to the existing /blog/... posts, which keep their URLs. |
-| /window-treatment-dealers | window-treatment-dealers.html | Dealer program, plus the sample kit, showroom visit and dealer application form |
-| /blog/shutter-shade-blog-1/&lt;article&gt; | blog/shutter-shade-blog-1/&lt;article&gt;.html | 13 article pages. Same URLs as the live posts. Text matches the live posts, except How to Clean and Maintain Window Treatments, which was rewritten. Topic filters on /blog use `?topic=`. |
-| /dealer-locator | dealer-locator.html | Dealer locator. Dealer data is in data/dealers.json. |
-| /contact-us | contact-us.html | Contact form and contact details |
-| (dealer portal) | dealer-login.html | New design for the sign-in page at admin.onyxshutters.com. The portal menu (Place Order, Track Order, ...) is left off until a dealer signs in. |
-| /privacy-policy | privacy-policy.html | Privacy Policy, linked from the footer only. Have it reviewed before launch, and set the effective date to the launch day. |
+| / | src/index.njk | Home |
+| /shutters | src/shutters.njk | |
+| /shades | src/shades.njk | Indoor shades |
+| /outdoor-shades | src/outdoor-shades.njk | |
+| /window-treatment-dealers | src/window-treatment-dealers.njk | Dealer program, showroom visit and dealer application |
+| /dealer-locator | src/dealer-locator.njk | Find a Dealer. Dealers come from `content/dealers/dealers.json` |
+| /faq | src/faq.njk | All FAQs, with a Homeowners and Dealers filter |
+| /contact-us | src/contact-us.njk | |
+| /blog | src/blog.njk | Article cards and topic filters are built from `content/blog/` |
+| /blog/shutter-shade-blog-1/&lt;article&gt; | src/blog-articles.njk | One page per file in `content/blog/`, same URLs as the live posts |
+| /privacy-policy | src/privacy-policy.njk | Have it reviewed before launch, and set the effective date to the launch day |
+| (dealer portal) | src/dealer-login.njk | New design for the sign-in page at admin.onyxshutters.com |
 
-Links between pages use the .html file names. When moving pages into Odoo, drop the .html (for example, shutters.html becomes /shutters).
+## Redirects (301)
 
-## Redirects to add (301)
+Already set in `netlify.toml` and `vercel.json`:
 
-These live pages were merged into the pages above:
-
-| Old URL | Redirect to |
+| Old URL | Redirects to |
 | --- | --- |
 | /become-a-dealer | /window-treatment-dealers#apply |
 | /roller-shades | /shades#roller |
-| /shutters-shades-faq-products-lead-times-dealer-support-onyx | /#faq |
-| /blog/shutter-shade-blog-1/tag/* (old tag pages) | /blog |
+| /shutters-shades-faq-products-lead-times-dealer-support-onyx | /faq |
+| /blog/shutter-shade-blog-1/tag/* | /blog |
 
 ## Still to build
 
-- **Contact form.** contact-us.html has the same fields as the live form. Set the form's `data-endpoint` to the Odoo form URL and it posts there and shows the success screen.
-- **Sample kits removed.** Sample books are $125 each and the site has no checkout, so the sample kit option was removed from the dealer form. Its hidden markup and code paths (`data-for="sample"`) are unused and can be deleted.
-- **Dealer form submission.** Set `data-endpoint` on the form in window-treatment-dealers.html to the Odoo website form URL. It then posts every field, including the resale certificate file, and shows the success screen, or an error if the send fails.
-- **Dealer locator data and search.** The locator reuses the logic from onyxdealers.netlify.app. Dealers are sorted by a `priority` rank (1 is first). California and Texas ZIP codes are looked up in `data/zips.js` (US Census ZIP code centers and counties, public domain), so those searches need no outside service. Onyx has no dealers in other states, so any other ZIP code shows no results. No outside geocoding service is used. If the Esri map tiles can't load, the locator draws a simple outline map from `data/basemap.js` (US Census boundaries) so dealers still show in context. To refresh the ZIP list, rebuild it from the latest Census ZCTA Gazetteer and ZCTA-to-county files.
+- **Contact form.** Set the form's `data-endpoint` in `src/contact-us.njk` to the form URL (Odoo, or another form service). It then posts there and shows the success screen.
+- **Dealer form submission.** Set `data-endpoint` on the form in `src/window-treatment-dealers.njk`. It posts every field, including the resale certificate file, and shows the success screen, or an error if the send fails.
+- **Sample kit code.** Sample kits aren't offered, so the dealer form's hidden sample kit markup and code (`data-for="sample"`) is unused and can be deleted.
+- **Dealer locator data and search.** Dealers are sorted by `priority` (1 is first). California and Texas ZIP codes and cities are looked up in `public/data/zips.js` and `public/data/cities.js` (US Census, public domain), so searches need no outside service. Other states show no results. If the Esri map tiles can't load, the locator draws an outline map from `public/data/basemap.js`.
 
 ## Launch checklist
 
-- [ ] **Connect both forms before launch.** Until `data-endpoint` is set, the contact form and the dealer form show their success screens but send nothing (the browser console logs a warning). Set it on both, then send one test from each and confirm it arrives in Odoo.
-- [ ] Restyle the portal sign-in at admin.onyxshutters.com to match dealer-login.html. Then point the header Sign In links back to https://admin.onyxshutters.com (they point to dealer-login.html for review).
+- [ ] Connect both forms. Until `data-endpoint` is set, the contact form and the dealer form show their success screens but send nothing. Send one test from each.
+- [ ] Restyle the portal sign-in at admin.onyxshutters.com to match the dealer-login page, then point the header Sign In links to https://admin.onyxshutters.com.
 - [ ] Set the Privacy Policy's effective date to the launch day.
-- [ ] Add the 301 redirects listed above.
+- [ ] Set up Tina Cloud and the two environment variables, then make a test edit in `/admin`.
 
 ## Shade colors
+
 The Colors section on `/shades` comes from Onyx's fabric code sheet. Color families (white, beige, grey and so on) were judged from each color's name, not from samples, so a few counts may be off by one or two.

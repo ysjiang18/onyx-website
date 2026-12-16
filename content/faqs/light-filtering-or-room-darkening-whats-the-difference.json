@@ -1,0 +1,16 @@
+{
+  "question": "Light Filtering or Room Darkening: What’s the Difference?",
+  "answer": "Light filtering shades soften sunlight and keep daytime privacy, which works well in living rooms and shared spaces. Room darkening shades give the most light control and privacy, which makes them a good fit for bedrooms.",
+  "audience": [
+    "homeowners"
+  ],
+  "topic": "Indoor Shades",
+  "onFaqPage": true,
+  "faqPageOrder": 10,
+  "pages": [
+    {
+      "page": "shades",
+      "position": 2
+    }
+  ]
+}

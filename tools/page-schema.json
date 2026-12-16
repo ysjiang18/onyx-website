@@ -1,0 +1,8080 @@
+{
+ "global": {
+  "groups": {
+   "body": {
+    "label": "Shutters",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: onyx-logo.svg"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Onyx home"
+     ],
+     [
+      "f3",
+      "md",
+      "Link text: Sign In"
+     ],
+     [
+      "f4",
+      "md",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f5",
+      "md",
+      "Link text: Become a Dealer"
+     ],
+     [
+      "f6",
+      "md",
+      "Text: The New Standard inWindow Coverings"
+     ],
+     [
+      "f7",
+      "md",
+      "Subheading: Products"
+     ],
+     [
+      "f8",
+      "md",
+      "Link text: Shutters"
+     ],
+     [
+      "f9",
+      "md",
+      "Link text: Indoor Shades"
+     ],
+     [
+      "f10",
+      "md",
+      "Link text: Outdoor Shades"
+     ],
+     [
+      "f11",
+      "md",
+      "Subheading: Company"
+     ],
+     [
+      "f12",
+      "md",
+      "Link text: Why Onyx"
+     ],
+     [
+      "f13",
+      "md",
+      "Link text: FAQ"
+     ],
+     [
+      "f14",
+      "md",
+      "Link text: Blog"
+     ],
+     [
+      "f15",
+      "md",
+      "Link text: For Dealers"
+     ],
+     [
+      "f16",
+      "md",
+      "Subheading: Connect"
+     ],
+     [
+      "f17",
+      "md",
+      "Link text: Contact"
+     ],
+     [
+      "f18",
+      "md",
+      "Link text: Facebook"
+     ],
+     [
+      "f19",
+      "md",
+      "Link text: Instagram"
+     ],
+     [
+      "f20",
+      "md",
+      "Link text: LinkedIn"
+     ],
+     [
+      "f21",
+      "md",
+      "Link text: YouTube"
+     ],
+     [
+      "f22",
+      "md",
+      "Link text: Privacy Policy"
+     ],
+     [
+      "f23",
+      "image",
+      "Image: onyx-logo.svg"
+     ],
+     [
+      "f24",
+      "string",
+      "Image description: Onyx home"
+     ],
+     [
+      "f25",
+      "html",
+      "Text: © 2026 Onyx. All Rights Reserved. Southern Calif..."
+     ]
+    ]
+   },
+   "main_nav": {
+    "label": "Main nav",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Link text: Shutters"
+     ],
+     [
+      "f2",
+      "md",
+      "Link text: Indoor Shades"
+     ],
+     [
+      "f3",
+      "md",
+      "Link text: Outdoor Shades"
+     ],
+     [
+      "f4",
+      "md",
+      "Link text: Why Onyx"
+     ],
+     [
+      "f5",
+      "md",
+      "Link text: FAQ"
+     ],
+     [
+      "f6",
+      "md",
+      "Link text: Blog"
+     ],
+     [
+      "f7",
+      "md",
+      "Link text: Contact"
+     ],
+     [
+      "f8",
+      "md",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f9",
+      "md",
+      "Link text: Become a Dealer"
+     ],
+     [
+      "f10",
+      "md",
+      "Link text: Sign In"
+     ]
+    ]
+   },
+   "blog": {
+    "label": "Blog labels",
+    "fields": [
+     [
+      "backToBlog",
+      "string",
+      "Back link"
+     ],
+     [
+      "onThisPage",
+      "string",
+      "Contents heading"
+     ],
+     [
+      "minRead",
+      "string",
+      "Reading time label"
+     ],
+     [
+      "topicsLabel",
+      "string",
+      "Topics label"
+     ],
+     [
+      "keepReading",
+      "string",
+      "More articles heading"
+     ],
+     [
+      "readArticle",
+      "string",
+      "Read article link"
+     ],
+     [
+      "allTopics",
+      "string",
+      "All topics filter"
+     ]
+    ]
+   }
+  }
+ },
+ "index": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "stage_title": {
+    "label": "Hero photos and buttons",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: juice-b993d7c7-11.jpg"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Warm wood shutters glowing across a livi"
+     ],
+     [
+      "f3",
+      "image",
+      "Image: juice-77a8bab4-2.jpg"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Woven roller shades filtering late after"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: onyx-outdoor-shade-warm.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Large gray outdoor shades lowered over a"
+     ],
+     [
+      "f9",
+      "string",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f10",
+      "string",
+      "Link text: Become a Dealer"
+     ],
+     [
+      "f11",
+      "image",
+      "Image: juice-b993d7c7-11.jpg"
+     ],
+     [
+      "f12",
+      "string",
+      "Text: Shutters"
+     ],
+     [
+      "f13",
+      "image",
+      "Image: juice-77a8bab4-2.jpg"
+     ],
+     [
+      "f14",
+      "string",
+      "Text: Indoor Shades"
+     ],
+     [
+      "f15",
+      "image",
+      "Image: onyx-outdoor-shade-warm.webp"
+     ],
+     [
+      "f16",
+      "string",
+      "Text: Outdoor Shades"
+     ],
+     [
+      "f17",
+      "md",
+      "Button text: Pause Slideshow"
+     ]
+    ]
+   },
+   "why_strip_title": {
+    "label": "The Onyx Advantage",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: The Onyx Advantage"
+     ],
+     [
+      "f2",
+      "md",
+      "Subheading: Family-Owned"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: 20+ years in business"
+     ],
+     [
+      "f4",
+      "md",
+      "Subheading: 2–3 Week Lead Time"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: Indoor shades and USA made shutters"
+     ],
+     [
+      "f6",
+      "md",
+      "Subheading: Great Pricing"
+     ],
+     [
+      "f7",
+      "md",
+      "Text: Best quality for the price"
+     ]
+    ]
+   },
+   "paths_title": {
+    "label": "Discover the Onyx Difference Today.",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Discover the Onyx Difference Today."
+     ]
+    ]
+   },
+   "get_started": {
+    "label": "For Homeowners",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Homeowners"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Onyx sells only through authorized dealers, who ..."
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Have a question first? Contact us."
+     ],
+     [
+      "f4",
+      "string",
+      "Link text: Find a Dealer"
+     ]
+    ]
+   },
+   "dealer_path": {
+    "label": "For Dealers",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Dealers"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Become a dealer today to bring Onyx custom shutt..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Become a Dealer"
+     ]
+    ]
+   },
+   "shutters": {
+    "label": "Shutters",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Shutters"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Custom shutters with mortise-and-tenon construct..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shutter-basswood.webp"
+     ],
+     [
+      "f4",
+      "html",
+      "Text: Premium BasswoodA timeless classic with natural ..."
+     ],
+     [
+      "f5",
+      "image",
+      "Image: shutter-sycamore.webp"
+     ],
+     [
+      "f6",
+      "html",
+      "Text: SycamoreA sustainable wood available at competit..."
+     ],
+     [
+      "f7",
+      "image",
+      "Image: shutter-us-polyvinyl.webp"
+     ],
+     [
+      "f8",
+      "html",
+      "Text: Polyvinyl USA MadeIdeal for moisture-prone space..."
+     ],
+     [
+      "f9",
+      "image",
+      "Image: shutter-mdf-hybrid.webp"
+     ],
+     [
+      "f10",
+      "html",
+      "Text: MDF HybridOur signature engineered blend, develo..."
+     ],
+     [
+      "f11",
+      "md",
+      "Subheading: Features and Options"
+     ],
+     [
+      "f12",
+      "md",
+      "Term: Materials"
+     ],
+     [
+      "f13",
+      "md",
+      "Detail: 4"
+     ],
+     [
+      "f14",
+      "md",
+      "Term: Colors"
+     ],
+     [
+      "f15",
+      "md",
+      "Detail: 22"
+     ],
+     [
+      "f16",
+      "md",
+      "Term: Shapes"
+     ],
+     [
+      "f17",
+      "md",
+      "Detail: 13"
+     ],
+     [
+      "f18",
+      "md",
+      "Term: Customization"
+     ],
+     [
+      "f19",
+      "md",
+      "Detail: 18 Frame Styles, Hidden Tilt Options, Sliding an..."
+     ],
+     [
+      "f20",
+      "md",
+      "Term: Warranty"
+     ],
+     [
+      "f21",
+      "md",
+      "Detail: Limited Lifetime on Parts, 5 Years on Paint"
+     ],
+     [
+      "f22",
+      "string",
+      "Link text: See All Options"
+     ]
+    ]
+   },
+   "mat_basswood": {
+    "label": "Mat basswood",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shutter-basswood.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: White basswood shutters beside a sofa"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: A timeless classic with natural beauty and stren..."
+     ]
+    ]
+   },
+   "mat_sycamore": {
+    "label": "Mat sycamore",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shutter-sycamore.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Sycamore shutters in a bright living roo"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: A sustainable wood available at competitive pric..."
+     ]
+    ]
+   },
+   "mat_us_polyvinyl": {
+    "label": "Mat us polyvinyl",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shutter-us-polyvinyl.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: White shutters on tall windows and a Fre"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Ideal for moisture-prone spaces. Solid vinyl, re..."
+     ]
+    ]
+   },
+   "mat_mdf": {
+    "label": "Mat mdf",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shutter-mdf-hybrid.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Dark shutters on a charcoal paneled wall"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Our signature engineered blend, developed in-hou..."
+     ]
+    ]
+   },
+   "indoor_shades": {
+    "label": "Indoor Shades",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Indoor Shades"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: 400+ fabric and color combinations."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shade-roller.webp"
+     ],
+     [
+      "f4",
+      "html",
+      "Text: RollerTimeless and streamlined, with smooth oper..."
+     ],
+     [
+      "f5",
+      "image",
+      "Image: shade-zebra.webp"
+     ],
+     [
+      "f6",
+      "html",
+      "Text: Dual / ZebraAlternating sheer and solid bands fo..."
+     ],
+     [
+      "f7",
+      "image",
+      "Image: shade-honeycomb.webp"
+     ],
+     [
+      "f8",
+      "html",
+      "Text: HoneycombAir-trapping cells add insulation and h..."
+     ],
+     [
+      "f9",
+      "image",
+      "Image: shade-sheerview.webp"
+     ],
+     [
+      "f10",
+      "html",
+      "Text: SheerviewSoft fabric vanes between sheer layers ..."
+     ],
+     [
+      "f11",
+      "image",
+      "Image: shade-sunscreen.webp"
+     ],
+     [
+      "f12",
+      "html",
+      "Text: SunscreenCuts glare and heat while keeping your ..."
+     ],
+     [
+      "f13",
+      "image",
+      "Image: shade-fabric-blinds.webp"
+     ],
+     [
+      "f14",
+      "html",
+      "Text: Fabric BlindsWarmth, texture and softness, with ..."
+     ],
+     [
+      "f15",
+      "md",
+      "Term: Shade Systems"
+     ],
+     [
+      "f16",
+      "md",
+      "Detail: 6"
+     ],
+     [
+      "f17",
+      "md",
+      "Term: Fabrics"
+     ],
+     [
+      "f18",
+      "md",
+      "Detail: Light Filtering or Blackout"
+     ],
+     [
+      "f19",
+      "md",
+      "Term: Control"
+     ],
+     [
+      "f20",
+      "md",
+      "Detail: Cordless or Motorized"
+     ],
+     [
+      "f21",
+      "md",
+      "Term: Customization"
+     ],
+     [
+      "f22",
+      "md",
+      "Detail: 4 Head Rail Styles, 4 Bottom Rail Finishes and M..."
+     ],
+     [
+      "f23",
+      "md",
+      "Term: Warranty"
+     ],
+     [
+      "f24",
+      "md",
+      "Detail: 8 Years on Fabric, 5 Years on Motor"
+     ],
+     [
+      "f25",
+      "string",
+      "Link text: See All Options"
+     ]
+    ]
+   },
+   "shade_roller": {
+    "label": "Shade roller",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shade-roller.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Sheer roller shade across a wide dining "
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Timeless and streamlined, with smooth operation ..."
+     ]
+    ]
+   },
+   "shade_zebra": {
+    "label": "Shade zebra",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shade-zebra.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Zebra shades with alternating bands in a"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Alternating sheer and solid bands for a contempo..."
+     ]
+    ]
+   },
+   "shade_honeycomb": {
+    "label": "Shade honeycomb",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shade-honeycomb.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Honeycomb shades in a home office"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Air-trapping cells add insulation and help reduc..."
+     ]
+    ]
+   },
+   "shade_sheerview": {
+    "label": "Shade sheerview",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shade-sheerview.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Sheerview shades in a loft with a city v"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Soft fabric vanes between sheer layers give a di..."
+     ]
+    ]
+   },
+   "shade_sunscreen": {
+    "label": "Shade sunscreen",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shade-sunscreen.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Sunscreen shade over a kitchen window"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Cuts glare and heat while keeping your view, wit..."
+     ]
+    ]
+   },
+   "shade_blinds": {
+    "label": "Shade blinds",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shade-fabric-blinds.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Fabric blinds across three bedroom windo"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Warmth, texture and softness, with adjustable va..."
+     ]
+    ]
+   },
+   "outdoor_shades": {
+    "label": "Outdoor Shades",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Outdoor Shades"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Shade and privacy for patios, balconies, windows..."
+     ],
+     [
+      "f3",
+      "html",
+      "Button text: Poolside Patios"
+     ],
+     [
+      "f4",
+      "html",
+      "Button text: Balconies"
+     ],
+     [
+      "f5",
+      "html",
+      "Button text: Covered Patios"
+     ],
+     [
+      "f6",
+      "html",
+      "Button text: Exterior Windows"
+     ],
+     [
+      "f7",
+      "html",
+      "Button text: Patio Rooms"
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: Options"
+     ],
+     [
+      "f9",
+      "md",
+      "Term: Fabric Openness"
+     ],
+     [
+      "f10",
+      "md",
+      "Detail: 1% to 20%"
+     ],
+     [
+      "f11",
+      "md",
+      "Term: Motors"
+     ],
+     [
+      "f12",
+      "md",
+      "Detail: AC, Battery or Solar"
+     ],
+     [
+      "f13",
+      "md",
+      "Term: Warranty"
+     ],
+     [
+      "f14",
+      "md",
+      "Detail: Limited Lifetime on Hardware, 8 Years on Fabric,..."
+     ],
+     [
+      "f15",
+      "string",
+      "Link text: See All Options"
+     ]
+    ]
+   },
+   "out_main": {
+    "label": "Out main",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: onyx-outdoor-shade-warm.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Large gray outdoor shades lowered over a"
+     ]
+    ]
+   },
+   "out_balcony": {
+    "label": "Out balcony",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: outdoor-c.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Outdoor shades on arched openings of a b"
+     ]
+    ]
+   },
+   "out_patio": {
+    "label": "Out patio",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: outdoor-d.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Outdoor shade lowered along the side of "
+     ]
+    ]
+   },
+   "out_windows": {
+    "label": "Out windows",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: outdoor-e.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Outdoor shades on the exterior windows o"
+     ]
+    ]
+   },
+   "out_room": {
+    "label": "Out room",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: outdoor-b.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Outdoor shade closing off a covered pati"
+     ]
+    ]
+   },
+   "why_onyx": {
+    "label": "Why Onyx",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shutters-hero.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: White shutters across a wide living room"
+     ],
+     [
+      "f3",
+      "md",
+      "Heading: Why Onyx"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: 300K+ shutters and 60K+ shades made, and custom ..."
+     ],
+     [
+      "f5",
+      "md",
+      "Subheading: 98%+ Right First Time"
+     ],
+     [
+      "f6",
+      "md",
+      "Text: Orders fit right, with fewer return trips."
+     ],
+     [
+      "f7",
+      "md",
+      "Subheading: 20-Year Parts Support"
+     ],
+     [
+      "f8",
+      "md",
+      "Text: Parts stay available long after install."
+     ],
+     [
+      "f9",
+      "md",
+      "Subheading: Selective Dealer Network"
+     ],
+     [
+      "f10",
+      "md",
+      "Text: 150+ authorized dealers who meet our standard."
+     ],
+     [
+      "f11",
+      "md",
+      "Subheading: Real People Answer"
+     ],
+     [
+      "f12",
+      "md",
+      "Text: Easy to reach, with no phone trees."
+     ],
+     [
+      "f13",
+      "string",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f14",
+      "string",
+      "Link text: Become a Dealer"
+     ]
+    ]
+   },
+   "body": {
+    "label": "{{ c.stage_title.f7 | safe }}",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Showroom wall of shade and blind samples"
+     ],
+     [
+      "f3",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Sample books for honeycomb shades and fa"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Three lit display windows showing honeyc"
+     ],
+     [
+      "f7",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f8",
+      "string",
+      "Image description: Display windows next to a rack of roller"
+     ],
+     [
+      "f9",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f10",
+      "string",
+      "Image description: Outdoor shade on a wood frame display, w"
+     ],
+     [
+      "f11",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f12",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f13",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f14",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f15",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f16",
+      "md",
+      "Heading: Visit Our Showroom and Factory"
+     ],
+     [
+      "f17",
+      "md",
+      "Text: Open to Onyx dealers and businesses interested i..."
+     ],
+     [
+      "f18",
+      "md",
+      "Subheading: Light Display"
+     ],
+     [
+      "f19",
+      "md",
+      "Text: View samples against a lit backdrop to see how l..."
+     ],
+     [
+      "f20",
+      "md",
+      "Subheading: Shutter Factory"
+     ],
+     [
+      "f21",
+      "md",
+      "Text: Watch how our shutters are manufactured."
+     ],
+     [
+      "f22",
+      "md",
+      "Subheading: Sample Books"
+     ],
+     [
+      "f23",
+      "md",
+      "Text: Browse our sample books in person."
+     ],
+     [
+      "f24",
+      "string",
+      "Link text: Schedule a Dealer Visit"
+     ],
+     [
+      "f25",
+      "md",
+      "Text: Shopping for your home? Our showroom isn’t open ..."
+     ]
+    ]
+   },
+   "faq": {
+    "label": "Frequently Asked Questions",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Frequently AskedQuestions"
+     ],
+     [
+      "f2",
+      "html",
+      "Text: What homeowners and dealers ask about buying, or..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f4",
+      "string",
+      "Link text: Become a Dealer"
+     ]
+    ]
+   },
+   "insights": {
+    "label": "Guides for Homeowners & Dealers",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Guides for Homeowners & Dealers"
+     ],
+     [
+      "f2",
+      "string",
+      "Link text: See all guides"
+     ],
+     [
+      "f3",
+      "html",
+      "Text: MaterialsOct 13, 2026"
+     ],
+     [
+      "f4",
+      "image",
+      "Image: solid-vs-hollow-vinyl.webp"
+     ],
+     [
+      "f5",
+      "md",
+      "Link text: The Advantages of Solid Vinyl Shutters vs. Hollo..."
+     ],
+     [
+      "f6",
+      "md",
+      "Text: Why solid vinyl holds up better than hollow viny..."
+     ],
+     [
+      "f7",
+      "string",
+      "Link text: Read article"
+     ],
+     [
+      "f8",
+      "html",
+      "Text: Smart HomeAug 6, 2026"
+     ],
+     [
+      "f9",
+      "image",
+      "Image: cover-motorized.webp"
+     ],
+     [
+      "f10",
+      "md",
+      "Link text: Motorized Shades vs. Manual Shades"
+     ],
+     [
+      "f11",
+      "md",
+      "Text: How motorized and manual shades compare, so you ..."
+     ],
+     [
+      "f12",
+      "string",
+      "Link text: Read article"
+     ],
+     [
+      "f13",
+      "html",
+      "Text: ShadesAug 1, 2026"
+     ],
+     [
+      "f14",
+      "image",
+      "Image: shade-top-treatments.webp"
+     ],
+     [
+      "f15",
+      "md",
+      "Link text: Understanding Shade Top Treatment Options"
+     ],
+     [
+      "f16",
+      "md",
+      "Text: A guide to head rails and cassettes, the detail ..."
+     ],
+     [
+      "f17",
+      "string",
+      "Link text: Read article"
+     ]
+    ]
+   }
+  }
+ },
+ "shutters": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "page_title": {
+    "label": "Shutters",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Shutters"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Custom built with mortise-and-tenon construction..."
+     ]
+    ]
+   },
+   "body": {
+    "label": "{{ c.page_title.f1 | md | safe }}",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Text: On This Page"
+     ],
+     [
+      "f2",
+      "md",
+      "Link text: Materials"
+     ],
+     [
+      "f3",
+      "md",
+      "Link text: Louver Sizes"
+     ],
+     [
+      "f4",
+      "md",
+      "Link text: Colors"
+     ],
+     [
+      "f5",
+      "md",
+      "Link text: Mounting and Frames"
+     ],
+     [
+      "f6",
+      "md",
+      "Link text: Mounting"
+     ],
+     [
+      "f7",
+      "md",
+      "Link text: Frame Styles"
+     ],
+     [
+      "f8",
+      "md",
+      "Link text: Specialty Shapes"
+     ],
+     [
+      "f9",
+      "md",
+      "Link text: Tilt and Panels"
+     ],
+     [
+      "f10",
+      "md",
+      "Link text: Tilt Options"
+     ],
+     [
+      "f11",
+      "md",
+      "Link text: Panel Layouts"
+     ],
+     [
+      "f12",
+      "md",
+      "Link text: T-Posts"
+     ],
+     [
+      "f13",
+      "md",
+      "Link text: Doors and Sills"
+     ],
+     [
+      "f14",
+      "md",
+      "Link text: Sliding Doors"
+     ],
+     [
+      "f15",
+      "md",
+      "Link text: French Doors"
+     ],
+     [
+      "f16",
+      "md",
+      "Link text: Sill Plates"
+     ],
+     [
+      "f17",
+      "md",
+      "Link text: Lead Times and Warranty"
+     ],
+     [
+      "f18",
+      "md",
+      "Link text: FAQs"
+     ],
+     [
+      "f19",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f20",
+      "string",
+      "Image description: Showroom wall of shade and blind samples"
+     ],
+     [
+      "f21",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f22",
+      "string",
+      "Image description: Sample books for honeycomb shades and fa"
+     ],
+     [
+      "f23",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f24",
+      "string",
+      "Image description: Three lit display windows showing honeyc"
+     ],
+     [
+      "f25",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f26",
+      "string",
+      "Image description: Display windows next to a rack of roller"
+     ],
+     [
+      "f27",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f28",
+      "string",
+      "Image description: Outdoor shade on a wood frame display, w"
+     ],
+     [
+      "f29",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f30",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f31",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f32",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f33",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f34",
+      "md",
+      "Heading: Visit Our Showroom and Factory"
+     ],
+     [
+      "f35",
+      "md",
+      "Text: Open to Onyx dealers and businesses interested i..."
+     ],
+     [
+      "f36",
+      "md",
+      "Subheading: Light Display"
+     ],
+     [
+      "f37",
+      "md",
+      "Text: View samples against a lit backdrop to see how l..."
+     ],
+     [
+      "f38",
+      "md",
+      "Subheading: Shutter Factory"
+     ],
+     [
+      "f39",
+      "md",
+      "Text: Watch how our shutters are manufactured."
+     ],
+     [
+      "f40",
+      "md",
+      "Subheading: Sample Books"
+     ],
+     [
+      "f41",
+      "md",
+      "Text: Browse our sample books in person."
+     ],
+     [
+      "f42",
+      "string",
+      "Link text: Schedule a Dealer Visit"
+     ],
+     [
+      "f43",
+      "md",
+      "Text: Shopping for your home? Our showroom isn’t open ..."
+     ]
+    ]
+   },
+   "materials": {
+    "label": "Materials",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Materials"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Compare all four side by side."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shutter-basswood.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: White basswood shutters beside a sofa"
+     ],
+     [
+      "f5",
+      "md",
+      "Subheading: Premium Basswood"
+     ],
+     [
+      "f6",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f7",
+      "md",
+      "Detail: Traditional or modern rooms"
+     ],
+     [
+      "f8",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f9",
+      "md",
+      "List item: Light"
+     ],
+     [
+      "f10",
+      "md",
+      "List item: Smooth grain"
+     ],
+     [
+      "f11",
+      "md",
+      "List item: Insulating"
+     ],
+     [
+      "f12",
+      "image",
+      "Image: shutter-sycamore.webp"
+     ],
+     [
+      "f13",
+      "string",
+      "Image description: Sycamore shutters in a bright living roo"
+     ],
+     [
+      "f14",
+      "md",
+      "Subheading: Sycamore"
+     ],
+     [
+      "f15",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f16",
+      "md",
+      "Detail: Barn doors and tighter budgets"
+     ],
+     [
+      "f17",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f18",
+      "md",
+      "List item: Sustainable"
+     ],
+     [
+      "f19",
+      "md",
+      "List item: Fine grain"
+     ],
+     [
+      "f20",
+      "md",
+      "List item: Sturdy"
+     ],
+     [
+      "f21",
+      "image",
+      "Image: shutter-us-polyvinyl.webp"
+     ],
+     [
+      "f22",
+      "string",
+      "Image description: White shutters on tall windows and a Fre"
+     ],
+     [
+      "f23",
+      "md",
+      "Subheading: Polyvinyl"
+     ],
+     [
+      "f24",
+      "md",
+      "Text: USA Made"
+     ],
+     [
+      "f25",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f26",
+      "md",
+      "Detail: Bathrooms and kitchens"
+     ],
+     [
+      "f27",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f28",
+      "md",
+      "List item: Moisture-proof"
+     ],
+     [
+      "f29",
+      "md",
+      "List item: Won’t warp"
+     ],
+     [
+      "f30",
+      "md",
+      "List item: Wipes clean"
+     ],
+     [
+      "f31",
+      "image",
+      "Image: shutter-mdf-hybrid.webp"
+     ],
+     [
+      "f32",
+      "string",
+      "Image description: Dark shutters on a charcoal paneled wall"
+     ],
+     [
+      "f33",
+      "md",
+      "Subheading: MDF Hybrid"
+     ],
+     [
+      "f34",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f35",
+      "md",
+      "Detail: Easy installs"
+     ],
+     [
+      "f36",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f37",
+      "md",
+      "List item: MDF louvers"
+     ],
+     [
+      "f38",
+      "md",
+      "List item: Wood frame"
+     ],
+     [
+      "f39",
+      "md",
+      "List item: Light"
+     ]
+    ]
+   },
+   "louvers": {
+    "label": "Louver Sizes",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Louver Sizes"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Louvers are the angled slats. Wider ones open up..."
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Loading the 3D preview…"
+     ],
+     [
+      "f4",
+      "md",
+      "Caption: 2 1/2 inch"
+     ],
+     [
+      "f5",
+      "md",
+      "Caption: 3 1/2 inch"
+     ],
+     [
+      "f6",
+      "md",
+      "Caption: 4 1/2 inch"
+     ],
+     [
+      "f7",
+      "md",
+      "Caption: 5 1/2 inch"
+     ],
+     [
+      "f8",
+      "string",
+      "Field label: Top louvers"
+     ],
+     [
+      "f9",
+      "string",
+      "Field label: Bottom louvers"
+     ],
+     [
+      "f10",
+      "string",
+      "Field label: Viewing angle"
+     ]
+    ]
+   },
+   "colors": {
+    "label": "Colors",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Colors"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: 22 colors. Colors on screen are a guide. See a r..."
+     ],
+     [
+      "f3",
+      "md",
+      "Subheading: Whites and Gray"
+     ],
+     [
+      "f4",
+      "html",
+      "List item: Pure White100"
+     ],
+     [
+      "f5",
+      "html",
+      "List item: White101"
+     ],
+     [
+      "f6",
+      "html",
+      "List item: Studio102"
+     ],
+     [
+      "f7",
+      "html",
+      "List item: Blanco103"
+     ],
+     [
+      "f8",
+      "html",
+      "List item: Snow105"
+     ],
+     [
+      "f9",
+      "html",
+      "List item: Silk White106"
+     ],
+     [
+      "f10",
+      "html",
+      "List item: Swiss Coffee107"
+     ],
+     [
+      "f11",
+      "html",
+      "List item: Creamy110"
+     ],
+     [
+      "f12",
+      "html",
+      "List item: Butte120"
+     ],
+     [
+      "f13",
+      "html",
+      "List item: Gray130"
+     ],
+     [
+      "f14",
+      "md",
+      "Subheading: Wood Tones"
+     ],
+     [
+      "f15",
+      "html",
+      "List item: Nature200"
+     ],
+     [
+      "f16",
+      "html",
+      "List item: Honey201"
+     ],
+     [
+      "f17",
+      "html",
+      "List item: Java215"
+     ],
+     [
+      "f18",
+      "html",
+      "List item: Rose216"
+     ],
+     [
+      "f19",
+      "html",
+      "List item: Mahogany220"
+     ],
+     [
+      "f20",
+      "html",
+      "List item: Black Walnut230"
+     ],
+     [
+      "f21",
+      "html",
+      "List item: Auburn Chestnut235"
+     ],
+     [
+      "f22",
+      "html",
+      "List item: Walnut240"
+     ],
+     [
+      "f23",
+      "html",
+      "List item: Chestnut250"
+     ],
+     [
+      "f24",
+      "html",
+      "List item: Pewter404"
+     ],
+     [
+      "f25",
+      "html",
+      "List item: Almond407"
+     ],
+     [
+      "f26",
+      "html",
+      "List item: Wenge414"
+     ]
+    ]
+   },
+   "design": {
+    "label": "Mounting and Frames",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Mounting and Frames"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: How the shutter sits in the window, and the fram..."
+     ]
+    ]
+   },
+   "mounting": {
+    "label": "Mounting",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: Mounting"
+     ],
+     [
+      "f2",
+      "image",
+      "Image: render-mount-inside.webp"
+     ],
+     [
+      "f3",
+      "string",
+      "Image description: Two shutter panels fitted inside a windo"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Inside Mount"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: For windows with enough depth. A sleek look that..."
+     ],
+     [
+      "f6",
+      "image",
+      "Image: render-mount-outside.webp"
+     ],
+     [
+      "f7",
+      "string",
+      "Image description: Two shutter panels with a frame that sit"
+     ],
+     [
+      "f8",
+      "md",
+      "Text: Outside Mount"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: For windows with little or no depth. The frame e..."
+     ]
+    ]
+   },
+   "frames": {
+    "label": "18 Frame Styles",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: 18 Frame Styles"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: The frame is the border that holds the shutter i..."
+     ],
+     [
+      "f3",
+      "string",
+      "Toggle text: See all 18 frame styles and sizes"
+     ],
+     [
+      "f4",
+      "md",
+      "Subheading: Decor and L Frames"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: frame-decor-2.svg"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Side profile of the Decor 2″ frame"
+     ],
+     [
+      "f7",
+      "md",
+      "Text: Decor 2″"
+     ],
+     [
+      "f8",
+      "md",
+      "Text: 2″ face, 2¾″ back"
+     ],
+     [
+      "f9",
+      "image",
+      "Image: frame-decor-3.svg"
+     ],
+     [
+      "f10",
+      "string",
+      "Image description: Side profile of the Decor 3″ frame"
+     ],
+     [
+      "f11",
+      "md",
+      "Text: Decor 3″"
+     ],
+     [
+      "f12",
+      "md",
+      "Text: 3″ face, 3¾″ back"
+     ],
+     [
+      "f13",
+      "image",
+      "Image: frame-l-bullnose.svg"
+     ],
+     [
+      "f14",
+      "string",
+      "Image description: Side profile of the L Bullnose frame"
+     ],
+     [
+      "f15",
+      "md",
+      "Text: L Bullnose"
+     ],
+     [
+      "f16",
+      "md",
+      "Text: 1″ face, 1¾″ back"
+     ],
+     [
+      "f17",
+      "image",
+      "Image: frame-l.svg"
+     ],
+     [
+      "f18",
+      "string",
+      "Image description: Side profile of the L Frame frame"
+     ],
+     [
+      "f19",
+      "md",
+      "Text: L Frame"
+     ],
+     [
+      "f20",
+      "md",
+      "Text: 1″ face, 1¾″ back"
+     ],
+     [
+      "f21",
+      "image",
+      "Image: frame-flat-decor-2.svg"
+     ],
+     [
+      "f22",
+      "string",
+      "Image description: Side profile of the Flat Decor 2″ frame"
+     ],
+     [
+      "f23",
+      "md",
+      "Text: Flat Decor 2″"
+     ],
+     [
+      "f24",
+      "md",
+      "Text: 2″ face, 2¾″ back"
+     ],
+     [
+      "f25",
+      "image",
+      "Image: frame-flat-decor-3.svg"
+     ],
+     [
+      "f26",
+      "string",
+      "Image description: Side profile of the Flat Decor 3″ frame"
+     ],
+     [
+      "f27",
+      "md",
+      "Text: Flat Decor 3″"
+     ],
+     [
+      "f28",
+      "md",
+      "Text: 3″ face, 3¾″ back"
+     ],
+     [
+      "f29",
+      "image",
+      "Image: frame-flat-l.svg"
+     ],
+     [
+      "f30",
+      "string",
+      "Image description: Side profile of the Flat L Frame frame"
+     ],
+     [
+      "f31",
+      "md",
+      "Text: Flat L Frame"
+     ],
+     [
+      "f32",
+      "md",
+      "Text: 1″ face, 1¾″ back"
+     ],
+     [
+      "f33",
+      "md",
+      "Subheading: Z Frames"
+     ],
+     [
+      "f34",
+      "image",
+      "Image: frame-z-crown.svg"
+     ],
+     [
+      "f35",
+      "string",
+      "Image description: Side profile of the Z Crown frame"
+     ],
+     [
+      "f36",
+      "md",
+      "Text: Z Crown"
+     ],
+     [
+      "f37",
+      "md",
+      "Text: 3″ face, 3¾″ back"
+     ],
+     [
+      "f38",
+      "image",
+      "Image: frame-z-fine.svg"
+     ],
+     [
+      "f39",
+      "string",
+      "Image description: Side profile of the Z Fine frame"
+     ],
+     [
+      "f40",
+      "md",
+      "Text: Z Fine"
+     ],
+     [
+      "f41",
+      "md",
+      "Text: 1¾″ face, 2½″ back"
+     ],
+     [
+      "f42",
+      "image",
+      "Image: frame-z-bullnose.svg"
+     ],
+     [
+      "f43",
+      "string",
+      "Image description: Side profile of the Z Bullnose frame"
+     ],
+     [
+      "f44",
+      "md",
+      "Text: Z Bullnose"
+     ],
+     [
+      "f45",
+      "md",
+      "Text: 1½″ face, 2¼″ back"
+     ],
+     [
+      "f46",
+      "image",
+      "Image: frame-z-trim.svg"
+     ],
+     [
+      "f47",
+      "string",
+      "Image description: Side profile of the Z Trim frame"
+     ],
+     [
+      "f48",
+      "md",
+      "Text: Z Trim"
+     ],
+     [
+      "f49",
+      "md",
+      "Text: 1¼″ face, 1⅝″ back"
+     ],
+     [
+      "f50",
+      "image",
+      "Image: frame-z-crest.svg"
+     ],
+     [
+      "f51",
+      "string",
+      "Image description: Side profile of the Z Crest frame"
+     ],
+     [
+      "f52",
+      "md",
+      "Text: Z Crest"
+     ],
+     [
+      "f53",
+      "md",
+      "Text: 2½″ face, 3¼″ back"
+     ],
+     [
+      "f54",
+      "image",
+      "Image: frame-flat-z-crown.svg"
+     ],
+     [
+      "f55",
+      "string",
+      "Image description: Side profile of the Flat Z Crown frame"
+     ],
+     [
+      "f56",
+      "md",
+      "Text: Flat Z Crown"
+     ],
+     [
+      "f57",
+      "md",
+      "Text: 3″ face, 3¾″ back"
+     ],
+     [
+      "f58",
+      "image",
+      "Image: frame-flat-z-fine.svg"
+     ],
+     [
+      "f59",
+      "string",
+      "Image description: Side profile of the Flat Z Fine frame"
+     ],
+     [
+      "f60",
+      "md",
+      "Text: Flat Z Fine"
+     ],
+     [
+      "f61",
+      "md",
+      "Text: 1¾″ face, 2½″ back"
+     ],
+     [
+      "f62",
+      "image",
+      "Image: frame-flat-z-trim.svg"
+     ],
+     [
+      "f63",
+      "string",
+      "Image description: Side profile of the Flat Z Trim frame"
+     ],
+     [
+      "f64",
+      "md",
+      "Text: Flat Z Trim"
+     ],
+     [
+      "f65",
+      "md",
+      "Text: 1¼″ face, 1⅝″ back"
+     ],
+     [
+      "f66",
+      "image",
+      "Image: frame-flat-z-crest.svg"
+     ],
+     [
+      "f67",
+      "string",
+      "Image description: Side profile of the Flat Z Crest frame"
+     ],
+     [
+      "f68",
+      "md",
+      "Text: Flat Z Crest"
+     ],
+     [
+      "f69",
+      "md",
+      "Text: 2½″ face, 3¼″ back"
+     ],
+     [
+      "f70",
+      "md",
+      "Subheading: T-Posts"
+     ],
+     [
+      "f71",
+      "image",
+      "Image: frame-t-post.svg"
+     ],
+     [
+      "f72",
+      "string",
+      "Image description: Side profile of the T-Post frame"
+     ],
+     [
+      "f73",
+      "md",
+      "Text: T-Post"
+     ],
+     [
+      "f74",
+      "md",
+      "Text: 2″ face, 3½″ back"
+     ],
+     [
+      "f75",
+      "image",
+      "Image: frame-flat-t-post.svg"
+     ],
+     [
+      "f76",
+      "string",
+      "Image description: Side profile of the Flat T-Post frame"
+     ],
+     [
+      "f77",
+      "md",
+      "Text: Flat T-Post"
+     ],
+     [
+      "f78",
+      "md",
+      "Text: 2″ face, 3½″ back"
+     ]
+    ]
+   },
+   "shapes": {
+    "label": "Specialty Shapes",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Specialty Shapes"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: 13 shapes for windows that aren’t simple rectang..."
+     ],
+     [
+      "f3",
+      "md",
+      "Subheading: Arches and Bursts"
+     ],
+     [
+      "f4",
+      "image",
+      "Image: shape-sunburst.svg"
+     ],
+     [
+      "f5",
+      "string",
+      "Image description: Drawing of a sunburst shutter"
+     ],
+     [
+      "f6",
+      "md",
+      "Text: Sunburst"
+     ],
+     [
+      "f7",
+      "image",
+      "Image: shape-half-circle.svg"
+     ],
+     [
+      "f8",
+      "string",
+      "Image description: Drawing of a half circle shutter"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Half Circle"
+     ],
+     [
+      "f10",
+      "image",
+      "Image: shape-eyebrow.svg"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Drawing of a eyebrow shutter"
+     ],
+     [
+      "f12",
+      "md",
+      "Text: Eyebrow"
+     ],
+     [
+      "f13",
+      "image",
+      "Image: shape-elongated-eyebrow.svg"
+     ],
+     [
+      "f14",
+      "string",
+      "Image description: Drawing of a elongated eyebrow shutter"
+     ],
+     [
+      "f15",
+      "md",
+      "Text: Elongated Eyebrow"
+     ],
+     [
+      "f16",
+      "image",
+      "Image: shape-quarterburst.svg"
+     ],
+     [
+      "f17",
+      "string",
+      "Image description: Drawing of a quarterburst shutter"
+     ],
+     [
+      "f18",
+      "md",
+      "Text: Quarterburst"
+     ],
+     [
+      "f19",
+      "md",
+      "Subheading: Rounds and Angles"
+     ],
+     [
+      "f20",
+      "image",
+      "Image: shape-circle.svg"
+     ],
+     [
+      "f21",
+      "string",
+      "Image description: Drawing of a circle shutter"
+     ],
+     [
+      "f22",
+      "md",
+      "Text: Circle"
+     ],
+     [
+      "f23",
+      "image",
+      "Image: shape-oval.svg"
+     ],
+     [
+      "f24",
+      "string",
+      "Image description: Drawing of a oval shutter"
+     ],
+     [
+      "f25",
+      "md",
+      "Text: Oval"
+     ],
+     [
+      "f26",
+      "image",
+      "Image: shape-octagon.svg"
+     ],
+     [
+      "f27",
+      "string",
+      "Image description: Drawing of a octagon shutter"
+     ],
+     [
+      "f28",
+      "md",
+      "Text: Octagon"
+     ],
+     [
+      "f29",
+      "image",
+      "Image: shape-half-rake.svg"
+     ],
+     [
+      "f30",
+      "string",
+      "Image description: Drawing of a half rake shutter"
+     ],
+     [
+      "f31",
+      "md",
+      "Text: Half Rake"
+     ],
+     [
+      "f32",
+      "image",
+      "Image: shape-full-rake.svg"
+     ],
+     [
+      "f33",
+      "string",
+      "Image description: Drawing of a full rake shutter"
+     ],
+     [
+      "f34",
+      "md",
+      "Text: Full Rake"
+     ],
+     [
+      "f35",
+      "md",
+      "Subheading: Full Window Combinations"
+     ],
+     [
+      "f36",
+      "image",
+      "Image: shape-sunburst-shutters.svg"
+     ],
+     [
+      "f37",
+      "string",
+      "Image description: Drawing of a sunburst shutters shutter"
+     ],
+     [
+      "f38",
+      "md",
+      "Text: Sunburst Shutters"
+     ],
+     [
+      "f39",
+      "image",
+      "Image: shape-arch-shutters.svg"
+     ],
+     [
+      "f40",
+      "string",
+      "Image description: Drawing of a arch shutters shutter"
+     ],
+     [
+      "f41",
+      "md",
+      "Text: Arch Shutters"
+     ],
+     [
+      "f42",
+      "image",
+      "Image: shape-elongated-eyebrow-shutters.svg"
+     ],
+     [
+      "f43",
+      "string",
+      "Image description: Drawing of a elongated eyebrow shutters "
+     ],
+     [
+      "f44",
+      "md",
+      "Text: Elongated Eyebrow Shutters"
+     ]
+    ]
+   },
+   "operation": {
+    "label": "Tilt and Panels",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Tilt and Panels"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: How you move the louvers, and how the panels swi..."
+     ]
+    ]
+   },
+   "tilt": {
+    "label": "Tilt Options",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: Tilt Options"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Tilt is how you open and close the louvers."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: render-tilt-center.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Shutter panel with one rod down the cent"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: Center Tilt Rod"
+     ],
+     [
+      "f6",
+      "md",
+      "Text: A visible rod down the middle moves the louvers."
+     ],
+     [
+      "f7",
+      "image",
+      "Image: render-tilt-center-split.webp"
+     ],
+     [
+      "f8",
+      "string",
+      "Image description: Shutter panel with separate rods on the "
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Center Split Tilt"
+     ],
+     [
+      "f10",
+      "md",
+      "Text: Two rods, so top and bottom tilt separately."
+     ],
+     [
+      "f11",
+      "image",
+      "Image: render-tilt-divider.webp"
+     ],
+     [
+      "f12",
+      "string",
+      "Image description: Shutter panel with a rail across the mid"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: Split Tilt Divider"
+     ],
+     [
+      "f14",
+      "md",
+      "Text: A middle rail divides the top and bottom louvers."
+     ],
+     [
+      "f15",
+      "image",
+      "Image: render-tilt-hidden-12.webp"
+     ],
+     [
+      "f16",
+      "string",
+      "Image description: Shutter panel with no visible rod"
+     ],
+     [
+      "f17",
+      "image",
+      "Image: render-tilt-h1.webp"
+     ],
+     [
+      "f18",
+      "string",
+      "Image description: Flat end close-up: flat louver ends tuck"
+     ],
+     [
+      "f19",
+      "md",
+      "Text: Flat end"
+     ],
+     [
+      "f20",
+      "image",
+      "Image: render-tilt-h2.webp"
+     ],
+     [
+      "f21",
+      "string",
+      "Image description: Round pivot close-up: rounded louver end"
+     ],
+     [
+      "f22",
+      "md",
+      "Text: Round pivot"
+     ],
+     [
+      "f23",
+      "md",
+      "Text: Hidden Tilt 1 and 2"
+     ],
+     [
+      "f24",
+      "md",
+      "Text: No visible rod, for a clean view."
+     ],
+     [
+      "f25",
+      "image",
+      "Image: render-tilt-hidden-3.webp"
+     ],
+     [
+      "f26",
+      "string",
+      "Image description: Shutter panel with no visible rod, third"
+     ],
+     [
+      "f27",
+      "md",
+      "Text: Hidden Tilt 3"
+     ],
+     [
+      "f28",
+      "md",
+      "Text: A third hidden tilt option."
+     ],
+     [
+      "f29",
+      "image",
+      "Image: render-tilt-hidden-split.webp"
+     ],
+     [
+      "f30",
+      "string",
+      "Image description: Shutter panel with the top half open and"
+     ],
+     [
+      "f31",
+      "md",
+      "Text: Hidden Split Tilt"
+     ],
+     [
+      "f32",
+      "md",
+      "Text: Top and bottom tilt separately with no visible r..."
+     ]
+    ]
+   },
+   "panel_layouts": {
+    "label": "Panel Layouts",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: Panel Layouts"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: L means a panel hinged on the left, R on the rig..."
+     ],
+     [
+      "f3",
+      "string",
+      "Toggle text: See all panel layouts and T-posts"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Loading the 3D preview…"
+     ],
+     [
+      "f5",
+      "html",
+      "Caption: Left Open (L)One panel that swings from the left."
+     ],
+     [
+      "f6",
+      "html",
+      "Caption: Right Open (R)One panel that swings from the rig..."
+     ],
+     [
+      "f7",
+      "html",
+      "Caption: Center Open (LR)Two panels that part in the midd..."
+     ],
+     [
+      "f8",
+      "html",
+      "Caption: LLRRTwo panels fold back to each side."
+     ],
+     [
+      "f9",
+      "html",
+      "Caption: LTLRTRPosts divide a wide window into sections."
+     ],
+     [
+      "f10",
+      "string",
+      "Field label: Open the Panels"
+     ],
+     [
+      "f11",
+      "string",
+      "Field label: Viewing angle"
+     ]
+    ]
+   },
+   "t_posts": {
+    "label": "T-Posts",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: T-Posts"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Dividers for wider windows that need extra suppo..."
+     ],
+     [
+      "f3",
+      "md",
+      "Text: We can customize T-posts from 1″ to 5″."
+     ],
+     [
+      "f4",
+      "image",
+      "Image: render-t-post.webp"
+     ],
+     [
+      "f5",
+      "string",
+      "Image description: Four shutter panels in one frame, with l"
+     ]
+    ]
+   },
+   "doors": {
+    "label": "Doors and Sills",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Doors and Sills"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Options for sliding doors, French doors and wind..."
+     ]
+    ]
+   },
+   "sliding_doors": {
+    "label": "Sliding Doors",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: Sliding Doors"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Loading the 3D preview…"
+     ],
+     [
+      "f3",
+      "html",
+      "Caption: Closed BypassPanels sit close together, so close..."
+     ],
+     [
+      "f4",
+      "html",
+      "Caption: Open BypassPanels are spaced apart, so they slid..."
+     ],
+     [
+      "f5",
+      "html",
+      "Caption: Bi-Fold 90°Panels fold together and turn out to ..."
+     ],
+     [
+      "f6",
+      "string",
+      "Field label: Open the Doors"
+     ],
+     [
+      "f7",
+      "string",
+      "Field label: Tilt the Louvers"
+     ],
+     [
+      "f8",
+      "string",
+      "Field label: Viewing angle"
+     ]
+    ]
+   },
+   "french_doors": {
+    "label": "French Doors",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: French Doors"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Block light and add privacy, with a cutout that ..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: render-french-circle.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Round cutout in a shutter around two doo"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: Circle Cutout"
+     ],
+     [
+      "f6",
+      "image",
+      "Image: render-french-square.webp"
+     ],
+     [
+      "f7",
+      "string",
+      "Image description: Square cutout in a shutter around a door"
+     ],
+     [
+      "f8",
+      "md",
+      "Text: Square Cutout"
+     ]
+    ]
+   },
+   "sill_plates": {
+    "label": "Sill Plates",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: Sill Plates"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Fit around your window sill so the two blend tog..."
+     ],
+     [
+      "f3",
+      "string",
+      "Toggle text: See sill plate options"
+     ],
+     [
+      "f4",
+      "image",
+      "Image: render-sill-bottom.webp"
+     ],
+     [
+      "f5",
+      "string",
+      "Image description: Two shutter panels sitting on a bottom s"
+     ],
+     [
+      "f6",
+      "md",
+      "Text: 3SP Bottom"
+     ],
+     [
+      "f7",
+      "image",
+      "Image: render-sill-side.webp"
+     ],
+     [
+      "f8",
+      "string",
+      "Image description: Two shutter panels with a sill plate on "
+     ],
+     [
+      "f9",
+      "md",
+      "Text: 3SP Side (Right)"
+     ]
+    ]
+   },
+   "lead_times": {
+    "label": "Lead Times and Warranty",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Lead Times and Warranty"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: How long your order takes and how it’s covered."
+     ],
+     [
+      "f3",
+      "md",
+      "Table caption: Shutter lead times and warranty"
+     ],
+     [
+      "f4",
+      "md",
+      "Table heading: Product or Coverage"
+     ],
+     [
+      "f5",
+      "md",
+      "Table heading: What to Expect"
+     ],
+     [
+      "f6",
+      "md",
+      "Table heading: USA Made Shutters"
+     ],
+     [
+      "f7",
+      "md",
+      "Table cell: 2–3 Week Lead Time"
+     ],
+     [
+      "f8",
+      "md",
+      "Table heading: All Other Shutters"
+     ],
+     [
+      "f9",
+      "md",
+      "Table cell: 6–8 Week Lead Time"
+     ],
+     [
+      "f10",
+      "md",
+      "Table heading: Parts Warranty"
+     ],
+     [
+      "f11",
+      "md",
+      "Table cell: Limited Lifetime"
+     ],
+     [
+      "f12",
+      "md",
+      "Table heading: Paint Warranty"
+     ],
+     [
+      "f13",
+      "md",
+      "Table cell: 5 Years"
+     ]
+    ]
+   },
+   "faq": {
+    "label": "FAQs",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: FAQs"
+     ]
+    ]
+   },
+   "paths_title": {
+    "label": "Ready to Purchase Our Shutters?",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Ready to Purchase Our Shutters?"
+     ]
+    ]
+   },
+   "get_started": {
+    "label": "For Homeowners",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Homeowners"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Our shutters are sold through local dealers. Fin..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Have a question first? Contact us."
+     ]
+    ]
+   },
+   "dealer_path": {
+    "label": "For Dealers",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Dealers"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Visit our showroom or sign up to carry Onyx shut..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Become a Dealer"
+     ]
+    ]
+   }
+  }
+ },
+ "shades": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "page_title": {
+    "label": "Indoor Shades",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Indoor Shades"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: 400+ fabric and color combinations. Explore ever..."
+     ]
+    ]
+   },
+   "body": {
+    "label": "{{ c.page_title.f1 | md | safe }}",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Text: On This Page"
+     ],
+     [
+      "f2",
+      "md",
+      "Link text: Roller"
+     ],
+     [
+      "f3",
+      "md",
+      "Link text: Dual / Zebra"
+     ],
+     [
+      "f4",
+      "md",
+      "Link text: Honeycomb"
+     ],
+     [
+      "f5",
+      "md",
+      "Link text: Sheerview"
+     ],
+     [
+      "f6",
+      "md",
+      "Link text: Sunscreen"
+     ],
+     [
+      "f7",
+      "md",
+      "Link text: Fabric Blinds"
+     ],
+     [
+      "f8",
+      "md",
+      "Link text: Head and Bottom Rails"
+     ],
+     [
+      "f9",
+      "md",
+      "Link text: Controls"
+     ],
+     [
+      "f10",
+      "md",
+      "Link text: Colors"
+     ],
+     [
+      "f11",
+      "md",
+      "Link text: Lead Times and Warranty"
+     ],
+     [
+      "f12",
+      "md",
+      "Link text: FAQs"
+     ],
+     [
+      "f13",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f14",
+      "string",
+      "Image description: Showroom wall of shade and blind samples"
+     ],
+     [
+      "f15",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f16",
+      "string",
+      "Image description: Sample books for honeycomb shades and fa"
+     ],
+     [
+      "f17",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f18",
+      "string",
+      "Image description: Three lit display windows showing honeyc"
+     ],
+     [
+      "f19",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f20",
+      "string",
+      "Image description: Display windows next to a rack of roller"
+     ],
+     [
+      "f21",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f22",
+      "string",
+      "Image description: Outdoor shade on a wood frame display, w"
+     ],
+     [
+      "f23",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f24",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f25",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f26",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f27",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f28",
+      "md",
+      "Heading: Visit Our Showroom and Factory"
+     ],
+     [
+      "f29",
+      "md",
+      "Text: Open to Onyx dealers and businesses interested i..."
+     ],
+     [
+      "f30",
+      "md",
+      "Subheading: Light Display"
+     ],
+     [
+      "f31",
+      "md",
+      "Text: View samples against a lit backdrop to see how l..."
+     ],
+     [
+      "f32",
+      "md",
+      "Subheading: Shutter Factory"
+     ],
+     [
+      "f33",
+      "md",
+      "Text: Watch how our shutters are manufactured."
+     ],
+     [
+      "f34",
+      "md",
+      "Subheading: Sample Books"
+     ],
+     [
+      "f35",
+      "md",
+      "Text: Browse our sample books in person."
+     ],
+     [
+      "f36",
+      "string",
+      "Link text: Schedule a Dealer Visit"
+     ],
+     [
+      "f37",
+      "md",
+      "Text: Shopping for your home? Our showroom isn’t open ..."
+     ]
+    ]
+   },
+   "styles": {
+    "label": "Roller",
+    "fields": [
+     [
+      "f1",
+      "image",
+      "Image: shade-roller.webp"
+     ],
+     [
+      "f2",
+      "string",
+      "Image description: Sheer roller shade in a dining room"
+     ],
+     [
+      "f3",
+      "md",
+      "Link text: Roller"
+     ],
+     [
+      "f4",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f5",
+      "md",
+      "Detail: Simple light control in any room"
+     ],
+     [
+      "f6",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f7",
+      "md",
+      "List item: Light filtering"
+     ],
+     [
+      "f8",
+      "md",
+      "List item: Room darkening"
+     ],
+     [
+      "f9",
+      "image",
+      "Image: shade-zebra.webp"
+     ],
+     [
+      "f10",
+      "string",
+      "Image description: Zebra shades in a living room"
+     ],
+     [
+      "f11",
+      "md",
+      "Link text: Dual / Zebra"
+     ],
+     [
+      "f12",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f13",
+      "md",
+      "Detail: Switching between light and privacy"
+     ],
+     [
+      "f14",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f15",
+      "md",
+      "List item: Sheer and solid bands"
+     ],
+     [
+      "f16",
+      "md",
+      "List item: Adjustable"
+     ],
+     [
+      "f17",
+      "image",
+      "Image: shade-honeycomb.webp"
+     ],
+     [
+      "f18",
+      "string",
+      "Image description: Honeycomb shades in a home office"
+     ],
+     [
+      "f19",
+      "md",
+      "Link text: Honeycomb"
+     ],
+     [
+      "f20",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f21",
+      "md",
+      "Detail: Bedrooms and rooms where you want to block out s..."
+     ],
+     [
+      "f22",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f23",
+      "md",
+      "List item: Insulating"
+     ],
+     [
+      "f24",
+      "md",
+      "List item: Reduces noise"
+     ],
+     [
+      "f25",
+      "image",
+      "Image: shade-sheerview.webp"
+     ],
+     [
+      "f26",
+      "string",
+      "Image description: Sheerview shades in a city living room"
+     ],
+     [
+      "f27",
+      "md",
+      "Link text: Sheerview"
+     ],
+     [
+      "f28",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f29",
+      "md",
+      "Detail: Soft, filtered light with privacy"
+     ],
+     [
+      "f30",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f31",
+      "md",
+      "List item: Diffused glow"
+     ],
+     [
+      "f32",
+      "md",
+      "List item: Adjustable vanes"
+     ],
+     [
+      "f33",
+      "image",
+      "Image: shade-sunscreen.webp"
+     ],
+     [
+      "f34",
+      "string",
+      "Image description: Sunscreen shade over a kitchen window"
+     ],
+     [
+      "f35",
+      "md",
+      "Link text: Sunscreen"
+     ],
+     [
+      "f36",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f37",
+      "md",
+      "Detail: Rooms that get a lot of sun"
+     ],
+     [
+      "f38",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f39",
+      "md",
+      "List item: Choose your UV level"
+     ],
+     [
+      "f40",
+      "md",
+      "List item: Keeps the view"
+     ],
+     [
+      "f41",
+      "image",
+      "Image: shade-fabric-blinds.webp"
+     ],
+     [
+      "f42",
+      "string",
+      "Image description: Fabric blinds in a bedroom"
+     ],
+     [
+      "f43",
+      "md",
+      "Link text: Fabric Blinds"
+     ],
+     [
+      "f44",
+      "md",
+      "Term: Best for"
+     ],
+     [
+      "f45",
+      "md",
+      "Detail: Adding warmth and texture"
+     ],
+     [
+      "f46",
+      "md",
+      "Term: Features"
+     ],
+     [
+      "f47",
+      "md",
+      "List item: Soft texture"
+     ],
+     [
+      "f48",
+      "md",
+      "List item: Adjustable vanes"
+     ]
+    ]
+   },
+   "roller": {
+    "label": "Roller",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Roller"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Timeless and streamlined, with smooth operation ..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shade-roller.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Sheer roller shade across a wide dining "
+     ],
+     [
+      "f5",
+      "image",
+      "Image: photo-close-roller.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Close-up of roller shade fabric"
+     ],
+     [
+      "f7",
+      "md",
+      "Caption: Close-up"
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: Light Control"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Choose how much light comes through."
+     ],
+     [
+      "f10",
+      "image",
+      "Image: roller-light-filtering.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Light filtering roller shade letting sof"
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: Light Filtering"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: Gently filters sunlight and keeps daytime privac..."
+     ],
+     [
+      "f14",
+      "image",
+      "Image: roller-room-darkening.webp"
+     ],
+     [
+      "f15",
+      "string",
+      "Image description: Room darkening roller shade blocking day"
+     ],
+     [
+      "f16",
+      "md",
+      "Subheading: Room Darkening"
+     ],
+     [
+      "f17",
+      "md",
+      "Text: The most light control and privacy. Good for bed..."
+     ],
+     [
+      "f18",
+      "md",
+      "Subheading: Size Limits"
+     ],
+     [
+      "f19",
+      "string",
+      "Toggle text: See smallest and largest sizes"
+     ],
+     [
+      "f20",
+      "md",
+      "Table heading: Control"
+     ],
+     [
+      "f21",
+      "md",
+      "Table heading: Width"
+     ],
+     [
+      "f22",
+      "md",
+      "Table heading: Height"
+     ],
+     [
+      "f23",
+      "md",
+      "Table heading: Cord Chain"
+     ],
+     [
+      "f24",
+      "md",
+      "Table cell: 12–108″"
+     ],
+     [
+      "f25",
+      "md",
+      "Table cell: 12–120″"
+     ],
+     [
+      "f26",
+      "md",
+      "Table heading: Cordless"
+     ],
+     [
+      "f27",
+      "md",
+      "Table cell: 18–96″"
+     ],
+     [
+      "f28",
+      "md",
+      "Table cell: 12–96″"
+     ],
+     [
+      "f29",
+      "md",
+      "Table heading: Motorized"
+     ],
+     [
+      "f30",
+      "md",
+      "Table cell: 23–108″"
+     ],
+     [
+      "f31",
+      "md",
+      "Table cell: 12–120″"
+     ],
+     [
+      "f32",
+      "md",
+      "Text: Finish it with head and bottom rails."
+     ]
+    ]
+   },
+   "zebra": {
+    "label": "Dual / Zebra",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Dual / Zebra"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Alternating sheer and solid bands for a contempo..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shade-zebra.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Zebra shades with alternating bands in a"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: photo-close-zebra.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Close-up of zebra sheer and solid bands"
+     ],
+     [
+      "f7",
+      "md",
+      "Caption: Close-up"
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: Band Positions"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Sheer and solid bands glide past each other."
+     ],
+     [
+      "f10",
+      "image",
+      "Image: photo-zebra-aligned-2.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Zebra shade with sheer gaps open"
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: Bands Aligned"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: Sheer gaps are open to let light in."
+     ],
+     [
+      "f14",
+      "image",
+      "Image: photo-zebra-offset.webp"
+     ],
+     [
+      "f15",
+      "string",
+      "Image description: Zebra shade with bands offset for more c"
+     ],
+     [
+      "f16",
+      "md",
+      "Subheading: Bands Offset"
+     ],
+     [
+      "f17",
+      "md",
+      "Text: The bands overlap for more coverage."
+     ],
+     [
+      "f18",
+      "md",
+      "Subheading: Size Limits"
+     ],
+     [
+      "f19",
+      "string",
+      "Toggle text: See smallest and largest sizes"
+     ],
+     [
+      "f20",
+      "md",
+      "Table heading: Control"
+     ],
+     [
+      "f21",
+      "md",
+      "Table heading: Width"
+     ],
+     [
+      "f22",
+      "md",
+      "Table heading: Height"
+     ],
+     [
+      "f23",
+      "md",
+      "Table heading: Cord Chain"
+     ],
+     [
+      "f24",
+      "md",
+      "Table cell: 12–108″"
+     ],
+     [
+      "f25",
+      "md",
+      "Table cell: 18–108″"
+     ],
+     [
+      "f26",
+      "md",
+      "Table heading: Cordless"
+     ],
+     [
+      "f27",
+      "md",
+      "Table cell: 18–96″"
+     ],
+     [
+      "f28",
+      "md",
+      "Table cell: 12–96″"
+     ],
+     [
+      "f29",
+      "md",
+      "Table heading: Motorized"
+     ],
+     [
+      "f30",
+      "md",
+      "Table cell: 23–108″"
+     ],
+     [
+      "f31",
+      "md",
+      "Table cell: 18–108″"
+     ],
+     [
+      "f32",
+      "md",
+      "Text: Finish it with head and bottom rails."
+     ]
+    ]
+   },
+   "honeycomb": {
+    "label": "Honeycomb",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Honeycomb"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Air-trapping cells insulate year-round and help ..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shade-honeycomb.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Honeycomb shades in a home office"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: photo-close-honeycomb.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Close-up of honeycomb cells"
+     ],
+     [
+      "f7",
+      "md",
+      "Caption: Cross section"
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: Cell Types"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Available in light filtering and privacy fabrics."
+     ],
+     [
+      "f10",
+      "image",
+      "Image: photo-cell-single.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Single cell honeycomb fabric"
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: Single Cell"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: Lightweight, with soft light filtering."
+     ],
+     [
+      "f14",
+      "image",
+      "Image: photo-cell-double.webp"
+     ],
+     [
+      "f15",
+      "string",
+      "Image description: Double cell honeycomb fabric"
+     ],
+     [
+      "f16",
+      "md",
+      "Subheading: Double Cell"
+     ],
+     [
+      "f17",
+      "md",
+      "Text: Two layers, mainly for sound insulation."
+     ],
+     [
+      "f18",
+      "image",
+      "Image: photo-cell-in-cell.webp"
+     ],
+     [
+      "f19",
+      "string",
+      "Image description: Cell in cell honeycomb fabric"
+     ],
+     [
+      "f20",
+      "md",
+      "Subheading: Cell in Cell"
+     ],
+     [
+      "f21",
+      "md",
+      "Text: A cell inside a cell for the most insulation and..."
+     ],
+     [
+      "f22",
+      "md",
+      "Subheading: Size Limits"
+     ],
+     [
+      "f23",
+      "string",
+      "Toggle text: See smallest and largest sizes"
+     ],
+     [
+      "f24",
+      "md",
+      "Table heading: Control"
+     ],
+     [
+      "f25",
+      "md",
+      "Table heading: Width"
+     ],
+     [
+      "f26",
+      "md",
+      "Table heading: Height"
+     ],
+     [
+      "f27",
+      "md",
+      "Table heading: Cord Chain"
+     ],
+     [
+      "f28",
+      "md",
+      "Table cell: 15–96″"
+     ],
+     [
+      "f29",
+      "md",
+      "Table cell: 11–96″"
+     ],
+     [
+      "f30",
+      "md",
+      "Table heading: Cordless"
+     ],
+     [
+      "f31",
+      "md",
+      "Table cell: 13–84″"
+     ],
+     [
+      "f32",
+      "md",
+      "Table cell: 11–79″"
+     ],
+     [
+      "f33",
+      "md",
+      "Table heading: Motorized"
+     ],
+     [
+      "f34",
+      "md",
+      "Table cell: 24–96″"
+     ],
+     [
+      "f35",
+      "md",
+      "Table cell: 11–96″"
+     ]
+    ]
+   },
+   "sheerview": {
+    "label": "Sheerview",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Sheerview"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Soft fabric vanes between sheer layers give a di..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shade-sheerview.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Sheerview shades in a loft with a city v"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: photo-close-sheerview-2.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Close-up of open fabric vanes between tw"
+     ],
+     [
+      "f7",
+      "md",
+      "Caption: Close-up"
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: Vane Positions"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Open or close the vanes to set privacy."
+     ],
+     [
+      "f10",
+      "image",
+      "Image: photo-sheer-open.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Sheerview shade with vanes open"
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: Sheer View"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: Vanes open for a soft, diffused glow."
+     ],
+     [
+      "f14",
+      "image",
+      "Image: photo-sheer-privacy.webp"
+     ],
+     [
+      "f15",
+      "string",
+      "Image description: Sheerview shade with vanes closed"
+     ],
+     [
+      "f16",
+      "md",
+      "Subheading: Privacy View"
+     ],
+     [
+      "f17",
+      "md",
+      "Text: Vanes closed for more privacy."
+     ],
+     [
+      "f18",
+      "md",
+      "Subheading: Size Limits"
+     ],
+     [
+      "f19",
+      "string",
+      "Toggle text: See smallest and largest sizes"
+     ],
+     [
+      "f20",
+      "md",
+      "Table heading: Control"
+     ],
+     [
+      "f21",
+      "md",
+      "Table heading: Width"
+     ],
+     [
+      "f22",
+      "md",
+      "Table heading: Height"
+     ],
+     [
+      "f23",
+      "md",
+      "Table heading: Cord Chain"
+     ],
+     [
+      "f24",
+      "md",
+      "Table cell: 8–116″"
+     ],
+     [
+      "f25",
+      "md",
+      "Table cell: 11–144″"
+     ],
+     [
+      "f26",
+      "md",
+      "Table heading: Cordless"
+     ],
+     [
+      "f27",
+      "md",
+      "Table cell: 20–96″"
+     ],
+     [
+      "f28",
+      "md",
+      "Table cell: 11–96″"
+     ],
+     [
+      "f29",
+      "md",
+      "Table heading: Motorized"
+     ],
+     [
+      "f30",
+      "md",
+      "Table cell: 22–116″"
+     ],
+     [
+      "f31",
+      "md",
+      "Table cell: 11–144″"
+     ]
+    ]
+   },
+   "sunscreen": {
+    "label": "Sunscreen",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Sunscreen"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Cuts glare and heat while keeping your view. Cho..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shade-sunscreen.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Sunscreen shade over a kitchen window"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: photo-close-sunscreen.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Close-up of the open sunscreen weave"
+     ],
+     [
+      "f7",
+      "md",
+      "Caption: Close-up"
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: Openness"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: A lower openness gives more privacy and light co..."
+     ],
+     [
+      "f10",
+      "image",
+      "Image: photo-weave-1.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: 1% openness sunscreen weave"
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: 1% Openness"
+     ],
+     [
+      "f13",
+      "image",
+      "Image: photo-weave-3.webp"
+     ],
+     [
+      "f14",
+      "string",
+      "Image description: 3% openness sunscreen weave"
+     ],
+     [
+      "f15",
+      "md",
+      "Subheading: 3% Openness"
+     ],
+     [
+      "f16",
+      "image",
+      "Image: photo-weave-5.webp"
+     ],
+     [
+      "f17",
+      "string",
+      "Image description: 5% openness sunscreen weave"
+     ],
+     [
+      "f18",
+      "md",
+      "Subheading: 5% Openness"
+     ],
+     [
+      "f19",
+      "md",
+      "Subheading: Size Limits"
+     ],
+     [
+      "f20",
+      "string",
+      "Toggle text: See smallest and largest sizes"
+     ],
+     [
+      "f21",
+      "md",
+      "Table heading: Control"
+     ],
+     [
+      "f22",
+      "md",
+      "Table heading: Width"
+     ],
+     [
+      "f23",
+      "md",
+      "Table heading: Height"
+     ],
+     [
+      "f24",
+      "md",
+      "Table heading: Cord Chain"
+     ],
+     [
+      "f25",
+      "md",
+      "Table cell: 12–108″"
+     ],
+     [
+      "f26",
+      "md",
+      "Table cell: 12–120″"
+     ],
+     [
+      "f27",
+      "md",
+      "Table heading: Cordless"
+     ],
+     [
+      "f28",
+      "md",
+      "Table cell: 18–96″"
+     ],
+     [
+      "f29",
+      "md",
+      "Table cell: 12–96″"
+     ],
+     [
+      "f30",
+      "md",
+      "Table heading: Motorized"
+     ],
+     [
+      "f31",
+      "md",
+      "Table cell: 23–108″"
+     ],
+     [
+      "f32",
+      "md",
+      "Table cell: 12–120″"
+     ],
+     [
+      "f33",
+      "md",
+      "Text: Finish it with head and bottom rails."
+     ]
+    ]
+   },
+   "fabric_blinds": {
+    "label": "Fabric Blinds",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Fabric Blinds"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Warmth, texture and softness, with adjustable va..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: shade-fabric-blinds.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Fabric blinds across three bedroom windo"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: photo-close-fabric.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Close-up of woven blind fabric"
+     ],
+     [
+      "f7",
+      "md",
+      "Caption: Close-up"
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: Slat Options"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Choose a slat size and light level."
+     ],
+     [
+      "f10",
+      "image",
+      "Image: photo-fabric-2-slats.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Two inch light filtering fabric blind"
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: 2″ Light Filtering"
+     ],
+     [
+      "f13",
+      "image",
+      "Image: photo-fabric-2-darkening.webp"
+     ],
+     [
+      "f14",
+      "string",
+      "Image description: Two inch room darkening fabric blind"
+     ],
+     [
+      "f15",
+      "md",
+      "Subheading: 2″ Room Darkening"
+     ],
+     [
+      "f16",
+      "image",
+      "Image: photo-fabric-25-slats.webp"
+     ],
+     [
+      "f17",
+      "string",
+      "Image description: Two and a half inch light filtering fabr"
+     ],
+     [
+      "f18",
+      "md",
+      "Subheading: 2.5″ Light Filtering"
+     ],
+     [
+      "f19",
+      "md",
+      "Subheading: Size Limits"
+     ],
+     [
+      "f20",
+      "string",
+      "Toggle text: See smallest and largest sizes"
+     ],
+     [
+      "f21",
+      "md",
+      "Table heading: Control"
+     ],
+     [
+      "f22",
+      "md",
+      "Table heading: Width"
+     ],
+     [
+      "f23",
+      "md",
+      "Table heading: Height"
+     ],
+     [
+      "f24",
+      "md",
+      "Table heading: Cord Chain"
+     ],
+     [
+      "f25",
+      "md",
+      "Table cell: Not offered"
+     ],
+     [
+      "f26",
+      "md",
+      "Table heading: Cordless"
+     ],
+     [
+      "f27",
+      "md",
+      "Table cell: 19–120″"
+     ],
+     [
+      "f28",
+      "md",
+      "Table cell: 11–120″"
+     ],
+     [
+      "f29",
+      "md",
+      "Table heading: Motorized"
+     ],
+     [
+      "f30",
+      "md",
+      "Table cell: 29–108″"
+     ],
+     [
+      "f31",
+      "md",
+      "Table cell: 11–120″"
+     ]
+    ]
+   },
+   "rails": {
+    "label": "Head and Bottom Rails",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Head and Bottom Rails"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: For Roller, Dual / Zebra and Sunscreen shades."
+     ],
+     [
+      "f3",
+      "string",
+      "Toggle text: See head rails, bottom rails and plate colors"
+     ],
+     [
+      "f4",
+      "md",
+      "Subheading: Head Rails"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: head-open-photo.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Open roll: exposed fabric roll with a si"
+     ],
+     [
+      "f7",
+      "md",
+      "Subheading: Open Roll"
+     ],
+     [
+      "f8",
+      "md",
+      "Text: A minimal, exposed design."
+     ],
+     [
+      "f9",
+      "image",
+      "Image: head-cordless-photo.webp"
+     ],
+     [
+      "f10",
+      "string",
+      "Image description: Stylish cordless: slim aluminum rail ove"
+     ],
+     [
+      "f11",
+      "md",
+      "Subheading: Stylish Cordless"
+     ],
+     [
+      "f12",
+      "md",
+      "Text: A clean, modern look with smooth cordless operat..."
+     ],
+     [
+      "f13",
+      "image",
+      "Image: head-square-photo.webp"
+     ],
+     [
+      "f14",
+      "string",
+      "Image description: Square cassette: fabric-wrapped cover ov"
+     ],
+     [
+      "f15",
+      "md",
+      "Subheading: Square Cassette"
+     ],
+     [
+      "f16",
+      "md",
+      "Text: Covers the top and front of the roll. The bottom..."
+     ],
+     [
+      "f17",
+      "image",
+      "Image: head-enclosed-photo.webp"
+     ],
+     [
+      "f18",
+      "string",
+      "Image description: Fully enclosed square: fabric-wrapped bo"
+     ],
+     [
+      "f19",
+      "md",
+      "Subheading: Fully Enclosed Square"
+     ],
+     [
+      "f20",
+      "md",
+      "Text: Wraps all four sides of the roll, with a slot fo..."
+     ],
+     [
+      "f21",
+      "image",
+      "Image: head-fascia-photo.webp"
+     ],
+     [
+      "f22",
+      "string",
+      "Image description: Fascia: white aluminum cover across the "
+     ],
+     [
+      "f23",
+      "md",
+      "Subheading: Fascia"
+     ],
+     [
+      "f24",
+      "md",
+      "Text: A white aluminum front cover, with no fabric wrap."
+     ],
+     [
+      "f25",
+      "md",
+      "Subheading: Bottom Rails"
+     ],
+     [
+      "f26",
+      "md",
+      "Text: The finishing weight at the bottom of the shade."
+     ],
+     [
+      "f27",
+      "image",
+      "Image: photo-bottom-round.webp"
+     ],
+     [
+      "f28",
+      "string",
+      "Image description: Round bottom rail"
+     ],
+     [
+      "f29",
+      "md",
+      "Subheading: Round"
+     ],
+     [
+      "f30",
+      "md",
+      "Text: A soft, curved profile."
+     ],
+     [
+      "f31",
+      "image",
+      "Image: photo-bottom-square.webp"
+     ],
+     [
+      "f32",
+      "string",
+      "Image description: Square bottom rail"
+     ],
+     [
+      "f33",
+      "md",
+      "Subheading: Square"
+     ],
+     [
+      "f34",
+      "md",
+      "Text: A crisp, angular shape."
+     ],
+     [
+      "f35",
+      "image",
+      "Image: photo-bottom-drop.webp"
+     ],
+     [
+      "f36",
+      "string",
+      "Image description: Drop bottom rail wrapped in fabric"
+     ],
+     [
+      "f37",
+      "md",
+      "Subheading: Drop with Fabric"
+     ],
+     [
+      "f38",
+      "md",
+      "Text: Wrapped in matching fabric for a seamless finish."
+     ],
+     [
+      "f39",
+      "image",
+      "Image: photo-bottom-rect.webp"
+     ],
+     [
+      "f40",
+      "string",
+      "Image description: Rectangular bottom rail wrapped in fabri"
+     ],
+     [
+      "f41",
+      "md",
+      "Subheading: Rectangular with Fabric"
+     ],
+     [
+      "f42",
+      "md",
+      "Text: A structured, tailored shape wrapped in fabric."
+     ],
+     [
+      "f43",
+      "md",
+      "Subheading: Aluminum Plate Colors"
+     ],
+     [
+      "f44",
+      "md",
+      "Text: Match the plates for a cohesive look."
+     ],
+     [
+      "f45",
+      "html",
+      "List item: White"
+     ],
+     [
+      "f46",
+      "html",
+      "List item: Beige"
+     ],
+     [
+      "f47",
+      "html",
+      "List item: Gray"
+     ],
+     [
+      "f48",
+      "html",
+      "List item: Brown"
+     ],
+     [
+      "f49",
+      "html",
+      "List item: Black"
+     ]
+    ]
+   },
+   "control": {
+    "label": "Controls",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Controls"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Choose how you raise and lower the shade. Cord c..."
+     ],
+     [
+      "f3",
+      "image",
+      "Image: photo-op-chain.webp"
+     ],
+     [
+      "f4",
+      "string",
+      "Image description: Roller shade with a beaded chain"
+     ],
+     [
+      "f5",
+      "md",
+      "Subheading: Cord Chain"
+     ],
+     [
+      "f6",
+      "md",
+      "Text: Pull the beaded chain to raise or lower the shade."
+     ],
+     [
+      "f7",
+      "image",
+      "Image: photo-op-cordless.webp"
+     ],
+     [
+      "f8",
+      "string",
+      "Image description: A hand moving the bottom rail of a cordl"
+     ],
+     [
+      "f9",
+      "md",
+      "Subheading: Cordless"
+     ],
+     [
+      "f10",
+      "md",
+      "Text: Move the bottom rail by hand, with no cords hang..."
+     ],
+     [
+      "f11",
+      "image",
+      "Image: photo-op-motor.webp"
+     ],
+     [
+      "f12",
+      "string",
+      "Image description: Motorized roller shade shown with its mo"
+     ],
+     [
+      "f13",
+      "md",
+      "Subheading: Motorized"
+     ],
+     [
+      "f14",
+      "md",
+      "Text: A motor and remote do the work. Works with Apple..."
+     ],
+     [
+      "f15",
+      "md",
+      "Subheading: Beaded Chain Colors"
+     ],
+     [
+      "f16",
+      "md",
+      "Text: Choose from eight finishes, including premium me..."
+     ],
+     [
+      "f17",
+      "string",
+      "Toggle text: See all 8 chain colors"
+     ],
+     [
+      "f18",
+      "image",
+      "Image: chain-white-3.webp"
+     ],
+     [
+      "f19",
+      "string",
+      "List item: White"
+     ],
+     [
+      "f20",
+      "image",
+      "Image: chain-beige-3.webp"
+     ],
+     [
+      "f21",
+      "string",
+      "List item: Beige"
+     ],
+     [
+      "f22",
+      "image",
+      "Image: chain-almond-3.webp"
+     ],
+     [
+      "f23",
+      "string",
+      "List item: Almond"
+     ],
+     [
+      "f24",
+      "image",
+      "Image: chain-tan-3.webp"
+     ],
+     [
+      "f25",
+      "string",
+      "List item: Tan"
+     ],
+     [
+      "f26",
+      "image",
+      "Image: chain-coffee-3.webp"
+     ],
+     [
+      "f27",
+      "string",
+      "List item: Coffee"
+     ],
+     [
+      "f28",
+      "image",
+      "Image: chain-gray-3.webp"
+     ],
+     [
+      "f29",
+      "string",
+      "List item: Gray"
+     ],
+     [
+      "f30",
+      "image",
+      "Image: chain-black-3.webp"
+     ],
+     [
+      "f31",
+      "string",
+      "List item: Black"
+     ],
+     [
+      "f32",
+      "image",
+      "Image: chain-metal-3.webp"
+     ],
+     [
+      "f33",
+      "string",
+      "List item: Metal"
+     ]
+    ]
+   },
+   "colors": {
+    "label": "Colors",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Colors"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: 182 colors across 21 fabrics for roller, dual / ..."
+     ],
+     [
+      "f3",
+      "md",
+      "Subheading: Roller"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: 96 colors · 11 fabrics"
+     ],
+     [
+      "f5",
+      "html",
+      "List item: White and ivory22"
+     ],
+     [
+      "f6",
+      "html",
+      "List item: Beige and taupe26"
+     ],
+     [
+      "f7",
+      "html",
+      "List item: Grey and silver23"
+     ],
+     [
+      "f8",
+      "html",
+      "List item: Brown8"
+     ],
+     [
+      "f9",
+      "html",
+      "List item: Charcoal and black12"
+     ],
+     [
+      "f10",
+      "html",
+      "List item: Blue and green5"
+     ],
+     [
+      "f11",
+      "md",
+      "Text: Comes in light filtering and blackout. Fabrics i..."
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: Dual / Zebra"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: 75 colors · 10 fabrics"
+     ],
+     [
+      "f14",
+      "html",
+      "List item: White and ivory16"
+     ],
+     [
+      "f15",
+      "html",
+      "List item: Beige and taupe27"
+     ],
+     [
+      "f16",
+      "html",
+      "List item: Grey and silver19"
+     ],
+     [
+      "f17",
+      "html",
+      "List item: Brown5"
+     ],
+     [
+      "f18",
+      "html",
+      "List item: Charcoal and black7"
+     ],
+     [
+      "f19",
+      "html",
+      "List item: Blue and green1"
+     ],
+     [
+      "f20",
+      "md",
+      "Text: Some fabrics come in blackout. Fabrics include C..."
+     ],
+     [
+      "f21",
+      "md",
+      "Subheading: Sunscreen"
+     ],
+     [
+      "f22",
+      "md",
+      "Text: 11 colors"
+     ],
+     [
+      "f23",
+      "html",
+      "List item: White and ivory2"
+     ],
+     [
+      "f24",
+      "html",
+      "List item: Beige and taupe2"
+     ],
+     [
+      "f25",
+      "html",
+      "List item: Grey and silver3"
+     ],
+     [
+      "f26",
+      "html",
+      "List item: Brown3"
+     ],
+     [
+      "f27",
+      "html",
+      "List item: Charcoal and black1"
+     ],
+     [
+      "f28",
+      "md",
+      "Text: Each color comes in 1%, 3% and 5% openness. A lo..."
+     ],
+     [
+      "f29",
+      "md",
+      "Text: Honeycomb, Sheerview and Fabric Blinds come in m..."
+     ]
+    ]
+   },
+   "lead_times": {
+    "label": "Lead Times and Warranty",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Lead Times and Warranty"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: How long your order takes and how it’s covered."
+     ],
+     [
+      "f3",
+      "md",
+      "Table caption: Indoor shade lead time and warranty"
+     ],
+     [
+      "f4",
+      "md",
+      "Table heading: Product or Coverage"
+     ],
+     [
+      "f5",
+      "md",
+      "Table heading: What to Expect"
+     ],
+     [
+      "f6",
+      "md",
+      "Table heading: Indoor Shades"
+     ],
+     [
+      "f7",
+      "md",
+      "Table cell: 2–3 Week Lead Time"
+     ],
+     [
+      "f8",
+      "md",
+      "Table heading: Fabric Warranty"
+     ],
+     [
+      "f9",
+      "md",
+      "Table cell: 8 Years"
+     ],
+     [
+      "f10",
+      "md",
+      "Table heading: Motor Warranty"
+     ],
+     [
+      "f11",
+      "md",
+      "Table cell: 5 Years"
+     ]
+    ]
+   },
+   "faq": {
+    "label": "FAQs",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: FAQs"
+     ]
+    ]
+   },
+   "paths_title": {
+    "label": "Ready to Purchase Our Shades?",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Ready to Purchase Our Shades?"
+     ]
+    ]
+   },
+   "get_started": {
+    "label": "For Homeowners",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Homeowners"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Our shades are sold through local dealers. Find ..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Have a question first? Contact us."
+     ]
+    ]
+   },
+   "dealer_path": {
+    "label": "For Dealers",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Dealers"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Visit our showroom or sign up to carry Onyx shad..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Become a Dealer"
+     ]
+    ]
+   }
+  }
+ },
+ "outdoor-shades": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "page_title": {
+    "label": "Outdoor Shades",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Outdoor Shades"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Shade and privacy for patios, balconies, windows..."
+     ]
+    ]
+   },
+   "body": {
+    "label": "{{ c.page_title.f1 | md | safe }}",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Text: On This Page"
+     ],
+     [
+      "f2",
+      "md",
+      "Link text: Use Cases"
+     ],
+     [
+      "f3",
+      "md",
+      "Link text: Fabric Openness"
+     ],
+     [
+      "f4",
+      "md",
+      "Link text: Motor Options"
+     ],
+     [
+      "f5",
+      "md",
+      "Link text: Lead Times and Warranty"
+     ],
+     [
+      "f6",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f7",
+      "string",
+      "Image description: Showroom wall of shade and blind samples"
+     ],
+     [
+      "f8",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f9",
+      "string",
+      "Image description: Sample books for honeycomb shades and fa"
+     ],
+     [
+      "f10",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Three lit display windows showing honeyc"
+     ],
+     [
+      "f12",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f13",
+      "string",
+      "Image description: Display windows next to a rack of roller"
+     ],
+     [
+      "f14",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f15",
+      "string",
+      "Image description: Outdoor shade on a wood frame display, w"
+     ],
+     [
+      "f16",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f17",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f18",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f19",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f20",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f21",
+      "md",
+      "Heading: Visit Our Showroom and Factory"
+     ],
+     [
+      "f22",
+      "md",
+      "Text: Open to Onyx dealers and businesses interested i..."
+     ],
+     [
+      "f23",
+      "md",
+      "Subheading: Light Display"
+     ],
+     [
+      "f24",
+      "md",
+      "Text: View samples against a lit backdrop to see how l..."
+     ],
+     [
+      "f25",
+      "md",
+      "Subheading: Shutter Factory"
+     ],
+     [
+      "f26",
+      "md",
+      "Text: Watch how our shutters are manufactured."
+     ],
+     [
+      "f27",
+      "md",
+      "Subheading: Sample Books"
+     ],
+     [
+      "f28",
+      "md",
+      "Text: Browse our sample books in person."
+     ],
+     [
+      "f29",
+      "string",
+      "Link text: Schedule a Dealer Visit"
+     ],
+     [
+      "f30",
+      "md",
+      "Text: Shopping for your home? Our showroom isn’t open ..."
+     ]
+    ]
+   },
+   "spaces": {
+    "label": "A Variety of Use Cases",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: A Variety of Use Cases"
+     ],
+     [
+      "f2",
+      "image",
+      "Image: onyx-outdoor-shade.webp"
+     ],
+     [
+      "f3",
+      "string",
+      "Image description: Large gray outdoor shades lowered over a"
+     ],
+     [
+      "f4",
+      "md",
+      "Subheading: Poolside Patios"
+     ],
+     [
+      "f5",
+      "image",
+      "Image: outdoor-c.webp"
+     ],
+     [
+      "f6",
+      "string",
+      "Image description: Outdoor shades on arched openings of a b"
+     ],
+     [
+      "f7",
+      "md",
+      "Subheading: Balconies"
+     ],
+     [
+      "f8",
+      "image",
+      "Image: outdoor-d.webp"
+     ],
+     [
+      "f9",
+      "string",
+      "Image description: Outdoor shade lowered along the side of "
+     ],
+     [
+      "f10",
+      "md",
+      "Subheading: Covered Patios"
+     ],
+     [
+      "f11",
+      "image",
+      "Image: outdoor-e.webp"
+     ],
+     [
+      "f12",
+      "string",
+      "Image description: Outdoor shades on the exterior windows o"
+     ],
+     [
+      "f13",
+      "md",
+      "Subheading: Exterior Windows"
+     ],
+     [
+      "f14",
+      "image",
+      "Image: outdoor-b.webp"
+     ],
+     [
+      "f15",
+      "string",
+      "Image description: Outdoor shade closing off a covered pati"
+     ],
+     [
+      "f16",
+      "md",
+      "Subheading: Patio Rooms"
+     ]
+    ]
+   },
+   "openness": {
+    "label": "Fabric Openness",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Fabric Openness"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: The number shows how open the weave is. Lower gi..."
+     ],
+     [
+      "f3",
+      "html",
+      "Caption: 1% OpennessMost shade and privacy"
+     ],
+     [
+      "f4",
+      "html",
+      "Caption: 5% OpennessStrong shade, soft view"
+     ],
+     [
+      "f5",
+      "html",
+      "Caption: 10% OpennessBalanced shade and view"
+     ],
+     [
+      "f6",
+      "html",
+      "Caption: 20% OpennessMost open view"
+     ],
+     [
+      "f7",
+      "string",
+      "Field label: Lower the Shades"
+     ]
+    ]
+   },
+   "motors": {
+    "label": "Motor Options",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Motor Options"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Three ways to power the shade."
+     ],
+     [
+      "f3",
+      "md",
+      "Subheading: AC Motor"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Runs on household electricity."
+     ],
+     [
+      "f5",
+      "md",
+      "Subheading: Battery Motor"
+     ],
+     [
+      "f6",
+      "md",
+      "Text: Runs on a battery, with no power wiring to insta..."
+     ],
+     [
+      "f7",
+      "md",
+      "Subheading: Solar Motor"
+     ],
+     [
+      "f8",
+      "md",
+      "Text: A solar panel charges it with sunlight."
+     ]
+    ]
+   },
+   "lead_times": {
+    "label": "Lead Times and Warranty",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Lead Times and Warranty"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: How long your order takes and how it’s covered."
+     ],
+     [
+      "f3",
+      "md",
+      "Table caption: Outdoor shade lead time and warranty"
+     ],
+     [
+      "f4",
+      "md",
+      "Table heading: Product or Coverage"
+     ],
+     [
+      "f5",
+      "md",
+      "Table heading: What to Expect"
+     ],
+     [
+      "f6",
+      "md",
+      "Table heading: Outdoor Shades"
+     ],
+     [
+      "f7",
+      "md",
+      "Table cell: 6–8 Week Lead Time"
+     ],
+     [
+      "f8",
+      "md",
+      "Table heading: Hardware Warranty"
+     ],
+     [
+      "f9",
+      "md",
+      "Table cell: Limited Lifetime"
+     ],
+     [
+      "f10",
+      "md",
+      "Table heading: Fabric Warranty"
+     ],
+     [
+      "f11",
+      "md",
+      "Table cell: 8 Years"
+     ],
+     [
+      "f12",
+      "md",
+      "Table heading: Motor Warranty"
+     ],
+     [
+      "f13",
+      "md",
+      "Table cell: 5 Years"
+     ]
+    ]
+   },
+   "paths_title": {
+    "label": "Ready to Purchase Our Outdoor Shades?",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Ready to Purchase Our Outdoor Shades?"
+     ]
+    ]
+   },
+   "get_started": {
+    "label": "For Homeowners",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Homeowners"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Our outdoor shades are sold through local dealer..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Have a question first? Contact us."
+     ]
+    ]
+   },
+   "dealer_path": {
+    "label": "For Dealers",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Subheading: For Dealers"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Visit our showroom or sign up to carry Onyx outd..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Become a Dealer"
+     ]
+    ]
+   }
+  }
+ },
+ "window-treatment-dealers": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "dl_title": {
+    "label": "Become an Onyx Dealer",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Become an Onyx Dealer"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Join the 150+ Southern California dealers who pa..."
+     ],
+     [
+      "f3",
+      "md",
+      "Heading: Not ready to apply yet?"
+     ],
+     [
+      "f4",
+      "html",
+      "Text: Visit the ShowroomTour our showroom and factory ..."
+     ],
+     [
+      "f5",
+      "html",
+      "Text: Call Us(626) 965-7773Mon to Fri, 8am to 5pm PST"
+     ],
+     [
+      "f6",
+      "html",
+      "Text: Email Usinfo@onyxshutters.com"
+     ],
+     [
+      "f7",
+      "image",
+      "Image: shutters-hero.webp"
+     ],
+     [
+      "f8",
+      "string",
+      "Image description: Custom white shutters in a bright living"
+     ]
+    ]
+   },
+   "apply": {
+    "label": "Apply",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Text: Have your business details and resale certificat..."
+     ],
+     [
+      "f2",
+      "md",
+      "Text: We’ll reply within 1 to 3 business days."
+     ],
+     [
+      "f3",
+      "string",
+      "Button text: Apply to Become a Dealer"
+     ]
+    ]
+   },
+   "main": {
+    "label": "{{ c.dl_title.f1 | md | safe }}",
+    "fields": [
+     [
+      "f1",
+      "html",
+      "List item: 150+Authorized dealers"
+     ],
+     [
+      "f2",
+      "html",
+      "List item: 98%Of orders right the first time"
+     ],
+     [
+      "f3",
+      "html",
+      "List item: 2–3 weeksIndoor shades and USA made shutters"
+     ],
+     [
+      "f4",
+      "html",
+      "List item: 6–8 weeksAll other shutters and outdoor shades"
+     ],
+     [
+      "f5",
+      "html",
+      "List item: No minimumOn any order"
+     ],
+     [
+      "f6",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f7",
+      "string",
+      "Image description: Showroom wall of shade and blind samples"
+     ],
+     [
+      "f8",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f9",
+      "string",
+      "Image description: Sample books for honeycomb shades and fa"
+     ],
+     [
+      "f10",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f11",
+      "string",
+      "Image description: Three lit display windows showing honeyc"
+     ],
+     [
+      "f12",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f13",
+      "string",
+      "Image description: Display windows next to a rack of roller"
+     ],
+     [
+      "f14",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f15",
+      "string",
+      "Image description: Outdoor shade on a wood frame display, w"
+     ],
+     [
+      "f16",
+      "image",
+      "Image: showroom-shade-wall.webp"
+     ],
+     [
+      "f17",
+      "image",
+      "Image: showroom-sample-books.webp"
+     ],
+     [
+      "f18",
+      "image",
+      "Image: showroom-light-display.webp"
+     ],
+     [
+      "f19",
+      "image",
+      "Image: showroom-roller-samples.webp"
+     ],
+     [
+      "f20",
+      "image",
+      "Image: showroom-outdoor-shade.webp"
+     ],
+     [
+      "f21",
+      "md",
+      "Heading: Visit Our Showroom and Factory"
+     ],
+     [
+      "f22",
+      "md",
+      "Text: Come see our products where we make them, in Wal..."
+     ],
+     [
+      "f23",
+      "md",
+      "Subheading: Light Display"
+     ],
+     [
+      "f24",
+      "md",
+      "Text: View samples against a lit backdrop to see how l..."
+     ],
+     [
+      "f25",
+      "md",
+      "Subheading: Shutter Factory"
+     ],
+     [
+      "f26",
+      "md",
+      "Text: Watch how our shutters are manufactured."
+     ],
+     [
+      "f27",
+      "md",
+      "Subheading: Sample Books"
+     ],
+     [
+      "f28",
+      "md",
+      "Text: Browse our sample books in person."
+     ],
+     [
+      "f29",
+      "string",
+      "Button text: Schedule a Visit"
+     ]
+    ]
+   },
+   "dl_steps_title": {
+    "label": "How to Become a Dealer",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: How to Become a Dealer"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: 01"
+     ],
+     [
+      "f3",
+      "md",
+      "Subheading: Apply online"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Fill out the dealer application with your busine..."
+     ],
+     [
+      "f5",
+      "md",
+      "Text: 02"
+     ],
+     [
+      "f6",
+      "md",
+      "Subheading: We review and reply"
+     ],
+     [
+      "f7",
+      "md",
+      "Text: Our team reviews your application and contacts y..."
+     ],
+     [
+      "f8",
+      "md",
+      "Text: 03"
+     ],
+     [
+      "f9",
+      "md",
+      "Subheading: Go over our products"
+     ],
+     [
+      "f10",
+      "md",
+      "Text: We schedule a time to walk you through our shutt..."
+     ],
+     [
+      "f11",
+      "md",
+      "Text: 04"
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: Place your first order"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: Order any size job, with no minimum and lead tim..."
+     ],
+     [
+      "f14",
+      "string",
+      "Button text: Apply to Become a Dealer"
+     ]
+    ]
+   },
+   "dl_get_title": {
+    "label": "What You Get as an Onyx Dealer",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: What You Get as an Onyx Dealer"
+     ],
+     [
+      "f2",
+      "md",
+      "Subheading: Dealer pricing"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Special pricing on our shutters and shades once ..."
+     ],
+     [
+      "f4",
+      "md",
+      "Subheading: Product walkthrough"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: We walk you through our products and answer your..."
+     ],
+     [
+      "f6",
+      "md",
+      "Subheading: A listing on Find a Dealer"
+     ],
+     [
+      "f7",
+      "md",
+      "Text: Homeowners near you can find your business on ou..."
+     ]
+    ]
+   },
+   "dl_why_title": {
+    "label": "Why Dealers Switch to Onyx",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Why Dealers Switch to Onyx"
+     ],
+     [
+      "f2",
+      "md",
+      "Subheading: Family-owned, with real people"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Call and talk to someone who knows your account...."
+     ],
+     [
+      "f4",
+      "md",
+      "Subheading: Built to prevent callbacks"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: Solid polyvinyl shutters reinforced with aluminu..."
+     ],
+     [
+      "f6",
+      "md",
+      "Subheading: Lead times you can promise"
+     ],
+     [
+      "f7",
+      "md",
+      "Text: 2–3 weeks on indoor shades and USA made shutters..."
+     ],
+     [
+      "f8",
+      "md",
+      "Subheading: No minimums, no quotas"
+     ],
+     [
+      "f9",
+      "md",
+      "Text: Order what each job needs, whether it’s one wind..."
+     ],
+     [
+      "f10",
+      "md",
+      "Subheading: Quick, fair remakes"
+     ],
+     [
+      "f11",
+      "md",
+      "Text: When something isn’t right, we decide fast and m..."
+     ],
+     [
+      "f12",
+      "md",
+      "Subheading: A factory you can visit"
+     ],
+     [
+      "f13",
+      "md",
+      "Text: Tour our showroom and shutter factory in Walnut,..."
+     ]
+    ]
+   },
+   "dl_lineup_title": {
+    "label": "What You Can Sell",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: What You Can Sell"
+     ],
+     [
+      "f2",
+      "image",
+      "Image: shutter-basswood.webp"
+     ],
+     [
+      "f3",
+      "md",
+      "Subheading: Shutters"
+     ],
+     [
+      "f4",
+      "md",
+      "Text: Basswood, sycamore, polyvinyl and MDF Hybrid, wi..."
+     ],
+     [
+      "f5",
+      "string",
+      "Text: See shutters"
+     ],
+     [
+      "f6",
+      "image",
+      "Image: shade-roller.webp"
+     ],
+     [
+      "f7",
+      "md",
+      "Subheading: Indoor Shades"
+     ],
+     [
+      "f8",
+      "md",
+      "Text: Six shade styles and 400+ fabric and color combi..."
+     ],
+     [
+      "f9",
+      "string",
+      "Text: See indoor shades"
+     ],
+     [
+      "f10",
+      "image",
+      "Image: onyx-outdoor-shade.webp"
+     ],
+     [
+      "f11",
+      "md",
+      "Subheading: Outdoor Shades"
+     ],
+     [
+      "f12",
+      "md",
+      "Text: Shade and privacy for patios, balconies and wind..."
+     ],
+     [
+      "f13",
+      "string",
+      "Text: See outdoor shades"
+     ]
+    ]
+   },
+   "dealer_faq": {
+    "label": "Dealer Questions",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Dealer Questions"
+     ],
+     [
+      "f2",
+      "html",
+      "Text: What dealers ask before they apply. See all deal..."
+     ],
+     [
+      "f3",
+      "string",
+      "Button text: Apply to Become a Dealer"
+     ]
+    ]
+   },
+   "dl_start": {
+    "label": "About you",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Text: Step 1 of 4"
+     ],
+     [
+      "f2",
+      "md",
+      "Heading: About you"
+     ],
+     [
+      "f3",
+      "string",
+      "Field label: First name"
+     ],
+     [
+      "f4",
+      "string",
+      "Field label: Last name"
+     ],
+     [
+      "f5",
+      "string",
+      "Field label: Email"
+     ],
+     [
+      "f6",
+      "string",
+      "Field label: Phone"
+     ],
+     [
+      "f7",
+      "string",
+      "Placeholder: (555) 555-5555"
+     ],
+     [
+      "f8",
+      "html",
+      "Text: Company name (Optional)"
+     ],
+     [
+      "f9",
+      "md",
+      "Subheading: Sample kit"
+     ],
+     [
+      "f10",
+      "string",
+      "Field label: Ship to my billing address"
+     ],
+     [
+      "f11",
+      "string",
+      "Field label: Shipping address"
+     ],
+     [
+      "f12",
+      "html",
+      "Text: Suite, unit or floor (Optional)"
+     ],
+     [
+      "f13",
+      "string",
+      "Field label: City"
+     ],
+     [
+      "f14",
+      "string",
+      "Field label: State"
+     ],
+     [
+      "f15",
+      "md",
+      "Dropdown option: Choose"
+     ],
+     [
+      "f16",
+      "md",
+      "Dropdown option: AL"
+     ],
+     [
+      "f17",
+      "md",
+      "Dropdown option: AK"
+     ],
+     [
+      "f18",
+      "md",
+      "Dropdown option: AZ"
+     ],
+     [
+      "f19",
+      "md",
+      "Dropdown option: AR"
+     ],
+     [
+      "f20",
+      "md",
+      "Dropdown option: CA"
+     ],
+     [
+      "f21",
+      "md",
+      "Dropdown option: CO"
+     ],
+     [
+      "f22",
+      "md",
+      "Dropdown option: CT"
+     ],
+     [
+      "f23",
+      "md",
+      "Dropdown option: DE"
+     ],
+     [
+      "f24",
+      "md",
+      "Dropdown option: DC"
+     ],
+     [
+      "f25",
+      "md",
+      "Dropdown option: FL"
+     ],
+     [
+      "f26",
+      "md",
+      "Dropdown option: GA"
+     ],
+     [
+      "f27",
+      "md",
+      "Dropdown option: HI"
+     ],
+     [
+      "f28",
+      "md",
+      "Dropdown option: ID"
+     ],
+     [
+      "f29",
+      "md",
+      "Dropdown option: IL"
+     ],
+     [
+      "f30",
+      "md",
+      "Dropdown option: IN"
+     ],
+     [
+      "f31",
+      "md",
+      "Dropdown option: IA"
+     ],
+     [
+      "f32",
+      "md",
+      "Dropdown option: KS"
+     ],
+     [
+      "f33",
+      "md",
+      "Dropdown option: KY"
+     ],
+     [
+      "f34",
+      "md",
+      "Dropdown option: LA"
+     ],
+     [
+      "f35",
+      "md",
+      "Dropdown option: ME"
+     ],
+     [
+      "f36",
+      "md",
+      "Dropdown option: MD"
+     ],
+     [
+      "f37",
+      "md",
+      "Dropdown option: MA"
+     ],
+     [
+      "f38",
+      "md",
+      "Dropdown option: MI"
+     ],
+     [
+      "f39",
+      "md",
+      "Dropdown option: MN"
+     ],
+     [
+      "f40",
+      "md",
+      "Dropdown option: MS"
+     ],
+     [
+      "f41",
+      "md",
+      "Dropdown option: MO"
+     ],
+     [
+      "f42",
+      "md",
+      "Dropdown option: MT"
+     ],
+     [
+      "f43",
+      "md",
+      "Dropdown option: NE"
+     ],
+     [
+      "f44",
+      "md",
+      "Dropdown option: NV"
+     ],
+     [
+      "f45",
+      "md",
+      "Dropdown option: NH"
+     ],
+     [
+      "f46",
+      "md",
+      "Dropdown option: NJ"
+     ],
+     [
+      "f47",
+      "md",
+      "Dropdown option: NM"
+     ],
+     [
+      "f48",
+      "md",
+      "Dropdown option: NY"
+     ],
+     [
+      "f49",
+      "md",
+      "Dropdown option: NC"
+     ],
+     [
+      "f50",
+      "md",
+      "Dropdown option: ND"
+     ],
+     [
+      "f51",
+      "md",
+      "Dropdown option: OH"
+     ],
+     [
+      "f52",
+      "md",
+      "Dropdown option: OK"
+     ],
+     [
+      "f53",
+      "md",
+      "Dropdown option: OR"
+     ],
+     [
+      "f54",
+      "md",
+      "Dropdown option: PA"
+     ],
+     [
+      "f55",
+      "md",
+      "Dropdown option: RI"
+     ],
+     [
+      "f56",
+      "md",
+      "Dropdown option: SC"
+     ],
+     [
+      "f57",
+      "md",
+      "Dropdown option: SD"
+     ],
+     [
+      "f58",
+      "md",
+      "Dropdown option: TN"
+     ],
+     [
+      "f59",
+      "md",
+      "Dropdown option: TX"
+     ],
+     [
+      "f60",
+      "md",
+      "Dropdown option: UT"
+     ],
+     [
+      "f61",
+      "md",
+      "Dropdown option: VT"
+     ],
+     [
+      "f62",
+      "md",
+      "Dropdown option: VA"
+     ],
+     [
+      "f63",
+      "md",
+      "Dropdown option: WA"
+     ],
+     [
+      "f64",
+      "md",
+      "Dropdown option: WV"
+     ],
+     [
+      "f65",
+      "md",
+      "Dropdown option: WI"
+     ],
+     [
+      "f66",
+      "md",
+      "Dropdown option: WY"
+     ],
+     [
+      "f67",
+      "string",
+      "Field label: ZIP code"
+     ],
+     [
+      "f68",
+      "html",
+      "Group label: Products you’re interested in (Optional)"
+     ],
+     [
+      "f69",
+      "string",
+      "Field label: Shutters"
+     ],
+     [
+      "f70",
+      "string",
+      "Field label: Indoor shades"
+     ],
+     [
+      "f71",
+      "string",
+      "Field label: Outdoor shades"
+     ],
+     [
+      "f72",
+      "md",
+      "Subheading: Showroom visit"
+     ],
+     [
+      "f73",
+      "md",
+      "Text: Open Monday to Friday, 8 AM to 5 PM, at 20805 Cu..."
+     ],
+     [
+      "f74",
+      "string",
+      "Field label: Preferred day"
+     ],
+     [
+      "f75",
+      "html",
+      "Text: Preferred time (Optional)"
+     ],
+     [
+      "f76",
+      "md",
+      "Dropdown option: Choose one"
+     ],
+     [
+      "f77",
+      "md",
+      "Dropdown option: Morning (8 AM to 12 PM)"
+     ],
+     [
+      "f78",
+      "md",
+      "Dropdown option: Afternoon (12 PM to 5 PM)"
+     ],
+     [
+      "f79",
+      "md",
+      "Group label: How should we confirm?"
+     ],
+     [
+      "f80",
+      "string",
+      "Field label: Call"
+     ],
+     [
+      "f81",
+      "string",
+      "Field label: Text"
+     ],
+     [
+      "f82",
+      "md",
+      "Subheading: Dealer application"
+     ],
+     [
+      "f83",
+      "html",
+      "Text: Website (Optional)"
+     ],
+     [
+      "f84",
+      "string",
+      "Placeholder: https://"
+     ],
+     [
+      "f85",
+      "string",
+      "Field label: Billing address"
+     ],
+     [
+      "f86",
+      "html",
+      "Text: Suite, unit or floor (Optional)"
+     ],
+     [
+      "f87",
+      "string",
+      "Field label: City"
+     ],
+     [
+      "f88",
+      "string",
+      "Field label: State"
+     ],
+     [
+      "f89",
+      "md",
+      "Dropdown option: Choose"
+     ],
+     [
+      "f90",
+      "md",
+      "Dropdown option: AL"
+     ],
+     [
+      "f91",
+      "md",
+      "Dropdown option: AK"
+     ],
+     [
+      "f92",
+      "md",
+      "Dropdown option: AZ"
+     ],
+     [
+      "f93",
+      "md",
+      "Dropdown option: AR"
+     ],
+     [
+      "f94",
+      "md",
+      "Dropdown option: CA"
+     ],
+     [
+      "f95",
+      "md",
+      "Dropdown option: CO"
+     ],
+     [
+      "f96",
+      "md",
+      "Dropdown option: CT"
+     ],
+     [
+      "f97",
+      "md",
+      "Dropdown option: DE"
+     ],
+     [
+      "f98",
+      "md",
+      "Dropdown option: DC"
+     ],
+     [
+      "f99",
+      "md",
+      "Dropdown option: FL"
+     ],
+     [
+      "f100",
+      "md",
+      "Dropdown option: GA"
+     ],
+     [
+      "f101",
+      "md",
+      "Dropdown option: HI"
+     ],
+     [
+      "f102",
+      "md",
+      "Dropdown option: ID"
+     ],
+     [
+      "f103",
+      "md",
+      "Dropdown option: IL"
+     ],
+     [
+      "f104",
+      "md",
+      "Dropdown option: IN"
+     ],
+     [
+      "f105",
+      "md",
+      "Dropdown option: IA"
+     ],
+     [
+      "f106",
+      "md",
+      "Dropdown option: KS"
+     ],
+     [
+      "f107",
+      "md",
+      "Dropdown option: KY"
+     ],
+     [
+      "f108",
+      "md",
+      "Dropdown option: LA"
+     ],
+     [
+      "f109",
+      "md",
+      "Dropdown option: ME"
+     ],
+     [
+      "f110",
+      "md",
+      "Dropdown option: MD"
+     ],
+     [
+      "f111",
+      "md",
+      "Dropdown option: MA"
+     ],
+     [
+      "f112",
+      "md",
+      "Dropdown option: MI"
+     ],
+     [
+      "f113",
+      "md",
+      "Dropdown option: MN"
+     ],
+     [
+      "f114",
+      "md",
+      "Dropdown option: MS"
+     ],
+     [
+      "f115",
+      "md",
+      "Dropdown option: MO"
+     ],
+     [
+      "f116",
+      "md",
+      "Dropdown option: MT"
+     ],
+     [
+      "f117",
+      "md",
+      "Dropdown option: NE"
+     ],
+     [
+      "f118",
+      "md",
+      "Dropdown option: NV"
+     ],
+     [
+      "f119",
+      "md",
+      "Dropdown option: NH"
+     ],
+     [
+      "f120",
+      "md",
+      "Dropdown option: NJ"
+     ],
+     [
+      "f121",
+      "md",
+      "Dropdown option: NM"
+     ],
+     [
+      "f122",
+      "md",
+      "Dropdown option: NY"
+     ],
+     [
+      "f123",
+      "md",
+      "Dropdown option: NC"
+     ],
+     [
+      "f124",
+      "md",
+      "Dropdown option: ND"
+     ],
+     [
+      "f125",
+      "md",
+      "Dropdown option: OH"
+     ],
+     [
+      "f126",
+      "md",
+      "Dropdown option: OK"
+     ],
+     [
+      "f127",
+      "md",
+      "Dropdown option: OR"
+     ],
+     [
+      "f128",
+      "md",
+      "Dropdown option: PA"
+     ],
+     [
+      "f129",
+      "md",
+      "Dropdown option: RI"
+     ],
+     [
+      "f130",
+      "md",
+      "Dropdown option: SC"
+     ],
+     [
+      "f131",
+      "md",
+      "Dropdown option: SD"
+     ],
+     [
+      "f132",
+      "md",
+      "Dropdown option: TN"
+     ],
+     [
+      "f133",
+      "md",
+      "Dropdown option: TX"
+     ],
+     [
+      "f134",
+      "md",
+      "Dropdown option: UT"
+     ],
+     [
+      "f135",
+      "md",
+      "Dropdown option: VT"
+     ],
+     [
+      "f136",
+      "md",
+      "Dropdown option: VA"
+     ],
+     [
+      "f137",
+      "md",
+      "Dropdown option: WA"
+     ],
+     [
+      "f138",
+      "md",
+      "Dropdown option: WV"
+     ],
+     [
+      "f139",
+      "md",
+      "Dropdown option: WI"
+     ],
+     [
+      "f140",
+      "md",
+      "Dropdown option: WY"
+     ],
+     [
+      "f141",
+      "string",
+      "Field label: ZIP code"
+     ],
+     [
+      "f142",
+      "html",
+      "Group label: Type of business (Optional)"
+     ],
+     [
+      "f143",
+      "string",
+      "Field label: Window covering retail store"
+     ],
+     [
+      "f144",
+      "string",
+      "Field label: Home improvement"
+     ],
+     [
+      "f145",
+      "string",
+      "Field label: Interior design"
+     ],
+     [
+      "f146",
+      "string",
+      "Field label: Construction"
+     ],
+     [
+      "f147",
+      "string",
+      "Field label: Installer"
+     ],
+     [
+      "f148",
+      "string",
+      "Field label: New business, just getting started"
+     ],
+     [
+      "f149",
+      "html",
+      "Text: Annual revenue (Optional)"
+     ],
+     [
+      "f150",
+      "md",
+      "Dropdown option: Choose one"
+     ],
+     [
+      "f151",
+      "md",
+      "Dropdown option: Under $500K"
+     ],
+     [
+      "f152",
+      "md",
+      "Dropdown option: $500K to $2M"
+     ],
+     [
+      "f153",
+      "md",
+      "Dropdown option: $2M to $5M"
+     ],
+     [
+      "f154",
+      "md",
+      "Dropdown option: $5M+"
+     ],
+     [
+      "f155",
+      "string",
+      "Field label: Resale certificate"
+     ],
+     [
+      "f156",
+      "md",
+      "Text: JPG, PNG or PDF."
+     ],
+     [
+      "f157",
+      "html",
+      "Group label: What best describes your needs? (Optional)"
+     ],
+     [
+      "f158",
+      "string",
+      "Field label: I have an immediate need"
+     ],
+     [
+      "f159",
+      "string",
+      "Field label: I have a need in the next few weeks"
+     ],
+     [
+      "f160",
+      "string",
+      "Field label: I have a need in the next few months"
+     ],
+     [
+      "f161",
+      "string",
+      "Field label: I’m exploring future needs"
+     ],
+     [
+      "f162",
+      "html",
+      "Group label: Have you been in contact with an Onyx rep? (Opti..."
+     ],
+     [
+      "f163",
+      "string",
+      "Field label: Yes"
+     ],
+     [
+      "f164",
+      "string",
+      "Field label: No"
+     ],
+     [
+      "f165",
+      "md",
+      "Group label: How did you hear about Onyx?"
+     ],
+     [
+      "f166",
+      "string",
+      "Field label: Trade show"
+     ],
+     [
+      "f167",
+      "string",
+      "Field label: Sales rep"
+     ],
+     [
+      "f168",
+      "string",
+      "Field label: Word of mouth"
+     ],
+     [
+      "f169",
+      "string",
+      "Field label: Google"
+     ],
+     [
+      "f170",
+      "string",
+      "Field label: Other"
+     ],
+     [
+      "f171",
+      "md",
+      "Text: Optional. Add these to your application."
+     ],
+     [
+      "f172",
+      "html",
+      "Text: Visit the ShowroomTour our showroom and factory ..."
+     ],
+     [
+      "f173",
+      "html",
+      "Text: Become a DealerApply for a trade account with On..."
+     ],
+     [
+      "f174",
+      "md",
+      "Text: Questions? Call (626) 965-7773, Monday to Friday..."
+     ],
+     [
+      "f175",
+      "md",
+      "Button text: Back"
+     ],
+     [
+      "f176",
+      "string",
+      "Button text: Continue"
+     ]
+    ]
+   }
+  }
+ },
+ "dealer-locator": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "main": {
+    "label": "Find an Onyx Shutter & Shades Dealer Near You",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Find an Onyx Shutter & Shades Dealer Near You"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Enter your ZIP code or city to find Onyx dealers..."
+     ],
+     [
+      "f3",
+      "md",
+      "Field label: ZIP code or city"
+     ],
+     [
+      "f4",
+      "string",
+      "Placeholder: 91789 or Walnut"
+     ],
+     [
+      "f5",
+      "md",
+      "Field label: Distance"
+     ],
+     [
+      "f6",
+      "md",
+      "Dropdown option: Within 10 miles"
+     ],
+     [
+      "f7",
+      "md",
+      "Dropdown option: Within 15 miles"
+     ],
+     [
+      "f8",
+      "md",
+      "Dropdown option: Within 25 miles"
+     ],
+     [
+      "f9",
+      "md",
+      "Dropdown option: Within 50 miles"
+     ],
+     [
+      "f10",
+      "md",
+      "Dropdown option: Within 100 miles"
+     ],
+     [
+      "f11",
+      "md",
+      "Dropdown option: Any distance"
+     ],
+     [
+      "f12",
+      "md",
+      "Field label: Dealer type"
+     ],
+     [
+      "f13",
+      "md",
+      "Dropdown option: All dealers"
+     ],
+     [
+      "f14",
+      "md",
+      "Dropdown option: Showroom dealers"
+     ],
+     [
+      "f15",
+      "md",
+      "Dropdown option: In-home consultation"
+     ],
+     [
+      "f16",
+      "md",
+      "Button text: Search"
+     ],
+     [
+      "f17",
+      "string",
+      "Button text: Use my location"
+     ],
+     [
+      "f18",
+      "md",
+      "Button text: Clear search"
+     ],
+     [
+      "f19",
+      "html",
+      "Text: Showroom availableBy appointment only (in-home c..."
+     ]
+    ]
+   },
+   "loc_count": {
+    "label": "Loc count",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Text: Loading dealers…"
+     ]
+    ]
+   },
+   "loc_help_title": {
+    "label": "Need help finding a dealer?",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Need help finding a dealer?"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Call us at (626) 965-7773 or email info@onyxshut..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Become an Onyx Dealer"
+     ]
+    ]
+   }
+  }
+ },
+ "contact-us": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "main": {
+    "label": "Contact Onyx: Shutter & Shade Manufacturer",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Contact Onyx: Shutter & Shade Manufacturer"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Homeowners and dealers can both reach us here. F..."
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Ready to buy? Find a dealer near you. Want to ca..."
+     ],
+     [
+      "f4",
+      "md",
+      "Field label: First name"
+     ],
+     [
+      "f5",
+      "html",
+      "Field label: Last name (optional)"
+     ],
+     [
+      "f6",
+      "md",
+      "Field label: Phone"
+     ],
+     [
+      "f7",
+      "md",
+      "Field label: Email"
+     ],
+     [
+      "f8",
+      "html",
+      "Field label: Company (optional)"
+     ],
+     [
+      "f9",
+      "md",
+      "Field label: How did you hear about us?"
+     ],
+     [
+      "f10",
+      "md",
+      "Dropdown option: Choose one"
+     ],
+     [
+      "f11",
+      "md",
+      "Dropdown option: Google or another search engine"
+     ],
+     [
+      "f12",
+      "md",
+      "Dropdown option: Instagram or Facebook"
+     ],
+     [
+      "f13",
+      "md",
+      "Dropdown option: An Onyx dealer or installer"
+     ],
+     [
+      "f14",
+      "md",
+      "Dropdown option: Friend, family or neighbor"
+     ],
+     [
+      "f15",
+      "md",
+      "Dropdown option: Home show or event"
+     ],
+     [
+      "f16",
+      "md",
+      "Dropdown option: Other"
+     ],
+     [
+      "f17",
+      "md",
+      "Field label: How can we help you?"
+     ],
+     [
+      "f18",
+      "md",
+      "Text: All fields are required unless marked optional."
+     ],
+     [
+      "f19",
+      "md",
+      "Button text: Send Message"
+     ],
+     [
+      "f20",
+      "md",
+      "Heading: Call Us"
+     ],
+     [
+      "f21",
+      "md",
+      "Link text: (626) 965-7773"
+     ],
+     [
+      "f22",
+      "md",
+      "Text: Monday through Friday, 8am to 5pm PST"
+     ],
+     [
+      "f23",
+      "md",
+      "Heading: Email Us"
+     ],
+     [
+      "f24",
+      "md",
+      "Link text: info@onyxshutters.com"
+     ],
+     [
+      "f25",
+      "html",
+      "Heading: Headquarters Open to Dealers Only"
+     ],
+     [
+      "f26",
+      "md",
+      "Text: 20805 Currier RoadWalnut, CA 91789"
+     ],
+     [
+      "f27",
+      "md",
+      "Text: Homeowners, find a dealer near you."
+     ],
+     [
+      "f28",
+      "md",
+      "Heading: Taipei Branch"
+     ],
+     [
+      "f29",
+      "md",
+      "Text: 台北市中山區龍江路41號"
+     ]
+    ]
+   },
+   "source_other_field": {
+    "label": "Source other field",
+    "fields": [
+     [
+      "f1",
+      "html",
+      "Field label: Tell us where (optional)"
+     ]
+    ]
+   },
+   "ct_done": {
+    "label": "Thanks, we got your message",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Thanks, we got your message"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Our team will be in touch shortly. If it's urgen..."
+     ],
+     [
+      "f3",
+      "string",
+      "Link text: Back to Home"
+     ],
+     [
+      "f4",
+      "string",
+      "Link text: Find a Dealer"
+     ]
+    ]
+   }
+  }
+ },
+ "dealer-login": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ]
+    ]
+   },
+   "main": {
+    "label": "Dealer Sign In",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Dealer Sign In"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Place and track orders, make payments and view y..."
+     ],
+     [
+      "f3",
+      "md",
+      "Field label: Username"
+     ],
+     [
+      "f4",
+      "md",
+      "Field label: Password"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: Caps Lock is on."
+     ],
+     [
+      "f6",
+      "md",
+      "Button text: Sign In"
+     ],
+     [
+      "f7",
+      "md",
+      "Text: Forgot your username or password? Call (626) 965..."
+     ],
+     [
+      "f8",
+      "string",
+      "Text: Not an Onyx dealer yet?"
+     ],
+     [
+      "f9",
+      "string",
+      "Link text: Apply to become a dealer"
+     ]
+    ]
+   }
+  }
+ },
+ "privacy-policy": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ]
+    ]
+   },
+   "main": {
+    "label": "Privacy Policy",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Privacy Policy"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Effective December 10, 2026"
+     ],
+     [
+      "f3",
+      "md",
+      "Text: Onyx (\"we,\" \"us\") makes custom shutters and shad..."
+     ],
+     [
+      "f4",
+      "md",
+      "Heading: Information We Collect"
+     ],
+     [
+      "f5",
+      "md",
+      "Text: We only collect information you choose to give u..."
+     ],
+     [
+      "f6",
+      "md",
+      "List item: Contact form: your first and last name, phone nu..."
+     ],
+     [
+      "f7",
+      "md",
+      "List item: Dealer application and showroom visit form: your..."
+     ],
+     [
+      "f8",
+      "md",
+      "List item: Dealer locator: the ZIP code you enter. If you c..."
+     ],
+     [
+      "f9",
+      "md",
+      "List item: Technical data: like most websites, our servers ..."
+     ],
+     [
+      "f10",
+      "md",
+      "Heading: How We Use Your Information"
+     ],
+     [
+      "f11",
+      "md",
+      "List item: To answer your questions and requests."
+     ],
+     [
+      "f12",
+      "md",
+      "List item: To review dealer applications."
+     ],
+     [
+      "f13",
+      "md",
+      "List item: To schedule showroom visits."
+     ],
+     [
+      "f14",
+      "md",
+      "List item: To keep our website secure and improve how it wo..."
+     ],
+     [
+      "f15",
+      "md",
+      "Text: We don't sell your personal information."
+     ],
+     [
+      "f16",
+      "md",
+      "Heading: Who We Share It With"
+     ],
+     [
+      "f17",
+      "md",
+      "List item: Service providers that help us run our website, ..."
+     ],
+     [
+      "f18",
+      "md",
+      "List item: Map and location services. When you search the d..."
+     ],
+     [
+      "f19",
+      "md",
+      "List item: Legal reasons, when the law requires it or to pr..."
+     ],
+     [
+      "f20",
+      "md",
+      "Heading: Other Websites"
+     ],
+     [
+      "f21",
+      "md",
+      "Text: Our site links to other websites, such as our de..."
+     ],
+     [
+      "f22",
+      "md",
+      "Heading: Do Not Track"
+     ],
+     [
+      "f23",
+      "md",
+      "Text: Some browsers send a \"Do Not Track\" signal. Ther..."
+     ],
+     [
+      "f24",
+      "md",
+      "Heading: How We Protect Your Information"
+     ],
+     [
+      "f25",
+      "md",
+      "Text: We use reasonable steps to protect your informat..."
+     ],
+     [
+      "f26",
+      "md",
+      "Heading: Children's Privacy"
+     ],
+     [
+      "f27",
+      "md",
+      "Text: Our website is meant for adults. We don't knowin..."
+     ],
+     [
+      "f28",
+      "md",
+      "Heading: Your Choices"
+     ],
+     [
+      "f29",
+      "md",
+      "Text: You can ask us to review, correct or delete the ..."
+     ],
+     [
+      "f30",
+      "md",
+      "Heading: Changes to This Policy"
+     ],
+     [
+      "f31",
+      "md",
+      "Text: We may update this policy from time to time. Whe..."
+     ],
+     [
+      "f32",
+      "md",
+      "Heading: Contact Us"
+     ],
+     [
+      "f33",
+      "md",
+      "Text: Onyx20805 Currier Road, Walnut, CA 91789info@ony..."
+     ]
+    ]
+   }
+  }
+ },
+ "faq": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "main": {
+    "label": "Frequently Asked Questions",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Frequently Asked Questions"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Answers for homeowners and dealers about our pro..."
+     ],
+     [
+      "f3",
+      "md",
+      "Button text: All"
+     ],
+     [
+      "f4",
+      "md",
+      "Button text: Homeowners"
+     ],
+     [
+      "f5",
+      "md",
+      "Button text: Dealers"
+     ],
+     [
+      "f6",
+      "md",
+      "Heading: Still Have a Question?"
+     ],
+     [
+      "f7",
+      "md",
+      "Text: Homeowners can ask a local dealer, and dealers c..."
+     ],
+     [
+      "f8",
+      "string",
+      "Link text: Find a Dealer"
+     ],
+     [
+      "f9",
+      "string",
+      "Link text: Contact Us"
+     ]
+    ]
+   }
+  }
+ },
+ "blog": {
+  "groups": {
+   "head": {
+    "label": "Search and sharing",
+    "fields": [
+     [
+      "f1",
+      "string",
+      "Browser tab and search title"
+     ],
+     [
+      "f2",
+      "string",
+      "Search description"
+     ],
+     [
+      "f3",
+      "string",
+      "Sharing title"
+     ],
+     [
+      "f4",
+      "string",
+      "Sharing description"
+     ]
+    ]
+   },
+   "main": {
+    "label": "Guides for Homeowners & Dealers",
+    "fields": [
+     [
+      "f1",
+      "md",
+      "Heading: Guides for Homeowners & Dealers"
+     ],
+     [
+      "f2",
+      "md",
+      "Text: Tips on choosing, caring for and selling shutter..."
+     ]
+    ]
+   }
+  }
+ }
+}

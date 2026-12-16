@@ -1,0 +1,15 @@
+{
+  "question": "Is There a Minimum Order?",
+  "answer": "No. Onyx has no minimum order, so dealers can order what each job needs. [Apply to become a dealer](window-treatment-dealers.html), and our team will contact you about ordering, delivery and support.",
+  "audience": [
+    "dealers"
+  ],
+  "topic": "Ordering and Support",
+  "onFaqPage": false,
+  "pages": [
+    {
+      "page": "index",
+      "position": 4
+    }
+  ]
+}

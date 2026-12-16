@@ -1,0 +1,6 @@
+{% for grp in faqGroups() %}{% set faqOffset = grp.offset %}    <section class="fq-group" aria-labelledby="g-{{ grp.slug }}">
+      <h2 class="fq-group-title" id="g-{{ grp.slug }}">{{ grp.title }}</h2>
+      <div class="faq-list">
+{% set faqItems = grp.items %}{% include "faq-items.njk" %}      </div>
+    </section>
+{% endfor %}

@@ -1,0 +1,48 @@
+{
+  "head": {
+    "f1": "Contact Onyx: Shutter & Shade Manufacturer | Onyx",
+    "f2": "Contact Onyx, a shutter and shade manufacturer in Walnut, California. Call (626) 965-7773, email info@onyxshutters.com or send us a message.",
+    "f3": "Contact Onyx: Shutter & Shade Manufacturer | Onyx",
+    "f4": "Contact Onyx, a shutter and shade manufacturer in Walnut, California. Call (626) 965-7773, email info@onyxshutters.com or send us a message."
+  },
+  "main": {
+    "f1": "Contact Onyx: Shutter & Shade Manufacturer",
+    "f2": "Homeowners and dealers can both reach us here. Fill out the form below, and we’ll be in touch shortly.",
+    "f3": "Ready to buy? [Find a dealer near you](dealer-locator.html). Want to carry Onyx? [Apply to become a dealer](window-treatment-dealers.html).",
+    "f4": "First name",
+    "f5": "Last name <span class=\"ct-opt\">(optional)</span>",
+    "f6": "Phone",
+    "f7": "Email",
+    "f8": "Company <span class=\"ct-opt\">(optional)</span>",
+    "f9": "How did you hear about us?",
+    "f10": "Choose one",
+    "f11": "Google or another search engine",
+    "f12": "Instagram or Facebook",
+    "f13": "An Onyx dealer or installer",
+    "f14": "Friend, family or neighbor",
+    "f15": "Home show or event",
+    "f16": "Other",
+    "f17": "How can we help you?",
+    "f18": "All fields are required unless marked optional.",
+    "f19": "Send Message",
+    "f20": "Call Us",
+    "f21": "(626) 965-7773",
+    "f22": "Monday through Friday, 8am to 5pm PST",
+    "f23": "Email Us",
+    "f24": "info@onyxshutters.com",
+    "f25": "Headquarters <span class=\"ct-tag\">Open to Dealers Only</span>",
+    "f26": "20805 Currier Road<br>Walnut, CA 91789",
+    "f27": "Homeowners, [find a dealer near you](dealer-locator.html).",
+    "f28": "Taipei Branch",
+    "f29": "台北市中山區龍江路41號"
+  },
+  "source_other_field": {
+    "f1": "Tell us where <span class=\"ct-opt\">(optional)</span>"
+  },
+  "ct_done": {
+    "f1": "Thanks, we got your message",
+    "f2": "Our team will be in touch shortly. If it's urgent, call us at [(626) 965-7773](tel:+16269657773), Monday through Friday, 8am to 5pm PST.",
+    "f3": "Back to Home",
+    "f4": "Find a Dealer"
+  }
+}

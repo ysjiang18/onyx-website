@@ -1,0 +1,37 @@
+{
+  "head": {
+    "f1": "Find an Onyx Shutter & Shades Dealer Near You | Onyx",
+    "f2": "Find an Onyx shutter and shade dealer near you. Search by ZIP code or city for showrooms and in-home consultations in California and Texas.",
+    "f3": "Find an Onyx Shutter & Shades Dealer Near You | Onyx",
+    "f4": "Find an Onyx shutter and shade dealer near you. Search by ZIP code or city for showrooms and in-home consultations in California and Texas."
+  },
+  "main": {
+    "f1": "Find an Onyx Shutter & Shades Dealer Near You",
+    "f2": "Enter your ZIP code or city to find Onyx dealers near you.",
+    "f3": "ZIP code or city",
+    "f4": "91789 or Walnut",
+    "f5": "Distance",
+    "f6": "Within 10 miles",
+    "f7": "Within 15 miles",
+    "f8": "Within 25 miles",
+    "f9": "Within 50 miles",
+    "f10": "Within 100 miles",
+    "f11": "Any distance",
+    "f12": "Dealer type",
+    "f13": "All dealers",
+    "f14": "Showroom dealers",
+    "f15": "In-home consultation",
+    "f16": "Search",
+    "f17": "Use my location",
+    "f18": "Clear search",
+    "f19": "<span><i aria-hidden=\"true\" class=\"lg-showroom\"></i>Showroom available</span><span><i aria-hidden=\"true\" class=\"lg-consult\"></i>By appointment only (in-home consultation area)</span>"
+  },
+  "loc_count": {
+    "f1": "Loading dealers…"
+  },
+  "loc_help_title": {
+    "f1": "Need help finding a dealer?",
+    "f2": "Call us at [(626) 965-7773](tel:+16269657773) or email [info@onyxshutters.com](mailto:info@onyxshutters.com).",
+    "f3": "Become an Onyx Dealer"
+  }
+}

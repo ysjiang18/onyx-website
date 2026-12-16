@@ -1,0 +1,17 @@
+{
+  "question": "Can Shutters Fit Arched or Unusual Windows?",
+  "answer": "Yes. Onyx makes custom shutters in 13 specialty shapes, including arches, circles, ovals and rakes, plus bi-fold, bypass, French door and double-hung setups. [See specialty shapes](shutters.html#shapes).",
+  "audience": [
+    "homeowners",
+    "dealers"
+  ],
+  "topic": "Shutters",
+  "onFaqPage": true,
+  "faqPageOrder": 9,
+  "pages": [
+    {
+      "page": "shutters",
+      "position": 7
+    }
+  ]
+}

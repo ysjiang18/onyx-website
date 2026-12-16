@@ -1,0 +1,16 @@
+{
+  "question": "Are There Cordless Shades for Homes With Kids or Pets?",
+  "answer": "Yes. Every Onyx indoor shade comes in cordless and motorized versions, with no hanging cords. [See control options](shades.html#control).",
+  "audience": [
+    "homeowners"
+  ],
+  "topic": "Indoor Shades",
+  "onFaqPage": true,
+  "faqPageOrder": 13,
+  "pages": [
+    {
+      "page": "shades",
+      "position": 5
+    }
+  ]
+}

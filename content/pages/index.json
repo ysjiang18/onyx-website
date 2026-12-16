@@ -1,0 +1,271 @@
+{
+  "head": {
+    "f1": "Onyx Shutters & Shades | Custom Window Coverings Made in California",
+    "f2": "Onyx makes custom shutters and shades in Walnut, California, sold through local dealers in California and Texas. Find a dealer near you or become one.",
+    "f3": "Onyx Shutters & Shades | Custom Window Coverings Made in California",
+    "f4": "Onyx makes custom shutters and shades in Walnut, California, sold through local dealers in California and Texas. Find a dealer near you or become one."
+  },
+  "stage_title": {
+    "f1": "/images/juice/juice-b993d7c7-11.jpg",
+    "f2": "Warm wood shutters glowing across a living room window beside a sofa and floor lamp",
+    "f3": "/images/juice/juice-77a8bab4-2.jpg",
+    "f4": "Woven roller shades filtering late afternoon light into a living room",
+    "f5": "/images/onyx-outdoor-shade-warm.webp",
+    "f6": "Large gray outdoor shades lowered over a covered patio and window beside a pool",
+    "f9": "Find a Dealer",
+    "f10": "Become a Dealer",
+    "f11": "/images/juice/juice-b993d7c7-11.jpg",
+    "f12": "Shutters",
+    "f13": "/images/juice/juice-77a8bab4-2.jpg",
+    "f14": "Indoor Shades",
+    "f15": "/images/onyx-outdoor-shade-warm.webp",
+    "f16": "Outdoor Shades",
+    "f17": "Pause Slideshow"
+  },
+  "why_strip_title": {
+    "f1": "The Onyx Advantage",
+    "f2": "Family-Owned",
+    "f3": "20+ years in business",
+    "f4": "2–3 Week Lead Time",
+    "f5": "Indoor shades and USA made shutters",
+    "f6": "Great Pricing",
+    "f7": "Best quality for the price"
+  },
+  "paths_title": {
+    "f1": "Discover the Onyx Difference Today."
+  },
+  "get_started": {
+    "f1": "For Homeowners",
+    "f2": "Onyx sells only through authorized dealers, who handle the consultation, measuring and installation. Find one near you to get started.",
+    "f3": "Have a question first? [Contact us](contact-us.html).",
+    "f4": "Find a Dealer"
+  },
+  "dealer_path": {
+    "f1": "For Dealers",
+    "f2": "Become a dealer today to bring Onyx custom shutters and shades to your customers.",
+    "f3": "Become a Dealer"
+  },
+  "shutters": {
+    "f1": "Shutters",
+    "f2": "Custom shutters with mortise-and-tenon construction.",
+    "f3": "/images/site/shutter-basswood.webp",
+    "f4": "<span class=\"tab-name\" id=\"mat-tab-basswood-name\"><span class=\"material-name\">Premium Basswood</span></span><span class=\"tab-desc\" id=\"mat-tab-basswood-desc\">A timeless classic with natural beauty and strength. Smooth texture, refined grain, light weight and good insulation.</span>",
+    "f5": "/images/site/shutter-sycamore.webp",
+    "f6": "<span class=\"tab-name\" id=\"mat-tab-sycamore-name\"><span class=\"material-name\">Sycamore</span></span><span class=\"tab-desc\" id=\"mat-tab-sycamore-desc\">A sustainable wood available at competitive pricing.</span>",
+    "f7": "/images/site/shutter-us-polyvinyl.webp",
+    "f8": "<span class=\"tab-name\" id=\"mat-tab-us-polyvinyl-name\"><span class=\"material-label\"><span class=\"material-name\">Polyvinyl</span> <span class=\"chip\">USA Made</span></span></span><span class=\"tab-desc\" id=\"mat-tab-us-polyvinyl-desc\">Ideal for moisture-prone spaces. Solid vinyl, reinforced with aluminum in the stiles and louvers.</span>",
+    "f9": "/images/site/shutter-mdf-hybrid.webp",
+    "f10": "<span class=\"tab-name\" id=\"mat-tab-mdf-name\"><span class=\"material-name\">MDF Hybrid</span></span><span class=\"tab-desc\" id=\"mat-tab-mdf-desc\">Our signature engineered blend, developed in-house for durability and stability.</span>",
+    "f11": "Features and Options",
+    "f12": "Materials",
+    "f13": "4",
+    "f14": "Colors",
+    "f15": "22",
+    "f16": "Shapes",
+    "f17": "13",
+    "f18": "Customization",
+    "f19": "18 Frame Styles, Hidden Tilt Options, Sliding and French Door Solutions and More",
+    "f20": "Warranty",
+    "f21": "Limited Lifetime on Parts, 5 Years on Paint",
+    "f22": "See All Options"
+  },
+  "mat_basswood": {
+    "f1": "/images/site/shutter-basswood.webp",
+    "f2": "White basswood shutters beside a sofa",
+    "f3": "A timeless classic with natural beauty and strength. Smooth texture, refined grain, light weight and good insulation."
+  },
+  "mat_sycamore": {
+    "f1": "/images/site/shutter-sycamore.webp",
+    "f2": "Sycamore shutters in a bright living room",
+    "f3": "A sustainable wood available at competitive pricing."
+  },
+  "mat_us_polyvinyl": {
+    "f1": "/images/site/shutter-us-polyvinyl.webp",
+    "f2": "White shutters on tall windows and a French door",
+    "f3": "Ideal for moisture-prone spaces. Solid vinyl, reinforced with aluminum in the stiles and louvers."
+  },
+  "mat_mdf": {
+    "f1": "/images/site/shutter-mdf-hybrid.webp",
+    "f2": "Dark shutters on a charcoal paneled wall",
+    "f3": "Our signature engineered blend, developed in-house for durability and stability."
+  },
+  "indoor_shades": {
+    "f1": "Indoor Shades",
+    "f2": "400+ fabric and color combinations.",
+    "f3": "/images/site/shade-roller.webp",
+    "f4": "<span class=\"tab-name\" id=\"shade-tab-roller-name\"><span class=\"material-name\">Roller</span></span><span class=\"tab-desc\" id=\"shade-tab-roller-desc\">Timeless and streamlined, with smooth operation and balanced light control and privacy.</span>",
+    "f5": "/images/site/shade-zebra.webp",
+    "f6": "<span class=\"tab-name\" id=\"shade-tab-zebra-name\"><span class=\"material-name\">Dual / Zebra</span></span><span class=\"tab-desc\" id=\"shade-tab-zebra-desc\">Alternating sheer and solid bands for a contemporary, layered look.</span>",
+    "f7": "/images/site/shade-honeycomb.webp",
+    "f8": "<span class=\"tab-name\" id=\"shade-tab-honeycomb-name\"><span class=\"material-name\">Honeycomb</span></span><span class=\"tab-desc\" id=\"shade-tab-honeycomb-desc\">Air-trapping cells add insulation and help reduce noise.</span>",
+    "f9": "/images/site/shade-sheerview.webp",
+    "f10": "<span class=\"tab-name\" id=\"shade-tab-sheerview-name\"><span class=\"material-name\">Sheerview</span></span><span class=\"tab-desc\" id=\"shade-tab-sheerview-desc\">Soft fabric vanes between sheer layers give a diffused glow.</span>",
+    "f11": "/images/site/shade-sunscreen.webp",
+    "f12": "<span class=\"tab-name\" id=\"shade-tab-sunscreen-name\"><span class=\"material-name\">Sunscreen</span></span><span class=\"tab-desc\" id=\"shade-tab-sunscreen-desc\">Cuts glare and heat while keeping your view, with your choice of UV protection.</span>",
+    "f13": "/images/site/shade-fabric-blinds.webp",
+    "f14": "<span class=\"tab-name\" id=\"shade-tab-blinds-name\"><span class=\"material-name\">Fabric Blinds</span></span><span class=\"tab-desc\" id=\"shade-tab-blinds-desc\">Warmth, texture and softness, with adjustable vanes.</span>",
+    "f15": "Shade Systems",
+    "f16": "6",
+    "f17": "Fabrics",
+    "f18": "Light Filtering or Blackout",
+    "f19": "Control",
+    "f20": "Cordless or Motorized",
+    "f21": "Customization",
+    "f22": "4 Head Rail Styles, 4 Bottom Rail Finishes and More",
+    "f23": "Warranty",
+    "f24": "8 Years on Fabric, 5 Years on Motor",
+    "f25": "See All Options"
+  },
+  "shade_roller": {
+    "f1": "/images/site/shade-roller.webp",
+    "f2": "Sheer roller shade across a wide dining room window",
+    "f3": "Timeless and streamlined, with smooth operation and balanced light control and privacy."
+  },
+  "shade_zebra": {
+    "f1": "/images/site/shade-zebra.webp",
+    "f2": "Zebra shades with alternating bands in a game room",
+    "f3": "Alternating sheer and solid bands for a contemporary, layered look."
+  },
+  "shade_honeycomb": {
+    "f1": "/images/site/shade-honeycomb.webp",
+    "f2": "Honeycomb shades in a home office",
+    "f3": "Air-trapping cells add insulation and help reduce noise."
+  },
+  "shade_sheerview": {
+    "f1": "/images/site/shade-sheerview.webp",
+    "f2": "Sheerview shades in a loft with a city view",
+    "f3": "Soft fabric vanes between sheer layers give a diffused glow."
+  },
+  "shade_sunscreen": {
+    "f1": "/images/site/shade-sunscreen.webp",
+    "f2": "Sunscreen shade over a kitchen window",
+    "f3": "Cuts glare and heat while keeping your view, with your choice of UV protection."
+  },
+  "shade_blinds": {
+    "f1": "/images/site/shade-fabric-blinds.webp",
+    "f2": "Fabric blinds across three bedroom windows",
+    "f3": "Warmth, texture and softness, with adjustable vanes."
+  },
+  "outdoor_shades": {
+    "f1": "Outdoor Shades",
+    "f2": "Shade and privacy for patios, balconies, windows and more. Built to stand up to sun, wind and salt air.",
+    "f3": "<span class=\"tab-text\"><span class=\"tab-name\"><span class=\"material-name\">Poolside Patios</span></span></span>",
+    "f4": "<span class=\"tab-text\"><span class=\"tab-name\"><span class=\"material-name\">Balconies</span></span></span>",
+    "f5": "<span class=\"tab-text\"><span class=\"tab-name\"><span class=\"material-name\">Covered Patios</span></span></span>",
+    "f6": "<span class=\"tab-text\"><span class=\"tab-name\"><span class=\"material-name\">Exterior Windows</span></span></span>",
+    "f7": "<span class=\"tab-text\"><span class=\"tab-name\"><span class=\"material-name\">Patio Rooms</span></span></span>",
+    "f8": "Options",
+    "f9": "Fabric Openness",
+    "f10": "1% to 20%",
+    "f11": "Motors",
+    "f12": "AC, Battery or Solar",
+    "f13": "Warranty",
+    "f14": "Limited Lifetime on Hardware, 8 Years on Fabric, 5 Years on Motor",
+    "f15": "See All Options"
+  },
+  "out_main": {
+    "f1": "/images/onyx-outdoor-shade-warm.webp",
+    "f2": "Large gray outdoor shades lowered over a covered patio and window beside a pool"
+  },
+  "out_balcony": {
+    "f1": "/images/site/outdoor-c.webp",
+    "f2": "Outdoor shades on arched openings of a balcony overlooking a valley at sunset"
+  },
+  "out_patio": {
+    "f1": "/images/site/outdoor-d.webp",
+    "f2": "Outdoor shade lowered along the side of a covered patio"
+  },
+  "out_windows": {
+    "f1": "/images/site/outdoor-e.webp",
+    "f2": "Outdoor shades on the exterior windows of a white home"
+  },
+  "out_room": {
+    "f1": "/images/site/outdoor-b.webp",
+    "f2": "Outdoor shade closing off a covered patio room"
+  },
+  "why_onyx": {
+    "f1": "/images/site/shutters-hero.webp",
+    "f2": "White shutters across a wide living room window",
+    "f3": "Why Onyx",
+    "f4": "300K+ shutters and 60K+ shades made, and custom work is welcome.",
+    "f5": "98%+ Right First Time",
+    "f6": "Orders fit right, with fewer return trips.",
+    "f7": "20-Year Parts Support",
+    "f8": "Parts stay available long after install.",
+    "f9": "Selective Dealer Network",
+    "f10": "150+ authorized dealers who meet our standard.",
+    "f11": "Real People Answer",
+    "f12": "Easy to reach, with no phone trees.",
+    "f13": "Find a Dealer",
+    "f14": "Become a Dealer"
+  },
+  "body": {
+    "f1": "/images/showroom/showroom-shade-wall.webp",
+    "f2": "Showroom wall of shade and blind samples, with plantation shutters on a door in the back",
+    "f3": "/images/showroom/showroom-sample-books.webp",
+    "f4": "Sample books for honeycomb shades and fabric blinds on a consultation table",
+    "f5": "/images/showroom/showroom-light-display.webp",
+    "f6": "Three lit display windows showing honeycomb, sheerview and banded shades",
+    "f7": "/images/showroom/showroom-roller-samples.webp",
+    "f8": "Display windows next to a rack of roller shade samples",
+    "f9": "/images/showroom/showroom-outdoor-shade.webp",
+    "f10": "Outdoor shade on a wood frame display, with plantation shutters in the back",
+    "f11": "/images/showroom/showroom-shade-wall.webp",
+    "f12": "/images/showroom/showroom-sample-books.webp",
+    "f13": "/images/showroom/showroom-light-display.webp",
+    "f14": "/images/showroom/showroom-roller-samples.webp",
+    "f15": "/images/showroom/showroom-outdoor-shade.webp",
+    "f16": "Visit Our Showroom and Factory",
+    "f17": "Open to Onyx dealers and businesses interested in becoming one. See our products where we make them, in Walnut, California.",
+    "f18": "Light Display",
+    "f19": "View samples against a lit backdrop to see how light comes through.",
+    "f20": "Shutter Factory",
+    "f21": "Watch how our shutters are manufactured.",
+    "f22": "Sample Books",
+    "f23": "Browse our sample books in person.",
+    "f24": "Schedule a Dealer Visit",
+    "f25": "Shopping for your home? Our showroom isn’t open to the public. [Find a dealer](dealer-locator.html) near you to see samples in person, or [contact us](contact-us.html) with questions."
+  },
+  "faq": {
+    "f1": "Frequently Asked<br>Questions",
+    "f2": "What homeowners and dealers ask about buying, ordering, lead times and support. <a class=\"faq-all\" href=\"faq.html\">See all FAQs</a>",
+    "f3": "Find a Dealer",
+    "f4": "Become a Dealer"
+  },
+  "insights": {
+    "f1": "Guides for Homeowners & Dealers",
+    "f2": "See all guides",
+    "f3": "<span>Materials</span><span>Oct 13, 2026</span>",
+    "f4": "/images/blog/solid-vs-hollow-vinyl.webp",
+    "f5": "The Advantages of Solid Vinyl Shutters vs. Hollow Vinyl Shutters",
+    "f6": "Why solid vinyl holds up better than hollow vinyl in humid rooms and extreme heat.",
+    "f7": "Read article",
+    "f8": "<span>Smart Home</span><span>Aug 6, 2026</span>",
+    "f9": "/images/blog/cover-motorized.webp",
+    "f10": "Motorized Shades vs. Manual Shades",
+    "f11": "How motorized and manual shades compare, so you can pick the right one.",
+    "f12": "Read article",
+    "f13": "<span>Shades</span><span>Aug 1, 2026</span>",
+    "f14": "/images/blog/shade-top-treatments.webp",
+    "f15": "Understanding Shade Top Treatment Options",
+    "f16": "A guide to head rails and cassettes, the detail most buyers overlook.",
+    "f17": "Read article"
+  },
+  "hero_slides": [
+    {
+      "line1": "Shutters Crafted to",
+      "line2": "Elevate Every Home",
+      "subtitle": "Designed and manufactured locally, installed by trusted local dealers"
+    },
+    {
+      "line1": "All-New",
+      "line2": "Shade Collection",
+      "subtitle": "Six shade systems, 400+ fabrics and colors, and 2-3 week lead times"
+    },
+    {
+      "line1": "Take Comfort",
+      "line2": "Outside",
+      "subtitle": "Outdoor shades built for sun, wind and coastal air"
+    }
+  ]
+}

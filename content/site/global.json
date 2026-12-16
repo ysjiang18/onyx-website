@@ -1,0 +1,50 @@
+{
+  "body": {
+    "f1": "/images/onyx-logo.svg",
+    "f2": "Onyx home",
+    "f3": "Sign In",
+    "f4": "Find a Dealer",
+    "f5": "Become a Dealer",
+    "f6": "The New Standard in<br>Window Coverings",
+    "f7": "Products",
+    "f8": "Shutters",
+    "f9": "Indoor Shades",
+    "f10": "Outdoor Shades",
+    "f11": "Company",
+    "f12": "Why Onyx",
+    "f13": "FAQ",
+    "f14": "Blog",
+    "f15": "For Dealers",
+    "f16": "Connect",
+    "f17": "Contact",
+    "f18": "Facebook",
+    "f19": "Instagram",
+    "f20": "LinkedIn",
+    "f21": "YouTube",
+    "f22": "Privacy Policy",
+    "f23": "/images/onyx-logo.svg",
+    "f24": "Onyx home",
+    "f25": "<span>© 2026 Onyx. All Rights Reserved.</span>\n<span>Southern California Authorized Dealer Network</span>\n<span>Made in the USA</span>"
+  },
+  "main_nav": {
+    "f1": "Shutters",
+    "f2": "Indoor Shades",
+    "f3": "Outdoor Shades",
+    "f4": "Why Onyx",
+    "f5": "FAQ",
+    "f6": "Blog",
+    "f7": "Contact",
+    "f8": "Find a Dealer",
+    "f9": "Become a Dealer",
+    "f10": "Sign In"
+  },
+  "blog": {
+    "backToBlog": "Back to blog",
+    "onThisPage": "On this page",
+    "minRead": "min read",
+    "topicsLabel": "Topics:",
+    "keepReading": "Keep reading",
+    "readArticle": "Read article",
+    "allTopics": "All"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "question": "What Shutter Materials Does Onyx Offer?",
+  "answer": "Onyx makes shutters in four materials: premium basswood, sycamore, polyvinyl and MDF Hybrid. Basswood is light with a smooth grain. Sycamore is a sustainable, affordable wood. Polyvinyl is best for bathrooms and kitchens. MDF Hybrid is light and easy to install. [Compare materials](shutters.html#materials).",
+  "audience": [
+    "homeowners",
+    "dealers"
+  ],
+  "topic": "Shutters",
+  "onFaqPage": true,
+  "faqPageOrder": 5,
+  "pages": [
+    {
+      "page": "shutters",
+      "position": 2
+    }
+  ]
+}

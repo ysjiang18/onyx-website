@@ -1,0 +1,17 @@
+{
+  "head": {
+    "f1": "Dealer Sign In | Onyx",
+    "f2": "Sign in to the Onyx dealer portal to place and track orders, make payments and view statements."
+  },
+  "main": {
+    "f1": "Dealer Sign In",
+    "f2": "Place and track orders, make payments and view your statements.",
+    "f3": "Username",
+    "f4": "Password",
+    "f5": "Caps Lock is on.",
+    "f6": "Sign In",
+    "f7": "Forgot your username or password? Call [(626) 965-7773](tel:+16269657773) or email [info@onyxshutters.com](mailto:info@onyxshutters.com).",
+    "f8": "Not an Onyx dealer yet?",
+    "f9": "Apply to become a dealer"
+  }
+}

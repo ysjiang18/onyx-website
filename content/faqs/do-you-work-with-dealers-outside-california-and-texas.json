@@ -1,0 +1,16 @@
+{
+  "question": "Do You Work With Dealers Outside California and Texas?",
+  "answer": "We’re growing beyond California and Texas. Apply, and our team will let you know how we can work together.",
+  "audience": [
+    "dealers"
+  ],
+  "topic": "Becoming a Dealer",
+  "onFaqPage": true,
+  "faqPageOrder": 22,
+  "pages": [
+    {
+      "page": "window-treatment-dealers",
+      "position": 6
+    }
+  ]
+}

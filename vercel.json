@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "_site",
+  "framework": null,
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/become-a-dealer", "destination": "/window-treatment-dealers#apply", "permanent": true },
+    { "source": "/roller-shades", "destination": "/shades#roller", "permanent": true },
+    { "source": "/shutters-shades-faq-products-lead-times-dealer-support-onyx", "destination": "/faq", "permanent": true },
+    { "source": "/blog/shutter-shade-blog-1/tag/:tag*", "destination": "/blog", "permanent": true }
+  ]
+}

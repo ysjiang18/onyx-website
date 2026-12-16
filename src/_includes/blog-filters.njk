@@ -1,0 +1,1 @@
+<button type="button" class="bl-chip" data-topic="" aria-pressed="true">{{ g.blog.allTopics }} <span>{{ articles.length }}</span></button>{% for t in blogTopics %}<button type="button" class="bl-chip" data-topic="{{ t.key }}" aria-pressed="false">{{ t.label }} <span>{{ topicCount(t.key) }}</span></button>{% endfor %}

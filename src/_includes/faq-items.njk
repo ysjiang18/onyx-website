@@ -1,0 +1,12 @@
+{% set fs = faqSettings[pageKey] %}{% for q in faqItems %}{% set n = loop.index + (faqOffset or 0) %}        <div class="faq-item{% if loop.first and fs.openFirst %} is-open{% endif %}"{% if fs.audience %} data-aud="{{ q.audience | audKeys }}"{% endif %}>
+          <button class="faq-trigger" aria-expanded="{{ 'true' if (loop.first and fs.openFirst) else 'false' }}" aria-controls="{{ fs.prefix }}-panel-{{ n }}" id="{{ fs.prefix }}-trigger-{{ n }}">
+            <span>{{ q.question }}</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="{{ fs.prefix }}-panel-{{ n }}" role="region" aria-labelledby="{{ fs.prefix }}-trigger-{{ n }}">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">{{ q.answer | md(pageKey) | safe }}</p>
+            </div>
+          </div>
+        </div>
+{% endfor %}

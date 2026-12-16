@@ -1,0 +1,16 @@
+{
+  "question": "What Openness Should I Choose for Sunscreen Shades?",
+  "answer": "Openness is how open the sunscreen weave is. A lower openness, like 1%, gives more privacy and glare control. A higher openness, like 5%, lets in more light and keeps more of the view. [See openness options](shades.html#sunscreen).",
+  "audience": [
+    "homeowners"
+  ],
+  "topic": "Indoor Shades",
+  "onFaqPage": true,
+  "faqPageOrder": 11,
+  "pages": [
+    {
+      "page": "shades",
+      "position": 3
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "question": "Is There a Minimum Order?",
+  "answer": "No. There are no minimums and no quotas, so you can order what each job needs, from one window to a whole home.",
+  "audience": [
+    "dealers"
+  ],
+  "topic": "Ordering and Support",
+  "onFaqPage": true,
+  "faqPageOrder": 23,
+  "pages": [
+    {
+      "page": "window-treatment-dealers",
+      "position": 3
+    }
+  ]
+}
