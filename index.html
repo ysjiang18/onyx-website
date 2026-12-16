@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ONYX — The New Standard in Window Coverings</title>
+  <title>Onyx Shutters &amp; Shades | Custom Window Coverings Made in California</title>
+  <meta name="description" content="Onyx makes custom shutters and shades in Walnut, California, sold through local dealers in California and Texas. Find a dealer near you or become one.">
+  <link rel="canonical" href="https://www.onyxshutters.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Onyx Shutters &amp; Shades">
+  <meta property="og:title" content="Onyx Shutters &amp; Shades | Custom Window Coverings Made in California">
+  <meta property="og:description" content="Onyx makes custom shutters and shades in Walnut, California, sold through local dealers in California and Texas. Find a dealer near you or become one.">
+  <meta property="og:url" content="https://www.onyxshutters.com/">
+  <meta property="og:image" content="https://www.onyxshutters.com/images/site/shutters-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600&family=Libre+Baskerville:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
@@ -741,7 +750,7 @@
     @keyframes heroSettle { from { transform: scale(1.08); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
 
     /* Nav collapses before it can wrap */
-    @media (max-width: 1180px) {
+    @media (max-width: 1240px) {
       .site-header { height: auto; min-height: 72px; flex-wrap: wrap; gap: 12px 20px; padding: 24px var(--gutter); }
       .header-rule { left: var(--gutter); right: var(--gutter); }
       .header-left { display: contents; }
@@ -782,6 +791,7 @@
       .faq-trigger { padding: 22px 0; }
       .faq-answer { padding-right: 0; }
       .footer-cols { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+      .footer-cols > div:first-child { grid-column: 1 / -1; }
       .footer-legal { flex-direction: column; align-items: flex-start; gap: 8px; }
     }
 
@@ -920,7 +930,7 @@
 
     /* Seven nav links need tighter spacing to stay on one row */
     .main-nav { margin-left: 28px; gap: 20px; white-space: nowrap; }
-    @media (max-width: 1180px) { .main-nav { margin-left: 0; gap: 0; } }
+    @media (max-width: 1240px) { .main-nav { margin-left: 0; gap: 0; } }
 
     /* Product line sections */
     .line-section { padding: 100px 0; scroll-margin-top: 0; }
@@ -1070,7 +1080,7 @@
     .site-header.is-scrolled { padding-top: 12px; padding-bottom: 12px; }
     .site-header.is-scrolled .wordmark img { width: 112px; }
     .site-header.is-scrolled .header-rule { left: 0; right: 0; }
-    .main-nav .nav-sign-in, .main-nav .nav-find { display: none; }
+    .main-nav .nav-sign-in, .main-nav .nav-find, .main-nav .nav-partner { display: none; }
     .btn-header-find { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; margin-right: -12px; border: 1px solid var(--btn-border); font-size: 16px; line-height: 20px; color: var(--ink-primary); white-space: nowrap; transition: border-color 150ms ease; }
     .btn-header-find:hover { border-color: var(--ink-primary); }
     @media (max-width: 1180px) {
@@ -1079,7 +1089,7 @@
       .main-nav.is-open { max-height: calc(100vh - 140px); overflow-y: auto; }
     }
     @media (min-width: 761px) and (max-width: 1180px) { html { scroll-padding-top: 72px; } }
-    /* Phones: Sign In lives in the menu so both buttons fit. While scrolled, Find a Dealer joins it. */
+    /* Phones: Sign In lives in the menu so both buttons fit. While scrolled, the header keeps only Find a Dealer; the menu lists Become a Dealer and Sign In, since Find a Dealer is always in the header. */
     @media (max-width: 480px) {
       html { scroll-padding-top: 72px; }
       .site-header.is-scrolled { column-gap: 10px; }
@@ -1090,15 +1100,14 @@
       .header-right { justify-content: flex-start; }
       .btn-header-find { margin-right: -12px; }
       .site-header .btn-header-find, .site-header .btn-header-partner { flex: 1; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
-      .site-header.is-scrolled .btn-header-find { display: none; }
-      .site-header.is-scrolled .btn-header-partner { flex: none; }
-      .site-header.is-scrolled .main-nav .nav-find { display: block; }
+      .site-header.is-scrolled .btn-header-partner { display: none; }
+      .site-header.is-scrolled .btn-header-find { flex: none; margin-right: 0; }
+      .main-nav .nav-partner { display: block; }
     }
     @media (max-width: 359px) { html { scroll-padding-top: 128px; } }
     @media (prefers-reduced-motion: reduce) { .site-header, .wordmark img { transition: none; } }
     /* Stacked on phones, the primary button still comes first */
     @media (max-width: 760px) { .spec-strip .action-lead { order: -1; } }
-    @media (max-width: 480px) { .stage-actions .btn-primary { order: -1; } }
     @media (min-width: 360px) and (max-width: 380px) {
       .site-header.is-scrolled { column-gap: 8px; }
       .site-header.is-scrolled .wordmark img { width: 80px; }
@@ -1346,12 +1355,13 @@
       .spec-groups .spec-group li { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
     }
     /* All three columns share Style's four row tracks (subgrid), so their dividers always line up.
-       Sill Plates takes the last two rows, and each Operation row takes two */
+       Each Doors and Sills row takes two, and the Operation row takes all four */
     @media (min-width: 761px) {
       .spec-groups { grid-template-rows: auto repeat(4, auto); row-gap: 0; }
       .spec-groups .spec-group { grid-row: 1 / span 5; display: grid; grid-template-rows: subgrid; }
       .spec-groups .spec-group ul { grid-row: 2 / span 4; display: grid; grid-template-rows: subgrid; }
-      .spec-groups .spec-group:nth-child(2) li:last-child, .spec-groups .spec-group:nth-child(3) li { grid-row: span 2; }
+      .spec-groups .spec-group:nth-child(2) li { grid-row: span 2; }
+      .spec-groups .spec-group:nth-child(3) li { grid-row: span 4; }
     }
     /* Outdoor shades: same frame as the other lines, but its rows keep their photo thumbnails */
     @media (min-width: 1101px) {
@@ -1362,14 +1372,134 @@
       .feature-tiles, .feature-tiles--two, .showcase-details .feature-tiles { grid-template-columns: 1fr; }
       .feature-tiles .tile-last, .showcase-details .feature-tiles .tile-last { grid-column: auto; }
     }
-    /* Phone menu: Sign In and Find a Dealer are actions, so they read differently from page links */
+    /* Phone menu: Find a Dealer, Become a Dealer and Sign In are actions, grouped below the page links */
     @media (max-width: 480px) {
-      .main-nav .nav-sign-in, .main-nav .nav-find { color: var(--accent-text); font-weight: 500; }
-      .site-header:not(.is-scrolled) .main-nav .nav-sign-in,
-      .site-header.is-scrolled .main-nav .nav-find { margin-top: 12px; border-top: 2px solid var(--ink-primary); }
+      .main-nav .nav-sign-in, .main-nav .nav-find, .main-nav .nav-partner { color: var(--accent-text); font-weight: 500; }
+      .main-nav .nav-partner { margin-top: 12px; border-top: 2px solid var(--ink-primary); }
+    }
+
+    /* Showroom slideshow */
+    .sr-slides { touch-action: pan-y; }
+    .sr-slides .sr-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s ease; }
+    .sr-slides .sr-slide.is-active { opacity: 1; }
+    .sr-slides::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 132px; z-index: 1; background: linear-gradient(to top, rgba(22,16,11,.55), rgba(22,16,11,0)); pointer-events: none; }
+    .sr-bar { position: absolute; left: 24px; right: 24px; bottom: 24px; z-index: 2; display: flex; align-items: flex-end; gap: 8px; }
+    .sr-thumbs { display: flex; gap: 8px; flex: 1; min-width: 0; }
+    .sr-thumb { position: relative; flex: 0 1 88px; height: 60px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .sr-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .7; outline: 1px solid rgba(250,246,240,.45); outline-offset: -1px; transition: opacity .2s ease; }
+    .sr-thumb:hover img, .sr-thumb[aria-current="true"] img { opacity: 1; }
+    .sr-thumb[aria-current="true"] img { outline: 2px solid #faf6f0; outline-offset: -2px; }
+    .sr-progress { position: absolute; left: 0; right: 0; top: -7px; height: 3px; background: rgba(250,246,240,.35); }
+    .sr-progress::after { content: ''; position: absolute; inset: 0; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+    .sr-thumb[aria-current="true"] .sr-progress::after { transform: scaleX(1); }
+    .sr-slides.is-playing .sr-thumb[aria-current="true"] .sr-progress::after { animation: sr-progress 5s linear both; }
+    .sr-slides.is-held .sr-thumb[aria-current="true"] .sr-progress::after { animation-play-state: paused; }
+    @keyframes sr-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .sr-btn { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 48px; height: 48px; margin-left: auto; border: 0; background: rgba(255,255,255,.94); color: var(--ink-primary); cursor: pointer; }
+    .sr-btn:hover { background: var(--ink-primary); color: #fff; }
+    .sr-btn:focus-visible, .sr-thumb:focus-visible { outline: 2px solid #faf6f0; outline-offset: 3px; }
+    @media (max-width: 640px) { .sr-bar { left: 12px; right: 12px; bottom: 12px; gap: 6px; } .sr-thumbs { gap: 6px; } .sr-thumb { flex: 1 1 0; height: 44px; } .sr-btn { width: 44px; height: 44px; } }
+    @media (prefers-reduced-motion: reduce) { .sr-slides .sr-slide { transition: none; } .sr-slides.is-playing .sr-thumb[aria-current="true"] .sr-progress::after { animation: none; transform: scaleX(1); } }
+    .article-photo img[src$="solid-vs-hollow-vinyl.webp"] { object-fit: contain; background: #cdc3b9; }
+  
+    /* Shutter features: one slim grid, no category headers (4 across, then 3 across) */
+    .spec-list { list-style: none; display: grid; grid-template-columns: repeat(12, 1fr); gap: 1px; margin-top: 32px; background: var(--rule-main); border: 1px solid var(--rule-main); }
+    .spec-list li { grid-column: span 3; background: var(--bg-page); padding: 12px 16px; font-size: 16px; line-height: 22px; color: var(--ink-muted); }
+    .spec-list li:nth-child(n+5) { grid-column: span 4; }
+    .spec-list strong { display: block; margin-bottom: 2px; color: var(--ink-primary); }
+    @media (max-width: 760px) {
+      .spec-list { grid-template-columns: 1fr 1fr; margin-top: 24px; }
+      .spec-list li, .spec-list li:nth-child(n+5) { grid-column: span 1; padding: 12px; }
+      .spec-list li:last-child { grid-column: span 2; }
+    }
+
+    /* Hero copy that follows the slideshow photo */
+    .stage-text { transition: opacity 250ms ease, transform 250ms ease; }
+    .stage-text.is-swapping { opacity: 0; transform: translateY(8px); }
+    .stage-sub { margin-top: 16px; max-width: 760px; font-size: 22px; line-height: 32px; animation: lift 800ms ease 950ms both; }
+    @media (max-width: 760px) { .stage-sub { margin-top: 12px; font-size: 17px; line-height: 26px; } }
+    @media (prefers-reduced-motion: reduce) { .stage-text { transition: none; } .stage-sub { animation: none !important; } }
+
+    /* Paths sits right under the Onyx Advantage strip on the same background: close the gap */
+    .why-strip + .paths { padding: 0 0 48px; }
+    .why-strip:has(+ .paths) { padding-bottom: 32px; }
+    .why-strip + .paths .paths-grid { margin-top: 0; }
+    .why-strip + .paths .path-card { flex-direction: row; align-items: center; gap: 24px; padding: 24px 28px; border-top-width: 3px; }
+    .why-strip + .paths .path-card > div { flex: 1; }
+    .why-strip + .paths .card-title { font-size: 22px; line-height: 30px; }
+    .why-strip + .paths .path-card p { margin-top: 6px; font-size: 16px; line-height: 24px; }
+    .why-strip + .paths .path-card .btn-arrow { flex: none; }
+    @media (max-width: 1100px) { .why-strip + .paths .path-card { flex-direction: column; align-items: flex-start; gap: 16px; } }
+    @media (max-width: 760px) { .why-strip + .paths { padding-bottom: 40px; } .why-strip + .paths .path-card { padding: 20px; } }
+
+    /* Mobile: Onyx Advantage items as compact rows, icon on the left */
+    @media (max-width: 760px) {
+      .why-strip ul { gap: 16px; margin-top: 24px; }
+      .why-strip li { flex-direction: row; align-items: center; gap: 14px; text-align: left; }
+      .why-strip li h3 { margin-top: 0; font-size: 17px; line-height: 24px; }
+      .why-strip li p { font-size: 15px; line-height: 22px; }
+      .why-strip .why-icon { width: 28px; height: 28px; flex: none; }
+      .why-strip:has(+ .paths) { padding-bottom: 24px; }
+    }
+
+    /* Tab labels sit in the vertical center of each tab at every width */
+    @media (max-width: 1100px) { .line-section .material-tab { justify-content: center; } }
+
+    /* FAQ intro: Find a Dealer and Become a Dealer side by side */
+    .faq-all { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+    .faq-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .faq-intro .faq-actions .btn-arrow { margin-top: 0; }
+
+    /* Showroom is for dealers only: note that sends homeowners to a dealer showroom */
+    .showroom-note { margin-top: 20px; font-size: var(--text-label); line-height: 20px; color: var(--ink-muted); }
+    .showroom-note a { color: var(--ink-primary); text-decoration: underline; text-underline-offset: 4px; }
+
+    /* Why Onyx: one action for each audience */
+    .why-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .why-dealers .why-actions .btn-arrow:not(.btn-primary) { color: var(--bg-page); border-color: rgba(255,255,255,0.55); background: transparent; }
+    .why-dealers .why-actions .btn-arrow:not(.btn-primary):hover { border-color: var(--bg-page); }
+    @media (max-width: 760px) { .why-actions .btn-arrow { flex: 1 1 100%; justify-content: center; } }
+
+    /* Homeowner callout: a way to ask Onyx directly, separate from the dealer application */
+    .path-alt { margin-top: 12px; font-size: var(--text-label); line-height: 20px; color: var(--ink-muted); }
+    .path-alt a { color: var(--ink-primary); text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 480px) { .stage-actions { display: grid; grid-template-columns: max-content; } .stage-actions .btn-arrow { justify-content: space-between; } }
+
+    /* Homepage product highlights: a few headline numbers, plus a hint of the deeper options on each product page */
+    .line-highlights { margin-top: 32px; padding: 24px 0; border-top: 1px solid var(--rule-main); border-bottom: 1px solid var(--rule-main); }
+    .line-stats { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 0; font-family: var(--font-display); font-weight: 600; font-stretch: 112%; font-size: 22px; line-height: 30px; color: var(--ink-primary); }
+    .line-stats li + li::before { content: "\00B7"; margin: 0 14px; color: var(--accent); }
+    .line-teaser { margin-top: 8px; font-size: 16px; line-height: 24px; color: var(--ink-muted); }
+    @media (max-width: 760px) { .line-stats { flex-direction: column; font-size: 18px; line-height: 26px; } .line-stats li + li::before { content: none; } }
+
+    /* Merged product summary: highlights, teaser and warranty on the left, See All Options on the right */
+    .spec-strip:has(.line-highlights) { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--rule-main); align-items: center; flex-wrap: nowrap; gap: 32px; }
+    .spec-strip .line-highlights { margin: 0; padding: 0; border: 0; }
+    .line-warranty { margin-top: 12px; font-size: 16px; line-height: 24px; color: var(--ink-primary); }
+    .line-warranty span { color: var(--ink-muted); }
+    @media (max-width: 760px) { .spec-strip:has(.line-highlights) { flex-direction: column; align-items: stretch; gap: 20px; padding-top: 24px; } }
+
+    /* Product summary as label/value facts: short facts on the top row, wider facts (customization, warranty) below */
+    .spec-strip--facts { display: block; margin-top: 32px; }
+    .spec-strip .line-facts { display: grid; gap: 0; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--rule-main); }
+    .spec-strip .line-facts > div { grid-column: span 2; padding: 20px 24px; border-bottom: 1px solid var(--rule-main); }
+    .spec-strip .line-facts > .fact-start { padding-left: 0; }
+    .spec-strip .line-facts > div:not(.fact-start) { border-left: 1px solid var(--rule-main); }
+    .spec-strip .line-facts > .fact-wide { grid-column: span 3; }
+    .spec-strip .line-facts > .fact-full { grid-column: 1 / -1; }
+    .spec-strip .line-facts > .fact-half { grid-column: span 3; }
+    .spec-strip .line-facts dt { font-size: 14px; line-height: 20px; color: var(--ink-muted); margin-bottom: 4px; }
+    .spec-strip .line-facts dd { font-size: 18px; line-height: 26px; color: var(--ink-primary); }
+    .spec-strip--facts .line-actions { display: flex; justify-content: flex-end; margin-top: 24px; }
+    @media (max-width: 760px) {
+      .spec-strip .line-facts { grid-template-columns: 1fr; }
+      .spec-strip .line-facts > div, .spec-strip .line-facts > .fact-wide, .spec-strip .line-facts > .fact-full, .spec-strip .line-facts > .fact-half { grid-column: 1 / -1; padding: 14px 0; border-left: 0 !important; }
+      .spec-strip .line-facts dd { font-size: 16px; line-height: 24px; }
+      .spec-strip--facts .line-actions { margin-top: 20px; }
+      .spec-strip--facts .line-actions .btn-arrow { width: 100%; justify-content: center; }
     }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where Can I Buy Onyx Shutters and Shades?", "acceptedAnswer": {"@type": "Answer", "text": "Onyx shutters and shades are sold only through authorized dealers in Southern California, who handle the consultation, measuring and installation. Onyx doesn’t sell directly to homeowners. Find a Dealer near you."}}, {"@type": "Question", "name": "How Do I Become an Onyx Dealer?", "acceptedAnswer": {"@type": "Answer", "text": "Fill out our dealer application. Our team will review it and contact you within 1 to 3 business days. Our network is selective, with 150+ authorized dealers who meet our standard."}}, {"@type": "Question", "name": "Is There a Minimum Order?", "acceptedAnswer": {"@type": "Answer", "text": "No. Onyx has no minimum order, so dealers can order what each job needs. Apply to become a dealer, and our team will contact you about ordering, delivery and support."}}, {"@type": "Question", "name": "How Long Are Onyx Lead Times?", "acceptedAnswer": {"@type": "Answer", "text": "Indoor shades and USA made polyvinyl shutters take 2–3 weeks. All other shutters and outdoor shades take 6–8 weeks. See the details for shutters, indoor shades and outdoor shades."}}, {"@type": "Question", "name": "What Warranty Comes With Onyx Products?", "acceptedAnswer": {"@type": "Answer", "text": "Onyx shutters have a limited lifetime warranty on parts and 5 years on paint. Indoor shades have 8 years on fabric and 5 years on motors. We also offer 20-year parts support. See the full shutter and shade warranty details."}}, {"@type": "Question", "name": "What Happens If an Order Isn’t Right?", "acceptedAnswer": {"@type": "Answer", "text": "More than 98% of Onyx orders are right the first time. When one isn’t, you reach a real person, with no phone trees. Apply to become a dealer to learn more about our support."}}, {"@type": "Question", "name": "Where Is Onyx Made, and Can I Visit?", "acceptedAnswer": {"@type": "Answer", "text": "Onyx shutters are made in our factory in Walnut, California. Visit our showroom to see samples against a lit backdrop, tour the shutter factory and browse our sample books. Schedule a visit."}}, {"@type": "Question", "name": "Can Onyx Products Be Used for Commercial Projects?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Onyx shutters and shades work in both homes and commercial spaces, such as offices, hotels and rentals. Contact an authorized dealer to plan a commercial project."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where Can I Buy Onyx Shutters and Shades?", "acceptedAnswer": {"@type": "Answer", "text": "Onyx shutters and shades are sold only through authorized dealers in Southern California, who handle the consultation, measuring and installation. Onyx doesn’t sell directly to homeowners. Find a Dealer near you."}}, {"@type": "Question", "name": "How Much Do Onyx Shutters and Shades Cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every Onyx shutter and shade is custom made to order, so the price depends on what you choose: the product, material, size, color and options like motorization. A local Onyx dealer can measure your windows and give you a quote."}}, {"@type": "Question", "name": "How Do I Become an Onyx Dealer?", "acceptedAnswer": {"@type": "Answer", "text": "Fill out our dealer application. Our team will review it and contact you within 1 to 3 business days. Our network is selective, with 150+ authorized dealers who meet our standard."}}, {"@type": "Question", "name": "Is There a Minimum Order?", "acceptedAnswer": {"@type": "Answer", "text": "No. Onyx has no minimum order, so dealers can order what each job needs. Apply to become a dealer, and our team will contact you about ordering, delivery and support."}}, {"@type": "Question", "name": "How Long Are Onyx Lead Times?", "acceptedAnswer": {"@type": "Answer", "text": "Indoor shades and USA made polyvinyl shutters take 2–3 weeks. All other shutters and outdoor shades take 6–8 weeks. See the details for shutters, indoor shades and outdoor shades."}}, {"@type": "Question", "name": "What Warranty Comes With Onyx Products?", "acceptedAnswer": {"@type": "Answer", "text": "Onyx shutters have a limited lifetime warranty on parts and 5 years on paint. Indoor shades have 8 years on fabric and 5 years on motors. Outdoor shades have a limited lifetime warranty on hardware, 8 years on fabric and 5 years on motors. We also offer 20-year parts support. See the full shutter, indoor shade and outdoor shade warranty details."}}, {"@type": "Question", "name": "What Happens If an Order Isn’t Right?", "acceptedAnswer": {"@type": "Answer", "text": "More than 98% of Onyx orders are right the first time. When one isn’t, you reach a real person, with no phone trees. Apply to become a dealer to learn more about our support."}}, {"@type": "Question", "name": "Where Is Onyx Made, and Can I Visit?", "acceptedAnswer": {"@type": "Answer", "text": "Onyx shutters are made in our factory in Walnut, California. Our showroom and factory are open to dealers by appointment, so they can see samples against a lit backdrop, tour the shutter factory and browse our sample books. Homeowners can see Onyx samples at a dealer near you."}}, {"@type": "Question", "name": "Can Onyx Products Be Used for Commercial Projects?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Onyx shutters and shades work in both homes and commercial spaces, such as offices, hotels and rentals. Contact an authorized dealer to plan a commercial project."}}]}</script>
 </head>
 <body>
 
@@ -1380,19 +1510,21 @@
       <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path class="menu-icon__top" d="M4 7h16"/><path class="menu-icon__mid" d="M4 12h16"/><path class="menu-icon__bot" d="M4 17h16"/></svg></button>
       <nav id="main-nav" class="main-nav" aria-label="Primary">
         <a href="shutters.html">Shutters</a>
-        <a href="indoor-shades.html">Indoor Shades</a>
+        <a href="shades.html">Indoor Shades</a>
         <a href="outdoor-shades.html">Outdoor Shades</a>
         <a href="#why-onyx">Why Onyx</a>
-        <a href="#faq">FAQ</a>
-        <a href="guides.html">Guides</a>
-        <a href="https://www.onyxshutters.com/dealer-locator" class="nav-find">Find a Dealer</a>
-        <a href="#sign-in" class="nav-sign-in">Sign In</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact-us.html">Contact</a>
+        <a href="dealer-locator.html" class="nav-find">Find a Dealer</a>
+        <a href="window-treatment-dealers.html" class="nav-partner">Become a Dealer</a>
+        <a href="dealer-login.html" class="nav-sign-in">Sign In</a>
       </nav>
     </div>
     <div class="header-right">
-      <a href="#sign-in" class="sign-in-link">Sign In</a>
-      <a href="https://www.onyxshutters.com/dealer-locator" class="btn-header-find">Find a Dealer</a>
-      <a href="dealers.html" class="btn-header-partner">Become a Dealer</a>
+      <a href="dealer-login.html" class="sign-in-link">Sign In</a>
+      <a href="dealer-locator.html" class="btn-header-find">Find a Dealer</a>
+      <a href="window-treatment-dealers.html" class="btn-header-partner">Become a Dealer</a>
     </div>
     <div class="header-rule" aria-hidden="true"></div>
   </header>
@@ -1407,10 +1539,13 @@
       </div>
       <div class="louvers" aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span></div>
       <div class="stage-copy container">
-        <h1 class="stage-title" id="stage-title"><span class="rise">The New Standard in</span> <span class="rise rise-2"><em>Window Coverings</em></span></h1>
+        <div class="stage-text">
+          <h1 class="stage-title" id="stage-title"><span class="rise">Shutters Crafted to</span> <span class="rise rise-2"><em>Elevate Every Home</em></span></h1>
+          <p class="stage-sub" id="stage-sub">Designed and manufactured locally, installed by trusted local dealers</p>
+        </div>
         <div class="stage-actions">
-          <a href="https://www.onyxshutters.com/dealer-locator" class="btn-arrow btn-on-photo">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
-          <a href="dealers.html" class="btn-arrow btn-primary">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <a href="dealer-locator.html" class="btn-arrow btn-primary">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <a href="window-treatment-dealers.html" class="btn-arrow btn-primary">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
         </div>
       </div>
       <nav class="picks container" aria-label="Jump to a product line">
@@ -1424,7 +1559,7 @@
 
   <section class="why-strip" aria-labelledby="why-strip-title">
     <div class="container">
-    <h2 class="section-headline" id="why-strip-title">We&rsquo;re Set Up to Grow Your Business</h2>
+    <h2 class="section-headline" id="why-strip-title">The Onyx Advantage</h2>
     <ul>
       <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M12 17c-4-2.4-2.4-6 0-3.8 2.4-2.2 4 1.4 0 3.8z"/></svg><div><h3>Family-Owned</h3><p>20+ years in business</p></div></li>
       <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><div><h3>2&ndash;3 Week Lead Time</h3><p>Indoor shades and USA made shutters</p></div></li>
@@ -1434,6 +1569,29 @@
   </section>
 
   <!-- Product lines -->
+  <section class="paths" aria-labelledby="paths-title">
+    <div class="container">
+      <h2 class="visually-hidden" id="paths-title">Discover the Onyx Difference Today.</h2>
+      <div class="paths-grid">
+        <div class="path-card" id="get-started">
+          <div>
+          <h3 class="card-title">For Homeowners</h3>
+          <p class="lead-text">Onyx sells only through authorized dealers, who handle the consultation, measuring and installation. Find one near you to get started.</p>
+          <p class="path-alt">Have a question first? <a href="contact-us.html">Contact us</a>.</p>
+          </div>
+          <a href="dealer-locator.html" class="btn-arrow btn-primary">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+        <div class="path-card" id="dealer-path">
+          <div>
+          <h3 class="card-title">For Dealers</h3>
+          <p class="lead-text">Become a dealer today to bring Onyx custom shutters and shades to your customers.</p>
+          </div>
+          <a href="window-treatment-dealers.html" class="btn-arrow btn-primary">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="shutters" class="line-section line-section--compact" aria-labelledby="shutters-title">
     <div class="container">
       <div class="explorer">
@@ -1475,41 +1633,11 @@
         </div>
       </div>
       <h3 class="visually-hidden">Features and Options</h3>
-      <div class="spec-groups">
-        <div class="spec-group">
-          <h4>Style</h4>
-          <ul>
-            <li><strong>Frames</strong>18 Options</li>
-            <li><strong>Colors</strong><span class="not-listed">Not Listed Yet</span></li>
-            <li><strong>Shapes</strong>13 Options</li>
-            <li><strong>Louver Sizes</strong>2.5, 3.5, 4.5 and 5.5 Inches</li>
-          </ul>
-        </div>
-        <div class="spec-group">
-          <h4>Doors and Sills</h4>
-          <ul>
-            <li><strong>Sliding Doors</strong>Closed Bypass, Open Bypass, Bi-Fold 90&deg;</li>
-            <li><strong>French Doors</strong>Circle Cut or Square Cut</li>
-            <li><strong>Sill Plates</strong>3SP Bottom, 3SP Side</li>
-          </ul>
-        </div>
-        <div class="spec-group">
-          <h4>Operation</h4>
-          <ul>
-            <li><strong>Tilt Options</strong>Center Tilt Rod (1 Option) or Hidden Tilt Rod (3 Options)</li>
-            <li><strong>Panel Options</strong>Left Open, Right Open, Center Open, LLRR, LTLRTR</li>
-          </ul>
-        </div>
-      </div>
-      <h3 class="visually-hidden">Lead Times</h3>
-      <div class="spec-strip">
-        <dl>
-        <div><dt>USA Made Shutters</dt><dd>2&ndash;3 Week Lead Time</dd></div>
-        <div><dt>All Other Shutters</dt><dd>6&ndash;8 Week Lead Time</dd></div>
-        <div><dt>Warranty</dt><dd>Limited Lifetime on Parts, 5 Years on Paint</dd></div>
-        </dl>
+      
+      <div class="spec-strip spec-strip--facts">
+        <dl class="line-facts"><div class="fact-start"><dt>Materials</dt><dd>4</dd></div><div><dt>Colors</dt><dd>22</dd></div><div><dt>Shapes</dt><dd>13</dd></div><div class="fact-wide fact-start"><dt>Customization</dt><dd>18 Frame Styles, Hidden Tilt Options, Sliding and French Door Solutions and More</dd></div><div class="fact-wide"><dt>Warranty</dt><dd>Limited Lifetime on Parts, 5 Years on Paint</dd></div></dl>
+        
         <div class="line-actions">
-          <a href="dealers.html" class="btn-arrow">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
           <a href="shutters.html" class="btn-arrow btn-primary line-all" aria-label="See All Options for Shutters">See All Options <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
         </div>
       </div>
@@ -1520,7 +1648,7 @@
     <div class="container">
       <div class="explorer explorer--six">
         <div class="explorer-side">
-          <a class="line-head" href="indoor-shades.html">
+          <a class="line-head" href="shades.html">
           <h2 class="section-headline" id="indoor-shades-title">Indoor Shades</h2>
           <p class="lead-text">400+ fabric and color combinations.</p>
           </a>
@@ -1570,20 +1698,12 @@
           </div>
         </div>
       </div>
-      <ul class="feature-tiles feature-tiles--two">
-        <li><strong>Head Rail</strong>Open, Square Cassette, Fully Enclosed Cassette, Fascia</li>
-        <li><strong>Fabric</strong>Light Filtering, Blackout (Room Darkening)</li>
-        <li><strong>Bottom Rail</strong>Round, Square, Teardrop with Fabric, Rectangle with Fabric</li>
-        <li><strong>Control</strong>Beaded Chain, Motorized or Cordless</li>
-      </ul>
-      <div class="spec-strip">
-        <dl>
-        <div><dt>Indoor Shades</dt><dd>2&ndash;3 Week Lead Time</dd></div>
-        <div><dt>Warranty</dt><dd>8 Years on Fabric, 5 Years on Motor</dd></div>
-        </dl>
+      
+      <div class="spec-strip spec-strip--facts">
+        <dl class="line-facts"><div class="fact-start"><dt>Shade Systems</dt><dd>6</dd></div><div><dt>Fabrics</dt><dd>Light Filtering or Blackout</dd></div><div><dt>Control</dt><dd>Cordless or Motorized</dd></div><div class="fact-wide fact-start"><dt>Customization</dt><dd>4 Head Rail Styles, 4 Bottom Rail Finishes and More</dd></div><div class="fact-wide"><dt>Warranty</dt><dd>8 Years on Fabric, 5 Years on Motor</dd></div></dl>
+        
         <div class="line-actions">
-          <a href="dealers.html" class="btn-arrow">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
-          <a href="indoor-shades.html" class="btn-arrow btn-primary line-all" aria-label="See All Options for Indoor Shades">See All Options <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <a href="shades.html" class="btn-arrow btn-primary line-all" aria-label="See All Options for Indoor Shades">See All Options <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
         </div>
       </div>
     </div>
@@ -1621,17 +1741,11 @@
           <div class="media"><img src="images/site/outdoor-b.webp" alt="Outdoor shade closing off a covered patio room"></div>
         </div>
       </div>
-      <h3 class="visually-hidden">Options and Lead Time</h3>
-      <ul class="feature-tiles feature-tiles--two">
-        <li><strong>Fabric Openness</strong>1%, 5%, 10% and 20%</li>
-        <li><strong>Motor</strong>AC, Battery or Solar</li>
-      </ul>
-      <div class="spec-strip">
-        <dl>
-        <div><dt>Outdoor Shades</dt><dd>6&ndash;8 Week Lead Time</dd></div>
-        </dl>
+      <h3 class="visually-hidden">Options</h3>
+      
+      <div class="spec-strip spec-strip--facts">
+        <dl class="line-facts"><div class="fact-half fact-start"><dt>Fabric Openness</dt><dd>1% to 20%</dd></div><div class="fact-half"><dt>Motors</dt><dd>AC, Battery or Solar</dd></div><div class="fact-full fact-start"><dt>Warranty</dt><dd>Limited Lifetime on Hardware, 8 Years on Fabric, 5 Years on Motor</dd></div></dl>
         <div class="line-actions">
-          <a href="dealers.html" class="btn-arrow">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
           <a href="outdoor-shades.html" class="btn-arrow btn-primary line-all" aria-label="See All Options for Outdoor Shades">See All Options <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
         </div>
       </div>
@@ -1640,21 +1754,22 @@
 
 
   <!-- Why Onyx -->
+
   <section id="why-onyx" class="why-dealers" aria-labelledby="why-title">
     <div class="container why-split">
       <div class="why-photo-large"><img src="images/site/shutters-hero.webp" alt="White shutters across a wide living room window"></div>
       <div>
-        <h2 class="section-headline" id="why-title">Why Dealers Choose Onyx</h2>
+        <h2 class="section-headline" id="why-title">Why Onyx</h2>
         <p class="why-lead">300K+ shutters and 60K+ shades made, and custom work is welcome.</p>
         <ul class="why-grid-four">
-          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/></svg><h3>98%+ Right First Time</h3><p>Fewer callbacks for you.</p></li>
-          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6a4 4 0 0 0-5.3 5.3L3.5 17a2.1 2.1 0 0 0 3 3l5.7-5.7A4 4 0 0 0 17.5 9l-2.8 2.8-2.5-2.5z"/></svg><h3>20-Year Parts Support</h3><p>Stand behind every sale.</p></li>
+          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/></svg><h3>98%+ Right First Time</h3><p>Orders fit right, with fewer return trips.</p></li>
+          <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6a4 4 0 0 0-5.3 5.3L3.5 17a2.1 2.1 0 0 0 3 3l5.7-5.7A4 4 0 0 0 17.5 9l-2.8 2.8-2.5-2.5z"/></svg><h3>20-Year Parts Support</h3><p>Parts stay available long after install.</p></li>
           <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9.5 9l1.8 1.8L14.7 7.5"/><path d="M8.5 14.2L7 21l5-2.6L17 21l-1.5-6.8"/></svg><h3>Selective Dealer Network</h3><p>150+ authorized dealers who meet our standard.</p></li>
           <li><svg class="why-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><h3>Real People Answer</h3><p>Easy to reach, with no phone trees.</p></li>
         </ul>
-        <div class="action-lead">
-          <a href="dealers.html" class="btn-arrow btn-primary" aria-describedby="dealer-note-4">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
-          <p class="action-note" id="dealer-note-4">Request samples, visit our showroom or sign up</p>
+        <div class="why-actions">
+          <a href="dealer-locator.html" class="btn-arrow btn-primary">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <a href="window-treatment-dealers.html" class="btn-arrow">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
         </div>
       </div>
     </div>
@@ -1662,16 +1777,17 @@
 
   <!-- Showroom Band -->
   <section class="showroom-band">
-    <div class="media"><img src="images/juice/juice-b993d7c7-12.jpg" alt="Display of wood shutter finishes beside a consultation table"><span class="standin-tag">Stand-In: Your Showroom Photo</span></div>
+    <div class="media sr-slides" role="region" aria-roledescription="carousel" aria-label="Showroom photos"><img class="sr-slide is-active" src="images/showroom/showroom-shade-wall.webp" alt="Showroom wall of shade and blind samples, with plantation shutters on a door in the back" width="1448" height="1086" data-i="0"><img class="sr-slide" src="images/showroom/showroom-sample-books.webp" alt="Sample books for honeycomb shades and fabric blinds on a consultation table" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="1"><img class="sr-slide" src="images/showroom/showroom-light-display.webp" alt="Three lit display windows showing honeycomb, sheerview and banded shades" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="2"><img class="sr-slide" src="images/showroom/showroom-roller-samples.webp" alt="Display windows next to a rack of roller shade samples" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="3"><img class="sr-slide" src="images/showroom/showroom-outdoor-shade.webp" alt="Outdoor shade on a wood frame display, with plantation shutters in the back" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="4"><div class="sr-bar"><div class="sr-thumbs"><button type="button" class="sr-thumb" aria-label="Show photo 1 of 5" aria-current="true"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-shade-wall.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 2 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-sample-books.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 3 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-light-display.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 4 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-roller-samples.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 5 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-outdoor-shade.webp" alt="" loading="lazy"></button></div><button type="button" class="sr-btn sr-play" aria-label="Pause slideshow"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><rect x="7" y="6" width="3.5" height="12" rx="1"></rect><rect x="13.5" y="6" width="3.5" height="12" rx="1"></rect></svg></button></div><span class="sr-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></span></div>
     <div class="showroom-content">
       <h2 class="section-headline">Visit Our Showroom and Factory</h2>
-      <p class="showroom-text">Come see our products where we make them, in Walnut,&nbsp;California.</p>
+      <p class="showroom-text">Open to Onyx dealers and businesses interested in becoming one. See our products where we make them, in Walnut,&nbsp;California.</p>
       <ul class="showroom-list">
         <li><h3>Light Display</h3><p>View samples against a lit backdrop to see how light comes through.</p></li>
         <li><h3>Shutter Factory</h3><p>Watch how our shutters are manufactured.</p></li>
         <li><h3>Sample Books</h3><p>Browse our sample books in person.</p></li>
       </ul>
-      <a href="dealers.html" class="btn-arrow btn-primary">Schedule a Visit <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      <a href="window-treatment-dealers.html#visit" class="btn-arrow btn-primary">Schedule a Dealer Visit <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      <p class="showroom-note">Shopping for your home? Our showroom isn&rsquo;t open to the public. <a href="dealer-locator.html">Find a dealer</a> near you to see samples in person, or <a href="contact-us.html">contact us</a> with questions.</p>
     </div>
   </section>
 
@@ -1682,14 +1798,17 @@
     <div class="faq-layout">
       <div class="faq-intro">
         <h2 class="section-headline">Frequently Asked<br>Questions</h2>
-        <p class="faq-intro-text">What homeowners and dealers ask about buying, ordering, lead times and support.</p>
-        <a href="dealers.html" class="btn-arrow">
+        <p class="faq-intro-text">What homeowners and dealers ask about buying, ordering, lead times and support. <a href="faq.html" class="faq-all">See all FAQs</a></p>
+        <div class="faq-actions">
+          <a href="dealer-locator.html" class="btn-arrow">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        <a href="window-treatment-dealers.html" class="btn-arrow">
           Become a Dealer
           <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="4" y1="12" x2="20" y2="12"></line>
             <polyline points="14 6 20 12 14 18"></polyline>
           </svg>
         </a>
+        </div>
       </div>
 
       <div class="faq-list">
@@ -1700,7 +1819,18 @@
           </button>
           <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-trigger-1">
             <div class="faq-panel-inner">
-              <p class="faq-answer">Onyx shutters and shades are sold only through authorized dealers in Southern California, who handle the consultation, measuring and installation. Onyx doesn&rsquo;t sell directly to homeowners. <a href="https://www.onyxshutters.com/dealer-locator">Find a Dealer</a> near you.</p>
+              <p class="faq-answer">Onyx shutters and shades are sold only through authorized dealers in Southern California, who handle the consultation, measuring and installation. Onyx doesn&rsquo;t sell directly to homeowners. <a href="dealer-locator.html">Find a Dealer</a> near you.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-price" id="faq-trigger-price">
+            <span>How Much Do Onyx Shutters and Shades Cost?</span>
+            <span class="faq-plus" aria-hidden="true"></span>
+          </button>
+          <div class="faq-panel" id="faq-panel-price" role="region" aria-labelledby="faq-trigger-price">
+            <div class="faq-panel-inner">
+              <p class="faq-answer">Every Onyx shutter and shade is custom made to order, so the price depends on what you choose: the product, material, size, color and options like motorization. <a href="dealer-locator.html">A local Onyx dealer</a> can measure your windows and give you a quote.</p>
             </div>
           </div>
         </div>
@@ -1711,7 +1841,7 @@
           </button>
           <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-trigger-2">
             <div class="faq-panel-inner">
-              <p class="faq-answer"><a href="dealers.html">Fill out our dealer application</a>. Our team will review it and contact you within 1 to 3 business days. Our network is selective, with 150+ authorized dealers who meet our standard.</p>
+              <p class="faq-answer"><a href="window-treatment-dealers.html">Fill out our dealer application</a>. Our team will review it and contact you within 1 to 3 business days. Our network is selective, with 150+ authorized dealers who meet our standard.</p>
             </div>
           </div>
         </div>
@@ -1722,7 +1852,7 @@
           </button>
           <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-trigger-3">
             <div class="faq-panel-inner">
-              <p class="faq-answer">No. Onyx has no minimum order, so dealers can order what each job needs. <a href="dealers.html">Apply to become a dealer</a>, and our team will contact you about ordering, delivery and support.</p>
+              <p class="faq-answer">No. Onyx has no minimum order, so dealers can order what each job needs. <a href="window-treatment-dealers.html">Apply to become a dealer</a>, and our team will contact you about ordering, delivery and support.</p>
             </div>
           </div>
         </div>
@@ -1733,7 +1863,7 @@
           </button>
           <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-trigger-4">
             <div class="faq-panel-inner">
-              <p class="faq-answer">Indoor shades and USA made polyvinyl shutters take 2&ndash;3 weeks. All other shutters and outdoor shades take 6&ndash;8 weeks. See the details for <a href="shutters.html#lead-times">shutters</a>, <a href="indoor-shades.html#lead-times">indoor shades</a> and <a href="outdoor-shades.html#lead-times">outdoor shades</a>.</p>
+              <p class="faq-answer">Indoor shades and USA made polyvinyl shutters take 2&ndash;3 weeks. All other shutters and outdoor shades take 6&ndash;8 weeks. See the details for <a href="shutters.html#lead-times">shutters</a>, <a href="shades.html#lead-times">indoor shades</a> and <a href="outdoor-shades.html#lead-times">outdoor shades</a>.</p>
             </div>
           </div>
         </div>
@@ -1744,7 +1874,7 @@
           </button>
           <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-trigger-5">
             <div class="faq-panel-inner">
-              <p class="faq-answer">Onyx shutters have a limited lifetime warranty on parts and 5 years on paint. Indoor shades have 8 years on fabric and 5 years on motors. We also offer 20-year parts support. See the full <a href="shutters.html#lead-times">shutter</a> and <a href="indoor-shades.html#lead-times">shade</a> warranty details.</p>
+              <p class="faq-answer">Onyx shutters have a limited lifetime warranty on parts and 5 years on paint. Indoor shades have 8 years on fabric and 5 years on motors. Outdoor shades have a limited lifetime warranty on hardware, 8 years on fabric and 5 years on motors. We also offer 20-year parts support. See the full <a href="shutters.html#lead-times">shutter</a>, <a href="shades.html#lead-times">indoor shade</a> and <a href="outdoor-shades.html#lead-times">outdoor shade</a> warranty details.</p>
             </div>
           </div>
         </div>
@@ -1755,7 +1885,7 @@
           </button>
           <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-trigger-6">
             <div class="faq-panel-inner">
-              <p class="faq-answer">More than 98% of Onyx orders are right the first time. When one isn&rsquo;t, you reach a real person, with no phone trees. <a href="dealers.html">Apply to become a dealer</a> to learn more about our support.</p>
+              <p class="faq-answer">More than 98% of Onyx orders are right the first time. When one isn&rsquo;t, you reach a real person, with no phone trees. <a href="window-treatment-dealers.html">Apply to become a dealer</a> to learn more about our support.</p>
             </div>
           </div>
         </div>
@@ -1766,7 +1896,7 @@
           </button>
           <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-trigger-7">
             <div class="faq-panel-inner">
-              <p class="faq-answer">Onyx shutters are made in our factory in Walnut, California. Visit our showroom to see samples against a lit backdrop, tour the shutter factory and browse our sample books. <a href="dealers.html">Schedule a visit</a>.</p>
+              <p class="faq-answer">Onyx shutters are made in our factory in Walnut, California. Our showroom and factory are open to dealers by appointment, so they can see samples against a lit backdrop, tour the shutter factory and browse our sample books. <a href="window-treatment-dealers.html#visit">Schedule a dealer visit</a>. Homeowners can see Onyx samples at a <a href="dealer-locator.html">dealer near you</a>.</p>
             </div>
           </div>
         </div>
@@ -1786,51 +1916,34 @@
   </section>
 
   <!-- Closing Call -->
-  <section class="paths" aria-labelledby="paths-title">
-    <div class="container">
-      <h2 class="section-headline" id="paths-title">Discover the Onyx Difference Today.</h2>
-      <div class="paths-grid">
-        <div class="path-card" id="get-started">
-          <h3 class="card-title">For Homeowners</h3>
-          <p class="lead-text">Onyx sells only through authorized dealers, who handle the consultation, measuring and installation. Find one near you to get started.</p>
-          <a href="https://www.onyxshutters.com/dealer-locator" class="btn-arrow btn-primary">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
-        </div>
-        <div class="path-card" id="dealer-path">
-          <h3 class="card-title">For Dealers</h3>
-          <p class="lead-text">Become a dealer today to bring Onyx custom shutters and shades to your customers.</p>
-          <a href="#contact-dealer" class="btn-arrow btn-primary">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- Editorial Articles & Guides (SEO Content) -->
   <section id="insights" class="insights-section container">
     <div class="insights-head">
       <h2 class="section-headline">Guides for Homeowners &amp; Dealers</h2>
-      <a class="insights-all" href="guides.html">See all guides <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      <a class="insights-all" href="blog.html">See all guides <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
     </div>
     <div class="insights-grid">
       <article class="article-card">
         <div class="article-meta"><span>Materials</span><span>Oct 13, 2026</span></div>
-        <a class="article-photo" href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/the-advantages-of-solid-vinyl-shutters-vs-hollow-vinyl-shutters-17" tabindex="-1" aria-hidden="true"><img src="images/juice/juice-77a8bab4-1.jpg" alt="" loading="lazy"></a>
-        <h3 class="article-title"><a href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/the-advantages-of-solid-vinyl-shutters-vs-hollow-vinyl-shutters-17">The Advantages of Solid Vinyl Shutters vs. Hollow Vinyl Shutters</a></h3>
+        <a class="article-photo" href="blog/shutter-shade-blog-1/the-advantages-of-solid-vinyl-shutters-vs-hollow-vinyl-shutters-17.html" tabindex="-1" aria-hidden="true"><img src="images/blog/solid-vs-hollow-vinyl.webp" alt="" loading="lazy"></a>
+        <h3 class="article-title"><a href="blog/shutter-shade-blog-1/the-advantages-of-solid-vinyl-shutters-vs-hollow-vinyl-shutters-17.html">The Advantages of Solid Vinyl Shutters vs. Hollow Vinyl Shutters</a></h3>
         <p class="article-excerpt lead-text">Why solid vinyl holds up better than hollow vinyl in humid rooms and extreme heat.</p>
-        <a class="article-link" href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/the-advantages-of-solid-vinyl-shutters-vs-hollow-vinyl-shutters-17">Read article <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        <a class="article-link" href="blog/shutter-shade-blog-1/the-advantages-of-solid-vinyl-shutters-vs-hollow-vinyl-shutters-17.html">Read article <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
       </article>
       <article class="article-card">
         <div class="article-meta"><span>Smart Home</span><span>Aug 6, 2026</span></div>
-        <a class="article-photo" href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/motorized-shades-vs-manual-shades-14" tabindex="-1" aria-hidden="true"><img src="images/juice/juice-77a8bab4-2.jpg" alt="" loading="lazy"></a>
-        <h3 class="article-title"><a href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/motorized-shades-vs-manual-shades-14">Motorized Shades vs. Manual Shades</a></h3>
+        <a class="article-photo" href="blog/shutter-shade-blog-1/motorized-shades-vs-manual-shades-14.html" tabindex="-1" aria-hidden="true"><img src="images/blog/cover-motorized.webp" alt="" loading="lazy"></a>
+        <h3 class="article-title"><a href="blog/shutter-shade-blog-1/motorized-shades-vs-manual-shades-14.html">Motorized Shades vs. Manual Shades</a></h3>
         <p class="article-excerpt lead-text">How motorized and manual shades compare, so you can pick the right one.</p>
-        <a class="article-link" href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/motorized-shades-vs-manual-shades-14">Read article <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        <a class="article-link" href="blog/shutter-shade-blog-1/motorized-shades-vs-manual-shades-14.html">Read article <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
       </article>
       <article class="article-card">
         <div class="article-meta"><span>Shades</span><span>Aug 1, 2026</span></div>
-        <a class="article-photo" href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/understanding-shade-top-treatment-options-16" tabindex="-1" aria-hidden="true"><img src="images/shades/head-square-photo.webp" alt="" loading="lazy"></a>
-        <h3 class="article-title"><a href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/understanding-shade-top-treatment-options-16">Understanding Shade Top Treatment Options</a></h3>
+        <a class="article-photo" href="blog/shutter-shade-blog-1/understanding-shade-top-treatment-options-16.html" tabindex="-1" aria-hidden="true"><img src="images/blog/shade-top-treatments.webp" alt="" loading="lazy"></a>
+        <h3 class="article-title"><a href="blog/shutter-shade-blog-1/understanding-shade-top-treatment-options-16.html">Understanding Shade Top Treatment Options</a></h3>
         <p class="article-excerpt lead-text">A guide to head rails and cassettes, the detail most buyers overlook.</p>
-        <a class="article-link" href="https://www.onyxshutters.com/blog/shutter-shade-blog-1/understanding-shade-top-treatment-options-16">Read article <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        <a class="article-link" href="blog/shutter-shade-blog-1/understanding-shade-top-treatment-options-16.html">Read article <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
       </article>
     </div>
   </section>
@@ -1845,7 +1958,7 @@
         <h3 class="footer-col-heading">Products</h3>
         <ul class="footer-links">
           <li><a href="shutters.html">Shutters</a></li>
-          <li><a href="indoor-shades.html">Indoor Shades</a></li>
+          <li><a href="shades.html">Indoor Shades</a></li>
           <li><a href="outdoor-shades.html">Outdoor Shades</a></li>
         </ul>
       </div>
@@ -1853,18 +1966,20 @@
         <h3 class="footer-col-heading">Company</h3>
         <ul class="footer-links">
           <li><a href="#why-onyx">Why Onyx</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="guides.html">Guides</a></li>
-          <li><a href="dealers.html">For Dealers</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="window-treatment-dealers.html">For Dealers</a></li>
         </ul>
       </div>
       <div>
         <h3 class="footer-col-heading">Connect</h3>
         <ul class="footer-links">
-          <li><a href="#get-started">Contact</a></li>
-          <li><a href="#instagram">Instagram</a></li>
-          <li><a href="#privacy">Privacy Policy</a></li>
-          <li><a href="#terms">Terms of Use</a></li>
+          <li><a href="contact-us.html">Contact</a></li>
+          <li><a href="https://www.facebook.com/onyxshuttersusa/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/onyxshutters/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/onyx-shutters" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.youtube.com/@Onyx.Shutters" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -1874,7 +1989,7 @@
     </div>
 
     <div class="footer-legal">
-      <span>© 2025 Onyx. All Rights Reserved.</span>
+      <span>© 2026 Onyx. All Rights Reserved.</span>
       <span>Southern California Authorized Dealer Network</span>
       <span>Made in the USA</span>
     </div>
@@ -1913,8 +2028,30 @@
       var picks = Array.prototype.slice.call(stage.querySelectorAll('.pick'));
       var toggle = stage.querySelector('.motion-toggle');
       var current = 0;
+      // Headline and subtitle for each photo, in the same order as the scenes
+      var copy = [
+        { a: 'Shutters Crafted to', b: 'Elevate Every Home', sub: 'Designed and manufactured locally, installed by trusted local dealers' },
+        { a: 'All-New', b: 'Shade Collection', sub: 'Six shade systems, 400+ fabrics and colors, and 2-3 week lead times' },
+        { a: 'Take Comfort', b: 'Outside', sub: 'Outdoor shades built for sun, wind and coastal air' }
+      ];
+      var stageText = stage.querySelector('.stage-text');
+      var titleA = stage.querySelector('#stage-title .rise');
+      var titleB = stage.querySelector('#stage-title .rise-2 em');
+      var sub = document.getElementById('stage-sub');
+      var swapTimer = null;
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function setCopy(index) {
+        var c = copy[index];
+        if (!c || titleB.textContent === c.b) return;
+        function apply() { titleA.textContent = c.a; titleB.textContent = c.b; sub.textContent = c.sub; stageText.classList.remove('is-swapping'); }
+        clearTimeout(swapTimer);
+        if (calm) { apply(); return; }
+        stageText.classList.add('is-swapping');
+        swapTimer = setTimeout(apply, 250);
+      }
       function showScene(index) {
         current = index;
+        setCopy(index);
         picks.forEach(function (pick, i) {
           var on = i === index;
           pick.classList.toggle('is-active', on);
@@ -1971,6 +2108,57 @@
         });
       });
     })();
+  </script>
+  <script>
+  (function () {
+    document.querySelectorAll('.sr-slides').forEach(function (box) {
+      var slides = box.querySelectorAll('.sr-slide'), thumbs = box.querySelectorAll('.sr-thumb'), play = box.querySelector('.sr-play'), live = box.querySelector('.sr-live');
+      var cur = 0, x0 = null, DELAY = 5000, timer = null, held = false, seen = false;
+      var paused = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var PAUSE_ICON = play.innerHTML, PLAY_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a.75.75 0 0 0 1.14.64l10.4-6.5a.75.75 0 0 0 0-1.28L9.14 4.86A.75.75 0 0 0 8 5.5z"></path></svg>';
+      function go(i, byUser) {
+        cur = (i + slides.length) % slides.length;
+        slides.forEach(function (s, k) { var on = k === cur; s.classList.toggle('is-active', on); if (on) { s.removeAttribute('aria-hidden'); s.loading = 'eager'; } else s.setAttribute('aria-hidden', 'true'); });
+        thumbs.forEach(function (t, k) { if (k === cur) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
+        slides[(cur + 1) % slides.length].loading = 'eager';
+        if (byUser) live.textContent = 'Photo ' + (cur + 1) + ' of ' + slides.length;
+        schedule(true);
+      }
+      var left = DELAY, started = 0;   // time left on the current photo, so a hold resumes instead of starting over
+      function schedule(restart) {
+        clearTimeout(timer);
+        if (started) { left -= Date.now() - started; started = 0; }
+        var running = !paused && seen && !document.hidden;
+        box.classList.toggle('is-held', held);
+        if (restart || !running) { left = DELAY; box.classList.remove('is-playing'); void box.offsetWidth; }
+        if (running) {
+          box.classList.add('is-playing');
+          if (!held) { started = Date.now(); timer = setTimeout(function () { go(cur + 1); }, Math.max(left, 0)); }
+        }
+      }
+      function setPaused(p) {
+        paused = p;
+        play.innerHTML = p ? PLAY_ICON : PAUSE_ICON;
+        play.setAttribute('aria-label', p ? 'Play slideshow' : 'Pause slideshow');
+        schedule(true);
+      }
+      play.addEventListener('click', function () { setPaused(!paused); });
+      thumbs.forEach(function (t, k) { t.addEventListener('click', function () { go(k, true); }); });
+      // hold while the pointer is on the thumbnails, or keyboard focus is in the slideshow
+      var bar = box.querySelector('.sr-bar');
+      bar.addEventListener('mouseenter', function () { held = true; schedule(); });
+      bar.addEventListener('mouseleave', function () { held = false; schedule(); });
+      box.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible')) { held = true; schedule(); } });
+      box.addEventListener('focusout', function (e) { if (!box.contains(e.relatedTarget) && held) { held = false; schedule(); } });
+      document.addEventListener('visibilitychange', function () { schedule(true); });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { var was = seen; seen = es[0].isIntersecting; if (seen !== was) schedule(true); }, { threshold: 0.25 }).observe(box);
+      else seen = true;
+      box.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { go(cur - 1, true); e.preventDefault(); } if (e.key === 'ArrowRight') { go(cur + 1, true); e.preventDefault(); } });
+      box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1), true); x0 = null; });
+      setPaused(paused);
+    });
+  })();
   </script>
 </body>
 </html>

@@ -1,0 +1,780 @@
+[
+  {
+    "id": 1,
+    "name": "Skye Window Coverings",
+    "address": "",
+    "phone": "909-697-0766",
+    "email": "skyewindowcoverings@gmail.com",
+    "website": "skyewindowcoverings.com",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 21
+  },
+  {
+    "id": 2,
+    "name": "805 Shutters",
+    "address": "",
+    "phone": "805-806-9344",
+    "email": "805@805shutters.com",
+    "website": "805shutters.com",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "North Los Angeles County",
+      "Ventura County"
+    ],
+    "priority": 16
+  },
+  {
+    "id": 3,
+    "name": "Ms. Blinds & Window Coverings",
+    "address": "",
+    "phone": "951-223-5789",
+    "email": "msblinds2020@gmail.com",
+    "website": "msblinds.com",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 43
+  },
+  {
+    "id": 4,
+    "name": "Golden Carpets & Window Covering",
+    "address": "9212 Las Tunas Dr, Temple City, CA 91780",
+    "phone": "626-286-0318",
+    "email": "goldencarpet@gmail.com",
+    "website": "goldencarpetsinc.com",
+    "lat": 34.1056385,
+    "lng": -118.0677694,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 18
+  },
+  {
+    "id": 5,
+    "name": "Custom Wood Shutters & Blinds",
+    "address": "2681 Dow Ave, Ste E, Tustin, CA 92780",
+    "phone": "714-838-2142",
+    "email": "info@customshuttersandblinds.com",
+    "website": "customwoodshuttersandblinds.com",
+    "lat": 33.7137556,
+    "lng": -117.809872,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 3
+  },
+  {
+    "id": 6,
+    "name": "South Texas Draperies and Shutters",
+    "address": "",
+    "phone": "210-656-9000",
+    "email": "southtexasdraperies@yahoo.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "South Texas"
+    ],
+    "priority": 26
+  },
+  {
+    "id": 7,
+    "name": "Van Go Blinds Orange County",
+    "address": "",
+    "phone": "877-331-3032",
+    "email": "vangoblinds@yahoo.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Orange County",
+      "South Los Angeles County"
+    ],
+    "priority": 9
+  },
+  {
+    "id": 8,
+    "name": "Shade IQ",
+    "address": "26439 Rancho Pkwy S, Ste 135, Lake Forest, CA 92630",
+    "phone": "949-421-3600",
+    "email": "sales@shade-iq.com",
+    "website": "shade-iq.com",
+    "lat": 33.6756592,
+    "lng": -117.6735697,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 32
+  },
+  {
+    "id": 9,
+    "name": "Flo Industries",
+    "address": "",
+    "phone": "657-793-8333",
+    "email": "floindustriesllc@gmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire",
+      "North Los Angeles County",
+      "Orange County",
+      "South Los Angeles County"
+    ],
+    "priority": 55
+  },
+  {
+    "id": 10,
+    "name": "SoCal Window Coverings",
+    "address": "",
+    "phone": "562-453-6860",
+    "email": "info@mysocal.net",
+    "website": "mysocal.net",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire",
+      "North Los Angeles County",
+      "Orange County",
+      "South Los Angeles County"
+    ],
+    "priority": 47
+  },
+  {
+    "id": 11,
+    "name": "Everbright Window Treatments Inc",
+    "address": "1458 San Pedro St Unit 150, Los Angeles, CA 90015",
+    "phone": "626-885-0278",
+    "email": "everbrightblinds@gmail.com",
+    "website": "everbrightshades.com",
+    "lat": 34.0306078,
+    "lng": -118.2553603,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 8
+  },
+  {
+    "id": 12,
+    "name": "Walsh Floors & Windows",
+    "address": "1999 S Coast Hwy Ste C, Laguna Beach, CA 92651",
+    "phone": "949-499-5366",
+    "email": "sales@walsh1964.com",
+    "website": "walsh1964.com",
+    "lat": 33.527395,
+    "lng": -117.769704,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 53
+  },
+  {
+    "id": 13,
+    "name": "Hallmark Carpets",
+    "address": "647 E Whittier Blvd, La Habra, CA 90631",
+    "phone": "562-691-3621",
+    "email": "hallmarkcarpets@la.twcbc.com",
+    "website": null,
+    "lat": 33.939199,
+    "lng": -117.939469,
+    "serviceAreas": [
+      "Inland Empire",
+      "North Los Angeles County",
+      "Orange County",
+      "South Los Angeles County"
+    ],
+    "priority": 48
+  },
+  {
+    "id": 14,
+    "name": "Bay Home and Window",
+    "address": "40 California Ave Ste H, Pleasanton, CA 94566",
+    "phone": "888-448-9210",
+    "email": "appointments@bayhomeandwindow.com",
+    "website": "bayhomeandwindow.com",
+    "lat": 37.6666237,
+    "lng": -121.8606716,
+    "serviceAreas": [
+      "Bay Area"
+    ],
+    "priority": 1
+  },
+  {
+    "id": 15,
+    "name": "Bockman's",
+    "address": "1008 N Tustin Ave, Anaheim, CA 92801",
+    "phone": "714-630-4455",
+    "email": "bockmaninteriors@yahoo.com",
+    "website": "bockmaninteriors.com",
+    "lat": 33.8520242,
+    "lng": -117.8378236,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 6
+  },
+  {
+    "id": 16,
+    "name": "Citi Blinds",
+    "address": "",
+    "phone": "909-821-9329",
+    "email": "citiblinds@gmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "North Los Angeles County",
+      "Orange County",
+      "South Los Angeles County"
+    ],
+    "priority": 13
+  },
+  {
+    "id": 17,
+    "name": "Abba Enterprises, Inc",
+    "address": "4861 East Airport Dr, Ontario, CA 91761",
+    "phone": "909-217-6842",
+    "email": "combiorder3@gmail.com",
+    "website": null,
+    "lat": 34.0626327,
+    "lng": -117.5464855,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 41
+  },
+  {
+    "id": 18,
+    "name": "ABC Home Interior Design",
+    "address": "10881 Beach Blvd, Stanton, CA 90680",
+    "phone": "714-580-4687",
+    "email": "artisticew@yahoo.com",
+    "website": null,
+    "lat": 33.8042338,
+    "lng": -117.9935583,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 19
+  },
+  {
+    "id": 19,
+    "name": "A Plus Drapes and Blinds",
+    "address": "",
+    "phone": "951-805-7796",
+    "email": "aplusdrapesandblinds@gmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 38
+  },
+  {
+    "id": 20,
+    "name": "Budget Blinds of Hesperia",
+    "address": "",
+    "phone": "909-510-7953",
+    "email": "tenberge1962@gmail.com",
+    "website": "budgetblinds.com/hesperia-ca",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 5
+  },
+  {
+    "id": 21,
+    "name": "Budget Blinds of Antelope Valley",
+    "address": "",
+    "phone": "661-644-5133",
+    "email": "budgetblindsav@gmail.com",
+    "website": "budgetblinds.com/ranchocucamonga",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "North Los Angeles County"
+    ],
+    "priority": 37
+  },
+  {
+    "id": 22,
+    "name": "BlindsSpot LLC",
+    "address": "888 N Main St, #1008, Santa Ana, CA 92701",
+    "phone": "714-299-4773",
+    "email": "guymougjr@gmail.com",
+    "website": null,
+    "lat": 33.7519316,
+    "lng": -117.8679742,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 51
+  },
+  {
+    "id": 23,
+    "name": "Budget Blinds of Yucaipa",
+    "address": "",
+    "phone": "951-662-3552",
+    "email": "bonnieenglish68@gmail.com",
+    "website": "budgetblinds.com/yucaipa",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 25
+  },
+  {
+    "id": 24,
+    "name": "Benigno Hernandez",
+    "address": "",
+    "phone": "562-805-6725",
+    "email": "bhernandez2278@gmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 45
+  },
+  {
+    "id": 25,
+    "name": "The Blind Man Company",
+    "address": "1020 S Atlantic Blvd, Los Angeles, CA 90022",
+    "phone": "323-595-7403",
+    "email": "blindmanco@hotmail.com",
+    "website": null,
+    "lat": 34.0179467,
+    "lng": -118.1578651,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 34
+  },
+  {
+    "id": 26,
+    "name": "California Blinds Company",
+    "address": "",
+    "phone": "909-910-7077",
+    "email": "egj0205@hotmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 20
+  },
+  {
+    "id": 27,
+    "name": "Castle Shutters",
+    "address": "",
+    "phone": "949-292-1304",
+    "email": "info@castleshutters.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 14
+  },
+  {
+    "id": 28,
+    "name": "Carpet World",
+    "address": "10 Center Pointe Drive, Unit 7, La Palma, CA 90623",
+    "phone": "562-483-9933",
+    "email": "carpetworld2004@yahoo.com",
+    "website": null,
+    "lat": 33.861762,
+    "lng": -118.030622,
+    "serviceAreas": [],
+    "priority": 28
+  },
+  {
+    "id": 29,
+    "name": "Commercial Blinds",
+    "address": "1607 Santee St, Los Angeles, CA 90015",
+    "phone": "800-533-7957",
+    "email": "chris@lacustomblinds.com",
+    "website": "lacustomblinds.com",
+    "lat": 34.0323491,
+    "lng": -118.2606409,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 17
+  },
+  {
+    "id": 30,
+    "name": "AbleCiti",
+    "address": "8382 Artesia Blvd, #F, Buena Park, CA 90621",
+    "phone": "714-781-9947",
+    "email": "info@ablewindowplus.com",
+    "website": null,
+    "lat": 33.8734681,
+    "lng": -118.0022192,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 35
+  },
+  {
+    "id": 31,
+    "name": "Eclipse Window Coverings",
+    "address": "43064 Black Deer Loop, Ste B, Temecula, CA 92590",
+    "phone": "760-802-6502",
+    "email": "kevin@eclipsewindowscg.com",
+    "website": "eclipsewindowscg.com",
+    "lat": 33.511791,
+    "lng": -117.165921,
+    "serviceAreas": [],
+    "priority": 52
+  },
+  {
+    "id": 32,
+    "name": "E Windows & Shower Doors",
+    "address": "309 Laurelwood Rd, Ste 4, Santa Clara, CA 95054",
+    "phone": "408-318-3482",
+    "email": "ewindow.showerdoor@gmail.com",
+    "website": null,
+    "lat": 37.3835852,
+    "lng": -121.9379338,
+    "serviceAreas": [
+      "Bay Area"
+    ],
+    "priority": 54
+  },
+  {
+    "id": 33,
+    "name": "Golden Custom Solutions",
+    "address": "",
+    "phone": "626-488-6487",
+    "email": "goldencustomsolutions15@gmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 22
+  },
+  {
+    "id": 34,
+    "name": "Hallmark Draperies & Carpets Inc",
+    "address": "647 E Whittier Blvd, La Habra, CA 90631",
+    "phone": "714-309-3165",
+    "email": "hallmarkcarpets@la.twcbc.com",
+    "website": null,
+    "lat": 33.939199,
+    "lng": -117.9395302,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 49
+  },
+  {
+    "id": 35,
+    "name": "The JMR Blind Co.",
+    "address": "3424 Shawnee Dr, Norco, CA 92860",
+    "phone": "714-371-5695",
+    "email": "jmreyes@jmrblindsinc.com",
+    "website": "jmrblindsinc.com",
+    "lat": 33.9193895,
+    "lng": -117.5798162,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 27
+  },
+  {
+    "id": 36,
+    "name": "KB Shutters",
+    "address": "",
+    "phone": "213-766-8790",
+    "email": "kibrian@hotmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 31
+  },
+  {
+    "id": 37,
+    "name": "Life Time Blinds",
+    "address": "1775 E Palm Canyon Dr, Ste 110-2, Palm Springs, CA 92264",
+    "phone": "760-778-6978",
+    "email": "mark@lifetimeblinds.com",
+    "website": "lifetimeblinds.com",
+    "lat": 33.7999836,
+    "lng": -116.5275386,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 50
+  },
+  {
+    "id": 38,
+    "name": "Micah Blinds and Shades",
+    "address": "",
+    "phone": "949-812-9906",
+    "email": "info@micahblinds.com",
+    "website": "micahblinds.com",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 33
+  },
+  {
+    "id": 39,
+    "name": "Meridian Window Products",
+    "address": "425 Constitution, #A, Camarillo, CA 93012",
+    "phone": "805-625-1983",
+    "email": "meridianwp@yahoo.com",
+    "website": "meridianwindowproducts.com",
+    "lat": 34.2082671,
+    "lng": -119.031639,
+    "serviceAreas": [
+      "Ventura County"
+    ],
+    "priority": 4
+  },
+  {
+    "id": 40,
+    "name": "C&C Shutters and Window Coverings",
+    "address": "",
+    "phone": "951-897-9967",
+    "email": "brett.ccshutter@gmail.com",
+    "website": "ccshuttersandwindowcoverings.com",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 2
+  },
+  {
+    "id": 41,
+    "name": "Midtown Shutters",
+    "address": "3451 Airway Dr, Ste H, Santa Rosa, CA 95403",
+    "phone": "707-495-2268",
+    "email": "rick@midtownshutter.com",
+    "website": "midtownshutter.com",
+    "lat": 38.4754262,
+    "lng": -122.7383682,
+    "serviceAreas": [
+      "Bay Area"
+    ],
+    "priority": 40
+  },
+  {
+    "id": 43,
+    "name": "Morgan White Interiors",
+    "address": "",
+    "phone": "925-216-1112",
+    "email": "morgan@thewhiteinteriors.com",
+    "website": "thewhiteinteriors.com",
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Bay Area"
+    ],
+    "priority": 30
+  },
+  {
+    "id": 44,
+    "name": "Orosco Design",
+    "address": "415 Tennessee St, Ste O, Redlands, CA 92373",
+    "phone": "909-881-2500",
+    "email": "carolyn@oroscodesign.com",
+    "website": "oroscodesign.com",
+    "lat": 34.0580449,
+    "lng": -117.2009625,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 29
+  },
+  {
+    "id": 45,
+    "name": "Prime Window Coverings",
+    "address": "",
+    "phone": "530-763-8617",
+    "email": "josea937@gmail.com",
+    "website": null,
+    "lat": null,
+    "lng": null,
+    "serviceAreas": [
+      "Sacramento Valley"
+    ],
+    "priority": 36
+  },
+  {
+    "id": 46,
+    "name": "Prowindow Treatments",
+    "address": "26156 Los Viveros, Unit A, Mission Viejo, CA 92691",
+    "phone": "949-354-7227",
+    "email": "prowindow.t@gmail.com",
+    "website": null,
+    "lat": 33.6218357,
+    "lng": -117.6732662,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 46
+  },
+  {
+    "id": 47,
+    "name": "Rapid Blinds",
+    "address": "1406 Virginia Ave, Ste K, Baldwin Park, CA 91706",
+    "phone": "626-338-2858",
+    "email": "rapidblinds@yahoo.com",
+    "website": null,
+    "lat": 34.0662104,
+    "lng": -117.976727,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 44
+  },
+  {
+    "id": 48,
+    "name": "RSVL Blinds",
+    "address": "2214 Daylight Drive, Roseville, CA 95747",
+    "phone": "916-913-9144",
+    "email": "swapna@rsvlblinds.com",
+    "website": null,
+    "lat": 38.7716399,
+    "lng": -121.396984,
+    "serviceAreas": [
+      "Sacramento Valley"
+    ],
+    "priority": 23
+  },
+  {
+    "id": 49,
+    "name": "Superior Blinds and More",
+    "address": "623 W Pacific Coast Hwy, Long Beach, CA 90806",
+    "phone": "562-822-1006",
+    "email": "eric.kochis@yahoo.com",
+    "website": "superiorblindsandmore.com",
+    "lat": 33.789905,
+    "lng": -118.199776,
+    "serviceAreas": [],
+    "priority": 15
+  },
+  {
+    "id": 50,
+    "name": "Shutters Link & Window Fashions",
+    "address": "5196 Benito St, #B, Montclair, CA 91763",
+    "phone": "909-256-1293",
+    "email": "pantojafd@aol.com",
+    "website": "shutterslink.com",
+    "lat": 34.074131,
+    "lng": -117.690608,
+    "serviceAreas": [
+      "Inland Empire"
+    ],
+    "priority": 39
+  },
+  {
+    "id": 51,
+    "name": "Sunburst Shutters & Window Fashions",
+    "address": "13331 Garden Grove Blvd, Garden Grove, CA 92843",
+    "phone": "888-611-2474",
+    "email": "garnett@sunburstshutters.com",
+    "website": "sunburstca.com",
+    "lat": 33.7757808,
+    "lng": -117.8998688,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 42
+  },
+  {
+    "id": 52,
+    "name": "Thompson Design",
+    "address": "16790 E Johnson Dr, City of Industry, CA 91745",
+    "phone": "626-330-3080",
+    "email": "thompsondesign2008@gmail.com",
+    "website": "thompsondesign.org",
+    "lat": 34.0017744,
+    "lng": -117.9437625,
+    "serviceAreas": [
+      "South Los Angeles County"
+    ],
+    "priority": 10
+  },
+  {
+    "id": 53,
+    "name": "Thrifty Shutters",
+    "address": "211 S State College Blvd, #311, Anaheim, CA 92806",
+    "phone": "714-865-2095",
+    "email": "joelbrown110@hotmail.com",
+    "website": "thriftyshutters.com",
+    "lat": 33.8446603,
+    "lng": -117.889306,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 11
+  },
+  {
+    "id": 54,
+    "name": "Vicos Blinds",
+    "address": "1530 Callens Rd, Ventura, CA 93003",
+    "phone": "805-455-7094",
+    "email": "tsvico@yahoo.com",
+    "website": null,
+    "lat": 34.2608863,
+    "lng": -119.2404685,
+    "serviceAreas": [
+      "Ventura County"
+    ],
+    "priority": 24
+  },
+  {
+    "id": 55,
+    "name": "Heritage Custom Shutters",
+    "address": "317 W La Habra Blvd, Ste 101-210, La Habra, CA 90631",
+    "phone": "714-356-5196",
+    "email": "oscar@wcheritage.com",
+    "website": "wcheritage.com",
+    "lat": 33.9321451,
+    "lng": -117.9489724,
+    "serviceAreas": [
+      "Orange County",
+      "South Los Angeles County"
+    ],
+    "priority": 12
+  },
+  {
+    "id": 56,
+    "name": "Window Cover Outlet",
+    "address": "1238 S Magnolia Ave, Anaheim, CA 92804",
+    "phone": "714-353-1459",
+    "email": "contact@theimperialblinds.com",
+    "website": "imperialblinds.online",
+    "lat": 33.815648,
+    "lng": -117.97571,
+    "serviceAreas": [
+      "Orange County"
+    ],
+    "priority": 7
+  }
+]

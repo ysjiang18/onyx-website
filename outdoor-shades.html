@@ -3,7 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Outdoor Shades | Onyx</title>
+  <title>Outdoor Shades for Patios and Balconies | Onyx</title>
+  <meta name="description" content="Onyx outdoor shades for patios, balconies and exterior windows, built for sun, wind and coastal air. Sold through local dealers in California and Texas.">
+  <link rel="canonical" href="https://www.onyxshutters.com/outdoor-shades">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Onyx Shutters &amp; Shades">
+  <meta property="og:title" content="Outdoor Shades for Patios and Balconies | Onyx">
+  <meta property="og:description" content="Onyx outdoor shades for patios, balconies and exterior windows, built for sun, wind and coastal air. Sold through local dealers in California and Texas.">
+  <meta property="og:url" content="https://www.onyxshutters.com/outdoor-shades">
+  <meta property="og:image" content="https://www.onyxshutters.com/images/onyx-outdoor-shade.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600&family=Libre+Baskerville:wght@700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
@@ -731,7 +740,7 @@
     @keyframes heroSettle { from { transform: scale(1.08); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
 
     /* Nav collapses before it can wrap */
-    @media (max-width: 1180px) {
+    @media (max-width: 1240px) {
       .site-header { height: auto; min-height: 72px; flex-wrap: wrap; gap: 12px 20px; padding: 24px var(--gutter); }
       .header-rule { left: var(--gutter); right: var(--gutter); }
       .header-left { display: contents; }
@@ -772,6 +781,7 @@
       .faq-trigger { padding: 22px 0; }
       .faq-answer { padding-right: 0; }
       .footer-cols { grid-template-columns: 1fr 1fr; gap: 32px 20px; }
+      .footer-cols > div:first-child { grid-column: 1 / -1; }
       .footer-legal { flex-direction: column; align-items: flex-start; gap: 8px; }
     }
 
@@ -910,7 +920,7 @@
 
     /* Seven nav links need tighter spacing to stay on one row */
     .main-nav { margin-left: 28px; gap: 20px; white-space: nowrap; }
-    @media (max-width: 1180px) { .main-nav { margin-left: 0; gap: 0; } }
+    @media (max-width: 1240px) { .main-nav { margin-left: 0; gap: 0; } }
 
     /* Product line sections */
     .line-section { padding: 100px 0; scroll-margin-top: 0; }
@@ -1060,7 +1070,7 @@
     .site-header.is-scrolled { padding-top: 12px; padding-bottom: 12px; }
     .site-header.is-scrolled .wordmark img { width: 112px; }
     .site-header.is-scrolled .header-rule { left: 0; right: 0; }
-    .main-nav .nav-sign-in, .main-nav .nav-find { display: none; }
+    .main-nav .nav-sign-in, .main-nav .nav-find, .main-nav .nav-partner { display: none; }
     .btn-header-find { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; margin-right: -12px; border: 1px solid var(--btn-border); font-size: 16px; line-height: 20px; color: var(--ink-primary); white-space: nowrap; transition: border-color 150ms ease; }
     .btn-header-find:hover { border-color: var(--ink-primary); }
     @media (max-width: 1180px) {
@@ -1069,7 +1079,7 @@
       .main-nav.is-open { max-height: calc(100vh - 140px); overflow-y: auto; }
     }
     @media (min-width: 761px) and (max-width: 1180px) { html { scroll-padding-top: 72px; } }
-    /* Phones: Sign In lives in the menu so both buttons fit. While scrolled, Find a Dealer joins it. */
+    /* Phones: Sign In lives in the menu so both buttons fit. While scrolled, the header keeps only Find a Dealer; the menu lists Become a Dealer and Sign In, since Find a Dealer is always in the header. */
     @media (max-width: 480px) {
       html { scroll-padding-top: 72px; }
       .site-header.is-scrolled { column-gap: 10px; }
@@ -1080,9 +1090,9 @@
       .header-right { justify-content: flex-start; }
       .btn-header-find { margin-right: -12px; }
       .site-header .btn-header-find, .site-header .btn-header-partner { flex: 1; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
-      .site-header.is-scrolled .btn-header-find { display: none; }
-      .site-header.is-scrolled .btn-header-partner { flex: none; }
-      .site-header.is-scrolled .main-nav .nav-find { display: block; }
+      .site-header.is-scrolled .btn-header-partner { display: none; }
+      .site-header.is-scrolled .btn-header-find { flex: none; margin-right: 0; }
+      .main-nav .nav-partner { display: block; }
     }
     @media (max-width: 359px) { html { scroll-padding-top: 128px; } }
     @media (prefers-reduced-motion: reduce) { .site-header, .wordmark img { transition: none; } }
@@ -1476,12 +1486,42 @@
     :root { --shade-fabric: #2c2a28; }
     @media (max-width: 1100px) { .op-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 8px; } }
     @media (max-width: 520px) { .out-spaces { grid-template-columns: 1fr; } .out-spaces li:first-child .media { aspect-ratio: 4 / 3; } }
-      /* Phone menu: Sign In and Find a Dealer are actions, so they read differently from page links */
+      /* Phone menu: Find a Dealer, Become a Dealer and Sign In are actions, grouped below the page links */
     @media (max-width: 480px) {
-      .main-nav .nav-sign-in, .main-nav .nav-find { color: var(--accent-text); font-weight: 500; }
-      .site-header:not(.is-scrolled) .main-nav .nav-sign-in,
-      .site-header.is-scrolled .main-nav .nav-find { margin-top: 12px; border-top: 2px solid var(--ink-primary); }
+      .main-nav .nav-sign-in, .main-nav .nav-find, .main-nav .nav-partner { color: var(--accent-text); font-weight: 500; }
+      .main-nav .nav-partner { margin-top: 12px; border-top: 2px solid var(--ink-primary); }
     }
+
+    /* Showroom slideshow */
+    .sr-slides { touch-action: pan-y; }
+    .sr-slides .sr-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s ease; }
+    .sr-slides .sr-slide.is-active { opacity: 1; }
+    .sr-slides::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 132px; z-index: 1; background: linear-gradient(to top, rgba(22,16,11,.55), rgba(22,16,11,0)); pointer-events: none; }
+    .sr-bar { position: absolute; left: 24px; right: 24px; bottom: 24px; z-index: 2; display: flex; align-items: flex-end; gap: 8px; }
+    .sr-thumbs { display: flex; gap: 8px; flex: 1; min-width: 0; }
+    .sr-thumb { position: relative; flex: 0 1 88px; height: 60px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+    .sr-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .7; outline: 1px solid rgba(250,246,240,.45); outline-offset: -1px; transition: opacity .2s ease; }
+    .sr-thumb:hover img, .sr-thumb[aria-current="true"] img { opacity: 1; }
+    .sr-thumb[aria-current="true"] img { outline: 2px solid #faf6f0; outline-offset: -2px; }
+    .sr-progress { position: absolute; left: 0; right: 0; top: -7px; height: 3px; background: rgba(250,246,240,.35); }
+    .sr-progress::after { content: ''; position: absolute; inset: 0; background: var(--accent); transform: scaleX(0); transform-origin: left; }
+    .sr-thumb[aria-current="true"] .sr-progress::after { transform: scaleX(1); }
+    .sr-slides.is-playing .sr-thumb[aria-current="true"] .sr-progress::after { animation: sr-progress 5s linear both; }
+    .sr-slides.is-held .sr-thumb[aria-current="true"] .sr-progress::after { animation-play-state: paused; }
+    @keyframes sr-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .sr-btn { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 48px; height: 48px; margin-left: auto; border: 0; background: rgba(255,255,255,.94); color: var(--ink-primary); cursor: pointer; }
+    .sr-btn:hover { background: var(--ink-primary); color: #fff; }
+    .sr-btn:focus-visible, .sr-thumb:focus-visible { outline: 2px solid #faf6f0; outline-offset: 3px; }
+    @media (max-width: 640px) { .sr-bar { left: 12px; right: 12px; bottom: 12px; gap: 6px; } .sr-thumbs { gap: 6px; } .sr-thumb { flex: 1 1 0; height: 44px; } .sr-btn { width: 44px; height: 44px; } }
+    @media (prefers-reduced-motion: reduce) { .sr-slides .sr-slide { transition: none; } .sr-slides.is-playing .sr-thumb[aria-current="true"] .sr-progress::after { animation: none; transform: scaleX(1); } }
+  
+    /* Showroom is for dealers only: note that sends homeowners to a dealer showroom */
+    .showroom-note { margin-top: 20px; font-size: var(--text-label); line-height: 20px; color: var(--ink-muted); }
+    .showroom-note a { color: var(--ink-primary); text-decoration: underline; text-underline-offset: 4px; }
+
+    /* Homeowner callout: a way to ask Onyx directly, separate from the dealer application */
+    .path-alt { margin-top: 12px; font-size: var(--text-label); line-height: 20px; color: var(--ink-muted); }
+    .path-alt a { color: var(--ink-primary); text-decoration: underline; text-underline-offset: 4px; }
 </style>
 </head>
 <body>
@@ -1493,19 +1533,21 @@
       <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path class="menu-icon__top" d="M4 7h16"/><path class="menu-icon__mid" d="M4 12h16"/><path class="menu-icon__bot" d="M4 17h16"/></svg></button>
       <nav id="main-nav" class="main-nav" aria-label="Primary">
         <a href="shutters.html">Shutters</a>
-        <a href="indoor-shades.html">Indoor Shades</a>
+        <a href="shades.html">Indoor Shades</a>
         <a href="outdoor-shades.html" aria-current="page">Outdoor Shades</a>
         <a href="index.html#why-onyx">Why Onyx</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="guides.html">Guides</a>
-        <a href="https://www.onyxshutters.com/dealer-locator" class="nav-find">Find a Dealer</a>
-        <a href="#sign-in" class="nav-sign-in">Sign In</a>
+        <a href="faq.html">FAQ</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact-us.html">Contact</a>
+        <a href="dealer-locator.html" class="nav-find">Find a Dealer</a>
+        <a href="window-treatment-dealers.html" class="nav-partner">Become a Dealer</a>
+        <a href="dealer-login.html" class="nav-sign-in">Sign In</a>
       </nav>
     </div>
     <div class="header-right">
-      <a href="#sign-in" class="sign-in-link">Sign In</a>
-      <a href="https://www.onyxshutters.com/dealer-locator" class="btn-header-find">Find a Dealer</a>
-      <a href="dealers.html" class="btn-header-partner">Become a Dealer</a>
+      <a href="dealer-login.html" class="sign-in-link">Sign In</a>
+      <a href="dealer-locator.html" class="btn-header-find">Find a Dealer</a>
+      <a href="window-treatment-dealers.html" class="btn-header-partner">Become a Dealer</a>
     </div>
     <div class="header-rule" aria-hidden="true"></div>
   </header>
@@ -1598,13 +1640,15 @@
   </section>
   <section id="lead-times" class="sh-section sh-section--raised" aria-labelledby="lead-times-title">
     <div class="container">
-      <div class="sh-head"><h2 class="section-headline" id="lead-times-title">Lead Times and Warranty</h2><p class="lead-text">What to tell your customer before they order.</p></div>
+      <div class="sh-head"><h2 class="section-headline" id="lead-times-title">Lead Times and Warranty</h2><p class="lead-text">How long your order takes and how it&rsquo;s covered.</p></div>
       <table class="sh-table">
         <caption class="visually-hidden">Outdoor shade lead time and warranty</caption>
         <thead><tr><th scope="col">Product or Coverage</th><th scope="col">What to Expect</th></tr></thead>
         <tbody>
           <tr><th scope="row">Outdoor Shades</th><td>6&ndash;8 Week Lead Time</td></tr>
-          <tr><th scope="row">Warranty</th><td><span class="sh-confirm">To Be Confirmed</span></td></tr>
+          <tr><th scope="row">Hardware Warranty</th><td>Limited Lifetime</td></tr>
+          <tr><th scope="row">Fabric Warranty</th><td>8 Years</td></tr>
+          <tr><th scope="row">Motor Warranty</th><td>5 Years</td></tr>
         </tbody>
       </table>
     </div>
@@ -1612,16 +1656,17 @@
   </div>
 
   <section class="showroom-band">
-    <div class="media"><img src="images/juice/juice-b993d7c7-12.jpg" alt="Display of wood shutter finishes beside a consultation table"><span class="standin-tag">Stand-In: Your Showroom Photo</span></div>
+    <div class="media sr-slides" role="region" aria-roledescription="carousel" aria-label="Showroom photos"><img class="sr-slide is-active" src="images/showroom/showroom-shade-wall.webp" alt="Showroom wall of shade and blind samples, with plantation shutters on a door in the back" width="1448" height="1086" data-i="0"><img class="sr-slide" src="images/showroom/showroom-sample-books.webp" alt="Sample books for honeycomb shades and fabric blinds on a consultation table" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="1"><img class="sr-slide" src="images/showroom/showroom-light-display.webp" alt="Three lit display windows showing honeycomb, sheerview and banded shades" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="2"><img class="sr-slide" src="images/showroom/showroom-roller-samples.webp" alt="Display windows next to a rack of roller shade samples" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="3"><img class="sr-slide" src="images/showroom/showroom-outdoor-shade.webp" alt="Outdoor shade on a wood frame display, with plantation shutters in the back" width="1448" height="1086" loading="lazy" aria-hidden="true" data-i="4"><div class="sr-bar"><div class="sr-thumbs"><button type="button" class="sr-thumb" aria-label="Show photo 1 of 5" aria-current="true"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-shade-wall.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 2 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-sample-books.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 3 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-light-display.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 4 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-roller-samples.webp" alt="" loading="lazy"></button><button type="button" class="sr-thumb" aria-label="Show photo 5 of 5"><span class="sr-progress" aria-hidden="true"></span><img src="images/showroom/showroom-outdoor-shade.webp" alt="" loading="lazy"></button></div><button type="button" class="sr-btn sr-play" aria-label="Pause slideshow"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><rect x="7" y="6" width="3.5" height="12" rx="1"></rect><rect x="13.5" y="6" width="3.5" height="12" rx="1"></rect></svg></button></div><span class="sr-live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></span></div>
     <div class="showroom-content">
       <h2 class="section-headline">Visit Our Showroom and Factory</h2>
-      <p class="showroom-text">Come see our products where we make them, in Walnut,&nbsp;California.</p>
+      <p class="showroom-text">Open to Onyx dealers and businesses interested in becoming one. See our products where we make them, in Walnut,&nbsp;California.</p>
       <ul class="showroom-list">
         <li><h3>Light Display</h3><p>View samples against a lit backdrop to see how light comes through.</p></li>
         <li><h3>Shutter Factory</h3><p>Watch how our shutters are manufactured.</p></li>
         <li><h3>Sample Books</h3><p>Browse our sample books in person.</p></li>
       </ul>
-      <a href="dealers.html" class="btn-arrow btn-primary">Schedule a Visit <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      <a href="window-treatment-dealers.html#visit" class="btn-arrow btn-primary">Schedule a Dealer Visit <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      <p class="showroom-note">Shopping for your home? Our showroom isn&rsquo;t open to the public. <a href="dealer-locator.html">Find a dealer</a> near you to see samples in person, or <a href="contact-us.html">contact us</a> with questions.</p>
     </div>
   </section>
   <section class="paths" aria-labelledby="paths-title">
@@ -1631,12 +1676,13 @@
         <div class="path-card" id="get-started">
           <h3 class="card-title">For Homeowners</h3>
           <p class="lead-text">Our outdoor shades are sold through local dealers. Find one near you for a quote and measurements.</p>
-          <a href="https://www.onyxshutters.com/dealer-locator" class="btn-arrow btn-primary">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <a href="dealer-locator.html" class="btn-arrow btn-primary">Find a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <p class="path-alt">Have a question first? <a href="contact-us.html">Contact us</a>.</p>
         </div>
         <div class="path-card" id="dealer-path">
           <h3 class="card-title">For Dealers</h3>
-          <p class="lead-text">Request samples, visit our showroom or sign up to carry Onyx outdoor shades.</p>
-          <a href="#contact-dealer" class="btn-arrow btn-primary">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+          <p class="lead-text">Visit our showroom or sign up to carry Onyx outdoor shades.</p>
+          <a href="window-treatment-dealers.html" class="btn-arrow btn-primary">Become a Dealer <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
         </div>
       </div>
     </div>
@@ -1651,7 +1697,7 @@
         <h3 class="footer-col-heading">Products</h3>
         <ul class="footer-links">
           <li><a href="shutters.html">Shutters</a></li>
-          <li><a href="indoor-shades.html">Indoor Shades</a></li>
+          <li><a href="shades.html">Indoor Shades</a></li>
           <li><a href="outdoor-shades.html" aria-current="page">Outdoor Shades</a></li>
         </ul>
       </div>
@@ -1659,18 +1705,20 @@
         <h3 class="footer-col-heading">Company</h3>
         <ul class="footer-links">
           <li><a href="index.html#why-onyx">Why Onyx</a></li>
-          <li><a href="index.html#faq">FAQ</a></li>
-          <li><a href="guides.html">Guides</a></li>
-          <li><a href="dealers.html">For Dealers</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="window-treatment-dealers.html">For Dealers</a></li>
         </ul>
       </div>
       <div>
         <h3 class="footer-col-heading">Connect</h3>
         <ul class="footer-links">
-          <li><a href="#get-started">Contact</a></li>
-          <li><a href="#instagram">Instagram</a></li>
-          <li><a href="#privacy">Privacy Policy</a></li>
-          <li><a href="#terms">Terms of Use</a></li>
+          <li><a href="contact-us.html">Contact</a></li>
+          <li><a href="https://www.facebook.com/onyxshuttersusa/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/onyxshutters/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.linkedin.com/company/onyx-shutters" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.youtube.com/@Onyx.Shutters" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
         </ul>
       </div>
     </div>
@@ -1680,7 +1728,7 @@
     </div>
 
     <div class="footer-legal">
-      <span>© 2025 Onyx. All Rights Reserved.</span>
+      <span>© 2026 Onyx. All Rights Reserved.</span>
       <span>Southern California Authorized Dealer Network</span>
       <span>Made in the USA</span>
     </div>
@@ -1764,5 +1812,56 @@
     })();
   </script>
 
+  <script>
+  (function () {
+    document.querySelectorAll('.sr-slides').forEach(function (box) {
+      var slides = box.querySelectorAll('.sr-slide'), thumbs = box.querySelectorAll('.sr-thumb'), play = box.querySelector('.sr-play'), live = box.querySelector('.sr-live');
+      var cur = 0, x0 = null, DELAY = 5000, timer = null, held = false, seen = false;
+      var paused = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var PAUSE_ICON = play.innerHTML, PLAY_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a.75.75 0 0 0 1.14.64l10.4-6.5a.75.75 0 0 0 0-1.28L9.14 4.86A.75.75 0 0 0 8 5.5z"></path></svg>';
+      function go(i, byUser) {
+        cur = (i + slides.length) % slides.length;
+        slides.forEach(function (s, k) { var on = k === cur; s.classList.toggle('is-active', on); if (on) { s.removeAttribute('aria-hidden'); s.loading = 'eager'; } else s.setAttribute('aria-hidden', 'true'); });
+        thumbs.forEach(function (t, k) { if (k === cur) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current'); });
+        slides[(cur + 1) % slides.length].loading = 'eager';
+        if (byUser) live.textContent = 'Photo ' + (cur + 1) + ' of ' + slides.length;
+        schedule(true);
+      }
+      var left = DELAY, started = 0;   // time left on the current photo, so a hold resumes instead of starting over
+      function schedule(restart) {
+        clearTimeout(timer);
+        if (started) { left -= Date.now() - started; started = 0; }
+        var running = !paused && seen && !document.hidden;
+        box.classList.toggle('is-held', held);
+        if (restart || !running) { left = DELAY; box.classList.remove('is-playing'); void box.offsetWidth; }
+        if (running) {
+          box.classList.add('is-playing');
+          if (!held) { started = Date.now(); timer = setTimeout(function () { go(cur + 1); }, Math.max(left, 0)); }
+        }
+      }
+      function setPaused(p) {
+        paused = p;
+        play.innerHTML = p ? PLAY_ICON : PAUSE_ICON;
+        play.setAttribute('aria-label', p ? 'Play slideshow' : 'Pause slideshow');
+        schedule(true);
+      }
+      play.addEventListener('click', function () { setPaused(!paused); });
+      thumbs.forEach(function (t, k) { t.addEventListener('click', function () { go(k, true); }); });
+      // hold while the pointer is on the thumbnails, or keyboard focus is in the slideshow
+      var bar = box.querySelector('.sr-bar');
+      bar.addEventListener('mouseenter', function () { held = true; schedule(); });
+      bar.addEventListener('mouseleave', function () { held = false; schedule(); });
+      box.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible')) { held = true; schedule(); } });
+      box.addEventListener('focusout', function (e) { if (!box.contains(e.relatedTarget) && held) { held = false; schedule(); } });
+      document.addEventListener('visibilitychange', function () { schedule(true); });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { var was = seen; seen = es[0].isIntersecting; if (seen !== was) schedule(true); }, { threshold: 0.25 }).observe(box);
+      else seen = true;
+      box.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { go(cur - 1, true); e.preventDefault(); } if (e.key === 'ArrowRight') { go(cur + 1, true); e.preventDefault(); } });
+      box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1), true); x0 = null; });
+      setPaused(paused);
+    });
+  })();
+  </script>
 </body>
 </html>
