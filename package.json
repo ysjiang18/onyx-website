@@ -1,0 +1,27 @@
+{
+  "name": "onyx-website",
+  "version": "1.0.0",
+  "description": "Onyx US website (Eleventy + TinaCMS)",
+  "scripts": {
+    "dev": "tinacms dev -c \"eleventy --serve\"",
+    "build": "node scripts/build.mjs",
+    "build:site": "eleventy",
+    "check": "python3 tools/compare.py"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "markdown-it": "^15.1.0",
+    "gray-matter": "^4.0.3",
+    "tinacms": "^3.15.2",
+    "@tinacms/cli": "^4.0.5"
+  },
+  "devDependencies": {
+    "cheerio": "^1.2.0",
+    "turndown": "^7.2.5"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,41 @@
+<footer class="site-footer container">
+<div class="footer-cols">
+<div>
+<p class="footer-tagline">{{ g.body.f6 | md | safe }}</p>
+</div>
+<div>
+<h3 class="footer-col-heading">{{ g.body.f7 | md | safe }}</h3>
+<ul class="footer-links">
+<li><a{% if navf["shutters.html"] %} aria-current="{{ navf["shutters.html"] }}"{% endif %} href="{{ root }}shutters.html">{{ g.body.f8 | md | safe }}</a></li>
+<li><a{% if navf["shades.html"] %} aria-current="{{ navf["shades.html"] }}"{% endif %} href="{{ root }}shades.html">{{ g.body.f9 | md | safe }}</a></li>
+<li><a{% if navf["outdoor-shades.html"] %} aria-current="{{ navf["outdoor-shades.html"] }}"{% endif %} href="{{ root }}outdoor-shades.html">{{ g.body.f10 | md | safe }}</a></li>
+</ul>
+</div>
+<div>
+<h3 class="footer-col-heading">{{ g.body.f11 | md | safe }}</h3>
+<ul class="footer-links">
+<li><a{% if navf["index.html#why-onyx"] %} aria-current="{{ navf["index.html#why-onyx"] }}"{% endif %} href='{{ "#why-onyx" if home else root + "index.html#why-onyx" }}'>{{ g.body.f12 | md | safe }}</a></li>
+<li><a{% if navf["faq.html"] %} aria-current="{{ navf["faq.html"] }}"{% endif %} href="{{ root }}faq.html">{{ g.body.f13 | md | safe }}</a></li>
+<li><a{% if navf["blog.html"] %} aria-current="{{ navf["blog.html"] }}"{% endif %} href="{{ root }}blog.html">{{ g.body.f14 | md | safe }}</a></li>
+<li><a{% if navf["window-treatment-dealers.html"] %} aria-current="{{ navf["window-treatment-dealers.html"] }}"{% endif %} href="{{ root }}window-treatment-dealers.html">{{ g.body.f15 | md | safe }}</a></li>
+</ul>
+</div>
+<div>
+<h3 class="footer-col-heading">{{ g.body.f16 | md | safe }}</h3>
+<ul class="footer-links">
+<li><a{% if navf["contact-us.html"] %} aria-current="{{ navf["contact-us.html"] }}"{% endif %} href="{{ root }}contact-us.html">{{ g.body.f17 | md | safe }}</a></li>
+<li><a{% if navf["https://www.facebook.com/onyxshuttersusa/"] %} aria-current="{{ navf["https://www.facebook.com/onyxshuttersusa/"] }}"{% endif %} href="https://www.facebook.com/onyxshuttersusa/" rel="noopener" target="_blank">{{ g.body.f18 | md | safe }}</a></li>
+<li><a{% if navf["https://www.instagram.com/onyxshutters/"] %} aria-current="{{ navf["https://www.instagram.com/onyxshutters/"] }}"{% endif %} href="https://www.instagram.com/onyxshutters/" rel="noopener" target="_blank">{{ g.body.f19 | md | safe }}</a></li>
+<li><a{% if navf["https://www.linkedin.com/company/onyx-shutters"] %} aria-current="{{ navf["https://www.linkedin.com/company/onyx-shutters"] }}"{% endif %} href="https://www.linkedin.com/company/onyx-shutters" rel="noopener" target="_blank">{{ g.body.f20 | md | safe }}</a></li>
+<li><a{% if navf["https://www.youtube.com/@Onyx.Shutters"] %} aria-current="{{ navf["https://www.youtube.com/@Onyx.Shutters"] }}"{% endif %} href="https://www.youtube.com/@Onyx.Shutters" rel="noopener" target="_blank">{{ g.body.f21 | md | safe }}</a></li>
+<li><a{% if navf["privacy-policy.html"] %} aria-current="{{ navf["privacy-policy.html"] }}"{% endif %} href="{{ root }}privacy-policy.html">{{ g.body.f22 | md | safe }}</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-logo">
+<a{% if navf["index.html"] %} aria-current="{{ navf["index.html"] }}"{% endif %} href="{{ root }}index.html" style="display:inline-block"><img alt="{{ g.body.f24 }}" height="119" src="{{ root }}{{ g.body.f23 | asset }}" width="322"/></a>
+</div>
+<div class="footer-legal">
+{{ g.body.f25 | safe }}
+</div>
+</footer>

@@ -1,0 +1,24 @@
+<header class="site-header">
+<div class="header-left">
+<a class="wordmark"{% if navh["index.html"] %} aria-current="{{ navh["index.html"] }}"{% endif %} href="{{ root }}index.html"><img alt="{{ g.body.f2 }}" height="119" src="{{ root }}{{ g.body.f1 | asset }}" width="322"/></a>
+<button aria-controls="main-nav" aria-expanded="false" aria-label="Menu" class="mobile-menu-toggle"><svg aria-hidden="true" class="menu-icon" focusable="false" height="24" viewbox="0 0 24 24" width="24"><path class="menu-icon__top" d="M4 7h16"></path><path class="menu-icon__mid" d="M4 12h16"></path><path class="menu-icon__bot" d="M4 17h16"></path></svg></button>
+<nav aria-label="Primary" class="main-nav" id="main-nav">
+<a{% if navh["shutters.html"] %} aria-current="{{ navh["shutters.html"] }}"{% endif %} href="{{ root }}shutters.html">{{ g.main_nav.f1 | md | safe }}</a>
+<a{% if navh["shades.html"] %} aria-current="{{ navh["shades.html"] }}"{% endif %} href="{{ root }}shades.html">{{ g.main_nav.f2 | md | safe }}</a>
+<a{% if navh["outdoor-shades.html"] %} aria-current="{{ navh["outdoor-shades.html"] }}"{% endif %} href="{{ root }}outdoor-shades.html">{{ g.main_nav.f3 | md | safe }}</a>
+<a{% if navh["index.html#why-onyx"] %} aria-current="{{ navh["index.html#why-onyx"] }}"{% endif %} href='{{ "#why-onyx" if home else root + "index.html#why-onyx" }}'>{{ g.main_nav.f4 | md | safe }}</a>
+<a{% if navh["faq.html"] %} aria-current="{{ navh["faq.html"] }}"{% endif %} href="{{ root }}faq.html">{{ g.main_nav.f5 | md | safe }}</a>
+<a{% if navh["blog.html"] %} aria-current="{{ navh["blog.html"] }}"{% endif %} href="{{ root }}blog.html">{{ g.main_nav.f6 | md | safe }}</a>
+<a{% if navh["contact-us.html"] %} aria-current="{{ navh["contact-us.html"] }}"{% endif %} href="{{ root }}contact-us.html">{{ g.main_nav.f7 | md | safe }}</a>
+<a class="nav-find"{% if navh["dealer-locator.html"] %} aria-current="{{ navh["dealer-locator.html"] }}"{% endif %} href="{{ root }}dealer-locator.html">{{ g.main_nav.f8 | md | safe }}</a>
+<a class="nav-partner"{% if navh["window-treatment-dealers.html"] %} aria-current="{{ navh["window-treatment-dealers.html"] }}"{% endif %} href="{{ root }}window-treatment-dealers.html">{{ g.main_nav.f9 | md | safe }}</a>
+<a class="nav-sign-in"{% if navh["dealer-login.html"] %} aria-current="{{ navh["dealer-login.html"] }}"{% endif %} href="{{ root }}dealer-login.html">{{ g.main_nav.f10 | md | safe }}</a>
+</nav>
+</div>
+<div class="header-right">
+<a class="sign-in-link"{% if navh["dealer-login.html"] %} aria-current="{{ navh["dealer-login.html"] }}"{% endif %} href="{{ root }}dealer-login.html">{{ g.body.f3 | md | safe }}</a>
+<a class="btn-header-find"{% if navh["dealer-locator.html"] %} aria-current="{{ navh["dealer-locator.html"] }}"{% endif %} href="{{ root }}dealer-locator.html">{{ g.body.f4 | md | safe }}</a>
+<a class="btn-header-partner"{% if navh["window-treatment-dealers.html"] %} aria-current="{{ navh["window-treatment-dealers.html"] }}"{% endif %} href="{{ root }}window-treatment-dealers.html">{{ g.body.f5 | md | safe }}</a>
+</div>
+<div aria-hidden="true" class="header-rule"></div>
+</header>

@@ -1,0 +1,17 @@
+{
+  "question": "What Warranty Comes With Onyx Products?",
+  "answer": "Onyx shutters have a limited lifetime warranty on parts and 5 years on paint. Indoor shades have 8 years on fabric and 5 years on motors. Outdoor shades have a limited lifetime warranty on hardware, 8 years on fabric and 5 years on motors. We also offer 20-year parts support. See the full [shutter](shutters.html#lead-times), [indoor shade](shades.html#lead-times) and [outdoor shade](outdoor-shades.html#lead-times) warranty details.",
+  "audience": [
+    "homeowners",
+    "dealers"
+  ],
+  "topic": "Lead Times, Warranty and Our Factory",
+  "onFaqPage": true,
+  "faqPageOrder": 15,
+  "pages": [
+    {
+      "page": "index",
+      "position": 6
+    }
+  ]
+}

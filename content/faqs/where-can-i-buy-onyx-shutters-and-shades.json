@@ -1,0 +1,16 @@
+{
+  "question": "Where Can I Buy Onyx Shutters and Shades?",
+  "answer": "Onyx shutters and shades are sold only through authorized dealers in Southern California, who handle the consultation, measuring and installation. Onyx doesn’t sell directly to homeowners. [Find a Dealer](dealer-locator.html) near you.",
+  "audience": [
+    "homeowners"
+  ],
+  "topic": "Buying and Pricing",
+  "onFaqPage": true,
+  "faqPageOrder": 1,
+  "pages": [
+    {
+      "page": "index",
+      "position": 1
+    }
+  ]
+}

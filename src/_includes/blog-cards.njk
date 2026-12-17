@@ -1,0 +1,8 @@
+{% for r in articles %}      <article class="article-card" data-topics="{{ r.topics | join(' ') }}">
+        <div class="article-meta"><span>{{ r.category }}</span><span>{{ r.date | cardDate }}</span></div>
+        <a class="article-photo" href="blog/shutter-shade-blog-1/{{ r.slug }}.html" tabindex="-1" aria-hidden="true"><img src="{{ r.cover | asset }}" alt="" loading="lazy"></a>
+        <h3 class="article-title"><a href="blog/shutter-shade-blog-1/{{ r.slug }}.html">{{ r.cardTitle or r.title }}</a></h3>
+        <p class="article-excerpt lead-text">{{ r.excerpt }}</p>
+        <a class="article-link" href="blog/shutter-shade-blog-1/{{ r.slug }}.html">{{ g.blog.readArticle }} <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+      </article>
+{% endfor %}

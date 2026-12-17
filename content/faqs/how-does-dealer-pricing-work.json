@@ -1,0 +1,16 @@
+{
+  "question": "How Does Dealer Pricing Work?",
+  "answer": "Every Onyx order is custom, so pricing depends on the product and options. You’ll get dealer pricing once you’re approved.",
+  "audience": [
+    "dealers"
+  ],
+  "topic": "Becoming a Dealer",
+  "onFaqPage": true,
+  "faqPageOrder": 19,
+  "pages": [
+    {
+      "page": "window-treatment-dealers",
+      "position": 2
+    }
+  ]
+}

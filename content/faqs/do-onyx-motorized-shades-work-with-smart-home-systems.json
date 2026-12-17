@@ -1,0 +1,17 @@
+{
+  "question": "Do Onyx Motorized Shades Work With Smart Home Systems?",
+  "answer": "Yes. Onyx motorized shades work with Apple Home, Amazon Alexa and Google Home. Motorized shades come with a 5-year motor warranty.",
+  "audience": [
+    "homeowners",
+    "dealers"
+  ],
+  "topic": "Indoor Shades",
+  "onFaqPage": true,
+  "faqPageOrder": 12,
+  "pages": [
+    {
+      "page": "shades",
+      "position": 4
+    }
+  ]
+}

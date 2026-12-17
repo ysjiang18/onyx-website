@@ -1,0 +1,16 @@
+{
+  "question": "How Much Do Onyx Shutters and Shades Cost?",
+  "answer": "Every Onyx shutter and shade is custom made to order, so the price depends on what you choose: the product, material, size, color and options like motorization. [A local Onyx dealer](dealer-locator.html) can measure your windows and give you a quote.",
+  "audience": [
+    "homeowners"
+  ],
+  "topic": "Buying and Pricing",
+  "onFaqPage": true,
+  "faqPageOrder": 2,
+  "pages": [
+    {
+      "page": "index",
+      "position": 2
+    }
+  ]
+}

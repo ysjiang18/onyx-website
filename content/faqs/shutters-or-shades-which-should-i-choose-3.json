@@ -1,0 +1,15 @@
+{
+  "question": "Shutters or Shades: Which Should I Choose?",
+  "answer": "Shutters are rigid panels with tilting louvers. They’re the more permanent, long-lasting choice and give windows a built-in, architectural look. Shades are fabric that rolls or folds up, with more options for light control, color and motorization. Choose [shutters](shutters.html) for durability and a classic look, and shades for softer light and more styles.",
+  "audience": [
+    "homeowners"
+  ],
+  "topic": "Shutters",
+  "onFaqPage": false,
+  "pages": [
+    {
+      "page": "shades",
+      "position": 1
+    }
+  ]
+}

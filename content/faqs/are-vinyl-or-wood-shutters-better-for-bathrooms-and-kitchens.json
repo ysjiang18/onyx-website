@@ -1,0 +1,16 @@
+{
+  "question": "Are Vinyl or Wood Shutters Better for Bathrooms and Kitchens?",
+  "answer": "Polyvinyl shutters are the better choice for bathrooms, kitchens and other humid rooms. They won’t fade, warp or crack, and they wipe clean. Wood shutters like basswood and sycamore are best in dry rooms such as bedrooms and living rooms.",
+  "audience": [
+    "homeowners"
+  ],
+  "topic": "Shutters",
+  "onFaqPage": true,
+  "faqPageOrder": 7,
+  "pages": [
+    {
+      "page": "shutters",
+      "position": 4
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+node_modules/
+_site/
+public/admin/
+tina/__generated__/
+.env
+.DS_Store

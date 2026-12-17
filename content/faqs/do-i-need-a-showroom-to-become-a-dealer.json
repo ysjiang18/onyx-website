@@ -1,0 +1,16 @@
+{
+  "question": "Do I Need a Showroom to Become a Dealer?",
+  "answer": "No. You don’t need a showroom to become an Onyx dealer.",
+  "audience": [
+    "dealers"
+  ],
+  "topic": "Becoming a Dealer",
+  "onFaqPage": true,
+  "faqPageOrder": 18,
+  "pages": [
+    {
+      "page": "window-treatment-dealers",
+      "position": 1
+    }
+  ]
+}

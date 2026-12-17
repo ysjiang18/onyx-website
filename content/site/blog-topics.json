@@ -1,0 +1,28 @@
+{
+  "topics": [
+    {
+      "key": "shutters",
+      "label": "Shutters"
+    },
+    {
+      "key": "shades",
+      "label": "Shades"
+    },
+    {
+      "key": "buying-guides",
+      "label": "Buying Guides"
+    },
+    {
+      "key": "design-style",
+      "label": "Design & Style"
+    },
+    {
+      "key": "care-cleaning",
+      "label": "Care & Cleaning"
+    },
+    {
+      "key": "for-dealers",
+      "label": "For Dealers"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+  <main class="art container">
+    <a class="art-back" href="{{ root }}blog.html"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="20" y1="12" x2="4" y2="12"></line><polyline points="10 6 4 12 10 18"></polyline></svg>{{ g.blog.backToBlog }}</a>
+    <article>
+      <header class="art-head">
+        <p class="art-meta"><span class="art-cat">{{ a.category }}</span><span>{{ a.date | cardDate }}</span><span>{{ a.minutes }} {{ g.blog.minRead }}</span></p>
+        <h1>{{ a.title }}</h1>
+        <p class="art-dek">{{ a.excerpt }}</p>
+      </header>
+      {% if a.coverWide %}<figure class="art-hero art-hero--full"><img src="{{ root }}{{ a.cover | asset }}" alt="{{ a.coverAlt }}"{% if a.coverWidth %} width="{{ a.coverWidth }}"{% endif %}{% if a.coverHeight %} height="{{ a.coverHeight }}"{% endif %}></figure>{% else %}<figure class="art-hero"><img src="{{ root }}{{ a.cover | asset }}" alt="{{ a.coverAlt }}"></figure>{% endif %}
+      <div class="art-layout{% if a.toc.length < 3 %} art-layout--solo{% endif %}">
+        <div class="art-body">
+{% if a.toc.length >= 3 %}<details class="art-mtoc"><summary>{{ g.blog.onThisPage }}</summary><ol>{% for h in a.toc %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>{% endfor %}</ol></details>{% endif %}
+{{ a.html | safe }}
+          <p class="art-topics"><span>{{ g.blog.topicsLabel }}</span>{% for t in a.topics %}<a href="{{ root }}blog.html?topic={{ t }}">{{ topicName(t) }}</a>{% endfor %}</p>
+        </div>
+        {% if a.toc.length >= 3 %}<nav class="art-toc" aria-label="{{ g.blog.onThisPage }}"><p>{{ g.blog.onThisPage }}</p><ol>{% for h in a.toc %}<li><a href="#{{ h.id }}">{{ h.text }}</a></li>{% endfor %}</ol></nav>{% endif %}
+      </div>
+    </article>
+    <section class="art-next" aria-labelledby="art-next-title">
+      <h2 id="art-next-title">{{ g.blog.keepReading }}</h2>
+      <div class="insights-grid">{% for r in a.related %}
+        <article class="article-card">
+          <div class="article-meta"><span>{{ r.category }}</span><span>{{ r.date | cardDate }}</span></div>
+          <a class="article-photo" href="{{ r.slug }}.html" tabindex="-1" aria-hidden="true"><img src="{{ root }}{{ r.cover | asset }}" alt="" loading="lazy"></a>
+          <h3 class="article-title"><a href="{{ r.slug }}.html">{{ r.title }}</a></h3>
+          <p class="article-excerpt lead-text">{{ r.excerpt }}</p>
+          <a class="article-link" href="{{ r.slug }}.html">{{ g.blog.readArticle }} <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="12" x2="20" y2="12"></line><polyline points="14 6 20 12 14 18"></polyline></svg></a>
+        </article>{% endfor %}
+      </div>
+    </section>
+  </main>

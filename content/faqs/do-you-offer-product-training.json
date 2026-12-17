@@ -1,0 +1,16 @@
+{
+  "question": "Do You Offer Product Training?",
+  "answer": "Yes. After you’re approved, we’ll walk you through our shutters and shades and answer your questions.",
+  "audience": [
+    "dealers"
+  ],
+  "topic": "Becoming a Dealer",
+  "onFaqPage": true,
+  "faqPageOrder": 20,
+  "pages": [
+    {
+      "page": "window-treatment-dealers",
+      "position": 4
+    }
+  ]
+}
