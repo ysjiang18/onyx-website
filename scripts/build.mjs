@@ -10,8 +10,9 @@ if (process.env.TINA_CLIENT_ID && process.env.TINA_TOKEN) {
 }
 run('npx @11ty/eleventy');
 
-// Netlify sets CONTEXT. Keep staging and deploy previews out of search results.
-if (process.env.CONTEXT && process.env.CONTEXT !== 'production') {
+// Netlify sets CONTEXT. Keep staging and deploy previews out of search results, and keep the
+// whole site hidden while NOINDEX is "true" (remove that variable in Netlify at launch).
+if ((process.env.CONTEXT && process.env.CONTEXT !== 'production') || process.env.NOINDEX === 'true') {
   fs.writeFileSync('_site/_headers', '/*\n  X-Robots-Tag: noindex\n');
-  console.log(`Added noindex for the ${process.env.CONTEXT} build.`);
+  console.log(`Added noindex for the ${process.env.CONTEXT || 'local'} build.`);
 }

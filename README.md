@@ -43,6 +43,8 @@ Connect the repo, then add two environment variables: `TINA_CLIENT_ID` and `TINA
 
 Without the two variables the site still builds; only `/admin` is skipped.
 
+Until launch, also add `NOINDEX` = `true`. It keeps the whole site out of search results so the preview doesn't compete with onyxshutters.com. Delete it on launch day.
+
 ### 3. Staging and publishing
 
 Edits in TinaCMS save to the `staging` branch, not straight to the live site.
@@ -119,6 +121,7 @@ Already set in `netlify.toml` and `vercel.json`:
 - [ ] Restyle the portal sign-in at admin.onyxshutters.com to match the dealer-login page, then point the header Sign In links to https://admin.onyxshutters.com.
 - [ ] Set the Privacy Policy's effective date to the launch day.
 - [ ] Set up Tina Cloud and the two environment variables, then make a test edit in `/admin`.
+- [ ] Delete the `NOINDEX` variable in Netlify so search engines can index the site.
 
 ## Shade colors
 
