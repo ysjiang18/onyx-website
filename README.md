@@ -21,7 +21,7 @@ Text fields marked "Supports **bold**, _italic_ and [links](page.html)" use Mark
 
 ### What needs a developer
 
-- Adding a new section, card or row to a page (existing text and photos are editable, but the layout is fixed).
+- Adding a new section, card or row to a page (existing text and photos are editable, but the layout is fixed). The feature chips on the Indoor Shades cards are the exception: add, remove and reorder those in TinaCMS.
 - Text that a script writes on the page, such as Find a Dealer messages, form error messages and the shade fabric and color lists.
 - Link destinations on buttons and menu items.
 
@@ -56,6 +56,25 @@ Netlify then keeps a private preview at `staging--<your-site>.netlify.app`, whic
 
 **To publish,** open a pull request from `staging` into `main` on GitHub and merge it. The live site updates in about a minute.
 
+### Safety checks
+
+Every build ends with a site check (`scripts/check-site.mjs`). If it finds a problem, Netlify marks the deploy as failed and keeps the last good version online. The end of the deploy log lists each problem in plain words. It checks that:
+
+- every page and article was built
+- no page shows "undefined" or other leftover code, and no image is blank or missing
+- every link to another page or section on the site works
+- the menu, footer, forms and dealer search are in place
+
+### Comparing pages before and after a change
+
+Run these before a big code change goes to staging. They list every page that would change, and what changed on it:
+
+```bash
+npm run compare            # your changes against your last commit
+npm run compare -- main    # your current files against the live version
+npm run check              # run the safety checks by hand
+```
+
 ### Running it locally
 
 ```bash
@@ -78,7 +97,8 @@ Locally, TinaCMS saves straight to the files in `content/`, with no sign-in. Com
 | `public/` | Images and the Find a Dealer ZIP and city data, copied to the site as is |
 | `tina/config.ts` | The TinaCMS editor setup |
 | `eleventy.config.js` | Build setup: Markdown, FAQ placement, blog list and related articles |
-| `tools/` | `compare.py` checks a build against a saved copy of the site. `migration/` has the one-time scripts that converted the static HTML |
+| `scripts/` | The build, the safety checks and the before/after comparison |
+| `tools/` | `compare.py` checks a build against a saved copy of the original static site. Don't rerun `make_tina_config.py`: it would erase later changes to `tina/config.ts`. `migration/` has the one-time scripts that converted the static HTML |
 
 ## Pages
 

@@ -101,6 +101,8 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter('md', md);
   eleventyConfig.addFilter('asset', (p) => String(p || '').replace(/^\/+/, ''));
+  // Drops blank entries from a Tina list, so an empty chip never shows on the page
+  eleventyConfig.addFilter('filled', (list) => (Array.isArray(list) ? list : []).filter((v) => String(v ?? '').trim()));
   eleventyConfig.addFilter('cardDate', (iso) => { const [y, m, d] = String(iso).split('-').map(Number); return `${MONTHS[m - 1]} ${d}, ${y}`; });
   eleventyConfig.addFilter('audKeys', (aud) => (aud || []).map((a) => (a === 'dealers' ? 'dealer' : 'home')).join(' '));
 
