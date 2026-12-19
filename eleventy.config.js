@@ -75,8 +75,9 @@ function loadArticles() {
     const words = html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
     // site-root paths ("/images/x.webp", "/shutters.html") become relative, like the rest of the site
     html = html.replace(/(src|href)="\/(?!\/)/g, '$1="../../');
-    const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : String(data.date);
-    return { ...data, date, slug, html, toc, minutes: Math.max(1, pyRound(words / 225)) };
+    // Tina can save an article with fields left blank, so give every field a safe default
+    const date = data.date instanceof Date ? data.date.toISOString().slice(0, 10) : (data.date ? String(data.date) : new Date().toISOString().slice(0, 10));
+    return { ...data, topics: data.topics || [], cover: data.cover || '/images/site/shutters-hero.webp', keywords: data.keywords || [], category: data.category || '', excerpt: data.excerpt || '', date, slug, html, toc, minutes: Math.max(1, pyRound(words / 225)) };
   });
   arts.sort((a, b) => (a.order ?? 999) - (b.order ?? 999) || b.date.localeCompare(a.date));
   arts.forEach((a, k) => { a.related = [1, 2, 3].map((n) => arts[(k + n) % arts.length]); });
