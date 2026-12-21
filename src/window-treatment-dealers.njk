@@ -2077,8 +2077,10 @@
           });
         }
         var comp = form.querySelector('[data-company]');
-        var req = c.indexOf('sample') > -1 || c.indexOf('dealer') > -1;
+        // Showroom visits are for dealers only, so a company name is required for them too.
+        var req = c.indexOf('sample') > -1 || c.indexOf('dealer') > -1 || c.indexOf('visit') > -1;
         comp.required = req;
+        comp.toggleAttribute('data-visit-only', c.indexOf('visit') > -1 && c.indexOf('dealer') < 0);
         form.querySelector('[data-company-optional]').hidden = req;
       }
 
@@ -2101,6 +2103,7 @@
         scope.querySelectorAll('[aria-invalid]').forEach(function (f) { f.removeAttribute('aria-invalid'); f.removeAttribute('aria-describedby'); f.classList.remove('is-invalid'); });
       }
       function message(f) {
+        if (f.hasAttribute('data-visit-only') && !f.value.trim()) return 'Enter your company name. Showroom visits are for dealers only.';
         if (f.validity.customError) return 'Choose a weekday. The showroom is open Monday to Friday.';
         if (f.type === 'file') return 'Upload your resale certificate.';
         if (f.type === 'radio' || f.type === 'checkbox') return 'Choose an option.';

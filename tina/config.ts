@@ -70,6 +70,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "dealers", label: "Dealers", list: true,
+        description: "Appears in: the search results and map on Find a Dealer.",
         ui: { itemProps: (item) => ({ label: item?.name }) },
         fields: [
           { type: "number", name: "id", label: "ID", description: "A unique number for each dealer." },
@@ -95,14 +96,15 @@ export default defineConfig({
     ui: { allowedActions: { create: false, delete: false } },
     fields: [
       {
-        type: "object", name: "body", label: "Shutters",
+        type: "object", name: "body", label: "Footer, logo and header buttons",
+        description: "Appears in: every page. The footer, the logo, and the Sign In and dealer buttons at the top right.",
         fields: [
           { type: "image", name: "f1", label: "Image: onyx-logo.svg" },
           { type: "string", name: "f2", label: "Image description: Onyx home" },
           { type: "string", name: "f3", label: "Link text: Sign In", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f4", label: "Link text: Find a Dealer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f5", label: "Link text: Become a Dealer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f6", label: "Text: The New Standard inWindow Coverings", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "Text: The New Standard in Window Coverings", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f7", label: "Subheading: Products", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f8", label: "Link text: Shutters", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f9", label: "Link text: Indoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -125,7 +127,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "main_nav", label: "Main nav",
+        type: "object", name: "main_nav", label: "Main menu links",
+        description: "Appears in: the menu at the top of every page.",
         fields: [
           { type: "string", name: "f1", label: "Link text: Shutters", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Link text: Indoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -141,6 +144,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "blog", label: "Blog labels",
+        description: "Appears in: the Blog page and every article, such as \"Read article\" and the reading time.",
         fields: [
           { type: "string", name: "backToBlog", label: "Back link" },
           { type: "string", name: "onThisPage", label: "Contents heading" },
@@ -163,6 +167,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "topics", label: "Topics", list: true,
+        description: "Appears in: the topic filters on the Blog page and the topic links on articles.",
         ui: { itemProps: (item) => ({ label: item?.label }) },
         fields: [
           { type: "string", name: "key", label: "Key (used in links, no spaces)" },
@@ -182,7 +187,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "hero_slides", label: "Hero slideshow text", list: true,
-        description: "One entry per slide, in the same order as the slideshow photos.",
+        description: "Appears in: the top of the Home page. One entry per slide, in the same order as the slideshow photos.",
         ui: { itemProps: (item) => ({ label: `${item?.line1 || ""} ${item?.line2 || ""}` }) },
         fields: [
           { type: "string", name: "line1", label: "Headline, first line" },
@@ -192,6 +197,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -201,6 +207,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "stage_title", label: "Hero photos and buttons",
+        description: "Appears in: the top of the Home page. The slideshow photos, the two buttons and the three product links.",
         fields: [
           { type: "image", name: "f1", label: "Image: juice-b993d7c7-11.jpg" },
           { type: "string", name: "f2", label: "Image description: Warm wood shutters glowing across a livi" },
@@ -221,6 +228,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "why_strip_title", label: "The Onyx Advantage",
+        description: "Appears in: the strip right under the slideshow.",
         fields: [
           { type: "string", name: "f1", label: "Heading: The Onyx Advantage", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Subheading: Family-Owned", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -232,13 +240,15 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "paths_title", label: "Discover the Onyx Difference Today.",
+        type: "object", name: "paths_title", label: "Discover the Onyx Difference: heading",
+        description: "Appears in: above the two cards for homeowners and dealers.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Discover the Onyx Difference Today.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "get_started", label: "For Homeowners",
+        type: "object", name: "get_started", label: "Discover the Onyx Difference: For Homeowners card",
+        description: "Appears in: the homeowner card under \"Discover the Onyx Difference Today.\"",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Homeowners", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Onyx sells only through authorized dealers, who ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -247,7 +257,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "dealer_path", label: "For Dealers",
+        type: "object", name: "dealer_path", label: "Discover the Onyx Difference: For Dealers card",
+        description: "Appears in: the dealer card under \"Discover the Onyx Difference Today.\"",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Dealers", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Become a dealer today to bring Onyx custom shutt...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -255,18 +266,19 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "shutters", label: "Shutters",
+        type: "object", name: "shutters", label: "Shutters: text, material buttons and facts",
+        description: "Appears in: the Shutters section. The heading, the four material buttons and the facts row.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Shutters", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Custom shutters with mortise-and-tenon construct...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "image", name: "f3", label: "Image: shutter-basswood.webp" },
-          { type: "string", name: "f4", label: "Text: Premium BasswoodA timeless classic with natural ...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "Text: Premium Basswood A timeless classic with natu...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f5", label: "Image: shutter-sycamore.webp" },
-          { type: "string", name: "f6", label: "Text: SycamoreA sustainable wood available at competit...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "Text: Sycamore A sustainable wood available at comp...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f7", label: "Image: shutter-us-polyvinyl.webp" },
-          { type: "string", name: "f8", label: "Text: Polyvinyl USA MadeIdeal for moisture-prone space...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f8", label: "Text: Polyvinyl USA Made Ideal for moisture-prone s...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f9", label: "Image: shutter-mdf-hybrid.webp" },
-          { type: "string", name: "f10", label: "Text: MDF HybridOur signature engineered blend, develo...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f10", label: "Text: MDF Hybrid Our signature engineered blend, de...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f11", label: "Subheading: Features and Options", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f12", label: "Term: Materials", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f13", label: "Detail: 4", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -282,7 +294,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "mat_basswood", label: "Mat basswood",
+        type: "object", name: "mat_basswood", label: "Shutters: Premium Basswood photo and caption",
+        description: "Appears in: the Shutters section, when Premium Basswood is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shutter-basswood.webp" },
           { type: "string", name: "f2", label: "Image description: White basswood shutters beside a sofa" },
@@ -290,7 +303,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "mat_sycamore", label: "Mat sycamore",
+        type: "object", name: "mat_sycamore", label: "Shutters: Sycamore photo and caption",
+        description: "Appears in: the Shutters section, when Sycamore is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shutter-sycamore.webp" },
           { type: "string", name: "f2", label: "Image description: Sycamore shutters in a bright living roo" },
@@ -298,7 +312,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "mat_us_polyvinyl", label: "Mat us polyvinyl",
+        type: "object", name: "mat_us_polyvinyl", label: "Shutters: Polyvinyl photo and caption",
+        description: "Appears in: the Shutters section, when Polyvinyl is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shutter-us-polyvinyl.webp" },
           { type: "string", name: "f2", label: "Image description: White shutters on tall windows and a Fre" },
@@ -306,7 +321,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "mat_mdf", label: "Mat mdf",
+        type: "object", name: "mat_mdf", label: "Shutters: MDF Hybrid photo and caption",
+        description: "Appears in: the Shutters section, when MDF Hybrid is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shutter-mdf-hybrid.webp" },
           { type: "string", name: "f2", label: "Image description: Dark shutters on a charcoal paneled wall" },
@@ -314,22 +330,23 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "indoor_shades", label: "Indoor Shades",
+        type: "object", name: "indoor_shades", label: "Indoor Shades: text, style buttons and facts",
+        description: "Appears in: the Indoor Shades section. The heading, the six style buttons and the facts row.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Indoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: 400+ fabric and color combinations.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "image", name: "f3", label: "Image: shade-roller.webp" },
-          { type: "string", name: "f4", label: "Text: RollerTimeless and streamlined, with smooth oper...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "Text: Roller Timeless and streamlined, with smooth...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f5", label: "Image: shade-zebra.webp" },
-          { type: "string", name: "f6", label: "Text: Dual / ZebraAlternating sheer and solid bands fo...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "Text: Dual / Zebra Alternating sheer and solid band...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f7", label: "Image: shade-honeycomb.webp" },
-          { type: "string", name: "f8", label: "Text: HoneycombAir-trapping cells add insulation and h...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f8", label: "Text: Honeycomb Air-trapping cells add insulation a...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f9", label: "Image: shade-sheerview.webp" },
-          { type: "string", name: "f10", label: "Text: SheerviewSoft fabric vanes between sheer layers ...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f10", label: "Text: Sheerview Soft fabric vanes between sheer lay...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f11", label: "Image: shade-sunscreen.webp" },
-          { type: "string", name: "f12", label: "Text: SunscreenCuts glare and heat while keeping your ...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f12", label: "Text: Sunscreen Cuts glare and heat while keeping y...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f13", label: "Image: shade-fabric-blinds.webp" },
-          { type: "string", name: "f14", label: "Text: Fabric BlindsWarmth, texture and softness, with ...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f14", label: "Text: Fabric Blinds Warmth, texture and softness, w...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f15", label: "Term: Shade Systems", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f16", label: "Detail: 6", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f17", label: "Term: Fabrics", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -344,7 +361,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "shade_roller", label: "Shade roller",
+        type: "object", name: "shade_roller", label: "Indoor Shades: Roller photo and caption",
+        description: "Appears in: the Indoor Shades section, when Roller is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shade-roller.webp" },
           { type: "string", name: "f2", label: "Image description: Sheer roller shade across a wide dining " },
@@ -352,7 +370,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "shade_zebra", label: "Shade zebra",
+        type: "object", name: "shade_zebra", label: "Indoor Shades: Dual / Zebra photo and caption",
+        description: "Appears in: the Indoor Shades section, when Dual / Zebra is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shade-zebra.webp" },
           { type: "string", name: "f2", label: "Image description: Zebra shades with alternating bands in a" },
@@ -360,7 +379,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "shade_honeycomb", label: "Shade honeycomb",
+        type: "object", name: "shade_honeycomb", label: "Indoor Shades: Honeycomb photo and caption",
+        description: "Appears in: the Indoor Shades section, when Honeycomb is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shade-honeycomb.webp" },
           { type: "string", name: "f2", label: "Image description: Honeycomb shades in a home office" },
@@ -368,7 +388,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "shade_sheerview", label: "Shade sheerview",
+        type: "object", name: "shade_sheerview", label: "Indoor Shades: Sheerview photo and caption",
+        description: "Appears in: the Indoor Shades section, when Sheerview is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shade-sheerview.webp" },
           { type: "string", name: "f2", label: "Image description: Sheerview shades in a loft with a city v" },
@@ -376,7 +397,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "shade_sunscreen", label: "Shade sunscreen",
+        type: "object", name: "shade_sunscreen", label: "Indoor Shades: Sunscreen photo and caption",
+        description: "Appears in: the Indoor Shades section, when Sunscreen is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shade-sunscreen.webp" },
           { type: "string", name: "f2", label: "Image description: Sunscreen shade over a kitchen window" },
@@ -384,7 +406,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "shade_blinds", label: "Shade blinds",
+        type: "object", name: "shade_blinds", label: "Indoor Shades: Fabric Blinds photo and caption",
+        description: "Appears in: the Indoor Shades section, when Fabric Blinds is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: shade-fabric-blinds.webp" },
           { type: "string", name: "f2", label: "Image description: Fabric blinds across three bedroom windo" },
@@ -392,7 +415,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "outdoor_shades", label: "Outdoor Shades",
+        type: "object", name: "outdoor_shades", label: "Outdoor Shades: text, photo buttons and facts",
+        description: "Appears in: the Outdoor Shades section. The heading, the five photo buttons and the facts row.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Outdoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Shade and privacy for patios, balconies, windows...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -412,35 +436,40 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "out_main", label: "Out main",
+        type: "object", name: "out_main", label: "Outdoor Shades: Poolside Patios photo",
+        description: "Appears in: the Outdoor Shades section, when Poolside Patios is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: onyx-outdoor-shade-warm.webp" },
           { type: "string", name: "f2", label: "Image description: Large gray outdoor shades lowered over a" }
         ],
       },
       {
-        type: "object", name: "out_balcony", label: "Out balcony",
+        type: "object", name: "out_balcony", label: "Outdoor Shades: Balconies photo",
+        description: "Appears in: the Outdoor Shades section, when Balconies is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: outdoor-c.webp" },
           { type: "string", name: "f2", label: "Image description: Outdoor shades on arched openings of a b" }
         ],
       },
       {
-        type: "object", name: "out_patio", label: "Out patio",
+        type: "object", name: "out_patio", label: "Outdoor Shades: Covered Patios photo",
+        description: "Appears in: the Outdoor Shades section, when Covered Patios is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: outdoor-d.webp" },
           { type: "string", name: "f2", label: "Image description: Outdoor shade lowered along the side of " }
         ],
       },
       {
-        type: "object", name: "out_windows", label: "Out windows",
+        type: "object", name: "out_windows", label: "Outdoor Shades: Exterior Windows photo",
+        description: "Appears in: the Outdoor Shades section, when Exterior Windows is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: outdoor-e.webp" },
           { type: "string", name: "f2", label: "Image description: Outdoor shades on the exterior windows o" }
         ],
       },
       {
-        type: "object", name: "out_room", label: "Out room",
+        type: "object", name: "out_room", label: "Outdoor Shades: Patio Rooms photo",
+        description: "Appears in: the Outdoor Shades section, when Patio Rooms is selected.",
         fields: [
           { type: "image", name: "f1", label: "Image: outdoor-b.webp" },
           { type: "string", name: "f2", label: "Image description: Outdoor shade closing off a covered pati" }
@@ -448,6 +477,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "why_onyx", label: "Why Onyx",
+        description: "Appears in: the Why Onyx section, with the large photo and four reasons.",
         fields: [
           { type: "image", name: "f1", label: "Image: shutters-hero.webp" },
           { type: "string", name: "f2", label: "Image description: White shutters across a wide living room" },
@@ -466,7 +496,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "body", label: "{{ c.stage_title.f7 | safe }}",
+        type: "object", name: "body", label: "Showroom band",
+        description: "Appears in: the \"Visit Our Showroom and Factory\" band.",
         fields: [
           { type: "image", name: "f1", label: "Image: showroom-shade-wall.webp" },
           { type: "string", name: "f2", label: "Image description: Showroom wall of shade and blind samples" },
@@ -496,30 +527,32 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "faq", label: "Frequently Asked Questions",
+        type: "object", name: "faq", label: "FAQ heading and buttons",
+        description: "Appears in: around the questions on the Home page. Edit the questions themselves under FAQs.",
         fields: [
-          { type: "string", name: "f1", label: "Heading: Frequently AskedQuestions", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "f1", label: "Heading: Frequently Asked Questions", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: What homeowners and dealers ask about buying, or...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f3", label: "Link text: Find a Dealer" },
           { type: "string", name: "f4", label: "Link text: Become a Dealer" }
         ],
       },
       {
-        type: "object", name: "insights", label: "Guides for Homeowners & Dealers",
+        type: "object", name: "insights", label: "Guides (three article cards)",
+        description: "Appears in: \"Guides for Homeowners & Dealers\" near the bottom. These cards are typed in here and don't update from Blog articles.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Guides for Homeowners & Dealers", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Link text: See all guides" },
-          { type: "string", name: "f3", label: "Text: MaterialsOct 13, 2026", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f3", label: "Text: Materials Oct 13, 2026", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f4", label: "Image: solid-vs-hollow-vinyl.webp" },
           { type: "string", name: "f5", label: "Link text: The Advantages of Solid Vinyl Shutters vs. Hollo...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f6", label: "Text: Why solid vinyl holds up better than hollow viny...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f7", label: "Link text: Read article" },
-          { type: "string", name: "f8", label: "Text: Smart HomeAug 6, 2026", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f8", label: "Text: Smart Home Aug 6, 2026", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f9", label: "Image: cover-motorized.webp" },
           { type: "string", name: "f10", label: "Link text: Motorized Shades vs. Manual Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f11", label: "Text: How motorized and manual shades compare, so you ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f12", label: "Link text: Read article" },
-          { type: "string", name: "f13", label: "Text: ShadesAug 1, 2026", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f13", label: "Text: Shades Aug 1, 2026", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f14", label: "Image: shade-top-treatments.webp" },
           { type: "string", name: "f15", label: "Link text: Understanding Shade Top Treatment Options", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f16", label: "Text: A guide to head rails and cassettes, the detail ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -538,6 +571,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -546,14 +580,16 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "page_title", label: "Shutters",
+        type: "object", name: "page_title", label: "Page heading",
+        description: "Appears in: the very top of the Shutters page.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Shutters", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Custom built with mortise-and-tenon construction...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "body", label: "{{ c.page_title.f1 | md | safe }}",
+        type: "object", name: "body", label: "Jump links menu and showroom band",
+        description: "Appears in: the \"On This Page\" links at the top, and the \"Visit Our Showroom and Factory\" band near the bottom.",
         fields: [
           { type: "string", name: "f1", label: "Text: On This Page", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Link text: Materials", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -602,6 +638,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "materials", label: "Materials",
+        description: "Appears in: the Materials section, with one card for each of the four materials.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Materials", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Compare all four side by side.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -646,6 +683,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "louvers", label: "Louver Sizes",
+        description: "Appears in: the Louver Sizes section, around the 3D preview.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Louver Sizes", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Louvers are the angled slats. Wider ones open up...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -661,44 +699,47 @@ export default defineConfig({
       },
       {
         type: "object", name: "colors", label: "Colors",
+        description: "Appears in: the Colors section, with all 22 color chips.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Colors", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: 22 colors. Colors on screen are a guide. See a r...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f3", label: "Subheading: Whites and Gray", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f4", label: "List item: Pure White100", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f5", label: "List item: White101", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f6", label: "List item: Studio102", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f7", label: "List item: Blanco103", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f8", label: "List item: Snow105", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f9", label: "List item: Silk White106", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f10", label: "List item: Swiss Coffee107", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f11", label: "List item: Creamy110", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f12", label: "List item: Butte120", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f13", label: "List item: Gray130", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "List item: Pure White 100", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f5", label: "List item: White 101", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "List item: Studio 102", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f7", label: "List item: Blanco 103", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f8", label: "List item: Snow 105", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f9", label: "List item: Silk White 106", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f10", label: "List item: Swiss Coffee 107", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f11", label: "List item: Creamy 110", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f12", label: "List item: Butte 120", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f13", label: "List item: Gray 130", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f14", label: "Subheading: Wood Tones", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f15", label: "List item: Nature200", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f16", label: "List item: Honey201", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f17", label: "List item: Java215", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f18", label: "List item: Rose216", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f19", label: "List item: Mahogany220", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f20", label: "List item: Black Walnut230", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f21", label: "List item: Auburn Chestnut235", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f22", label: "List item: Walnut240", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f23", label: "List item: Chestnut250", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f24", label: "List item: Pewter404", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f25", label: "List item: Almond407", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f26", label: "List item: Wenge414", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } }
+          { type: "string", name: "f15", label: "List item: Nature 200", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f16", label: "List item: Honey 201", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f17", label: "List item: Java 215", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f18", label: "List item: Rose 216", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f19", label: "List item: Mahogany 220", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f20", label: "List item: Black Walnut 230", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f21", label: "List item: Auburn Chestnut 235", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f22", label: "List item: Walnut 240", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f23", label: "List item: Chestnut 250", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f24", label: "List item: Pewter 404", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f25", label: "List item: Almond 407", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f26", label: "List item: Wenge 414", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "design", label: "Mounting and Frames",
+        type: "object", name: "design", label: "Mounting and Frames: heading",
+        description: "Appears in: the top of the Mounting and Frames section.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Mounting and Frames", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: How the shutter sits in the window, and the fram...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "mounting", label: "Mounting",
+        type: "object", name: "mounting", label: "Mounting and Frames: Mounting",
+        description: "Appears in: the Inside Mount and Outside Mount cards.",
         fields: [
           { type: "string", name: "f1", label: "Subheading: Mounting", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "image", name: "f2", label: "Image: render-mount-inside.webp" },
@@ -712,7 +753,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "frames", label: "18 Frame Styles",
+        type: "object", name: "frames", label: "Mounting and Frames: 18 Frame Styles",
+        description: "Appears in: the frame list that opens with \"See all 18 frame styles and sizes\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: 18 Frame Styles", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: The frame is the border that holds the shutter i...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -796,6 +838,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "shapes", label: "Specialty Shapes",
+        description: "Appears in: the Specialty Shapes section, with 13 shape drawings.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Specialty Shapes", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: 13 shapes for windows that aren’t simple rectang...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -844,14 +887,16 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "operation", label: "Tilt and Panels",
+        type: "object", name: "operation", label: "Tilt and Panels: heading",
+        description: "Appears in: the top of the Tilt and Panels section.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Tilt and Panels", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: How you move the louvers, and how the panels swi...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "tilt", label: "Tilt Options",
+        type: "object", name: "tilt", label: "Tilt and Panels: Tilt Options",
+        description: "Appears in: the tilt option cards.",
         fields: [
           { type: "string", name: "f1", label: "Subheading: Tilt Options", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Tilt is how you open and close the louvers.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -888,23 +933,25 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "panel_layouts", label: "Panel Layouts",
+        type: "object", name: "panel_layouts", label: "Tilt and Panels: Panel Layouts",
+        description: "Appears in: the panel layouts around the 3D preview.",
         fields: [
           { type: "string", name: "f1", label: "Subheading: Panel Layouts", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: L means a panel hinged on the left, R on the rig...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f3", label: "Toggle text: See all panel layouts and T-posts" },
           { type: "string", name: "f4", label: "Text: Loading the 3D preview…", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f5", label: "Caption: Left Open (L)One panel that swings from the left.", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f6", label: "Caption: Right Open (R)One panel that swings from the rig...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f7", label: "Caption: Center Open (LR)Two panels that part in the midd...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f8", label: "Caption: LLRRTwo panels fold back to each side.", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f9", label: "Caption: LTLRTRPosts divide a wide window into sections.", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f5", label: "Caption: Left Open (L) One panel that swings from the...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "Caption: Right Open (R) One panel that swings from the...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f7", label: "Caption: Center Open (LR) Two panels that part in the...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f8", label: "Caption: LLRR Two panels fold back to each side.", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f9", label: "Caption: LTLRTR Posts divide a wide window into sections.", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f10", label: "Field label: Open the Panels" },
           { type: "string", name: "f11", label: "Field label: Viewing angle" }
         ],
       },
       {
-        type: "object", name: "t_posts", label: "T-Posts",
+        type: "object", name: "t_posts", label: "Tilt and Panels: T-Posts",
+        description: "Appears in: the T-Posts part, after the panel layouts.",
         fields: [
           { type: "string", name: "f1", label: "Subheading: T-Posts", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Dividers for wider windows that need extra suppo...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -914,27 +961,30 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "doors", label: "Doors and Sills",
+        type: "object", name: "doors", label: "Doors and Sills: heading",
+        description: "Appears in: the top of the Doors and Sills section.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Doors and Sills", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Options for sliding doors, French doors and wind...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "sliding_doors", label: "Sliding Doors",
+        type: "object", name: "sliding_doors", label: "Doors and Sills: Sliding Doors",
+        description: "Appears in: the sliding door options around the 3D preview.",
         fields: [
           { type: "string", name: "f1", label: "Subheading: Sliding Doors", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Loading the 3D preview…", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f3", label: "Caption: Closed BypassPanels sit close together, so close...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f4", label: "Caption: Open BypassPanels are spaced apart, so they slid...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f5", label: "Caption: Bi-Fold 90°Panels fold together and turn out to ...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f3", label: "Caption: Closed Bypass Panels sit close together, so c...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "Caption: Open Bypass Panels are spaced apart, so they...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f5", label: "Caption: Bi-Fold 90° Panels fold together and turn out...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f6", label: "Field label: Open the Doors" },
           { type: "string", name: "f7", label: "Field label: Tilt the Louvers" },
           { type: "string", name: "f8", label: "Field label: Viewing angle" }
         ],
       },
       {
-        type: "object", name: "french_doors", label: "French Doors",
+        type: "object", name: "french_doors", label: "Doors and Sills: French Doors",
+        description: "Appears in: the two French door cutout photos.",
         fields: [
           { type: "string", name: "f1", label: "Subheading: French Doors", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Block light and add privacy, with a cutout that ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -947,7 +997,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "sill_plates", label: "Sill Plates",
+        type: "object", name: "sill_plates", label: "Doors and Sills: Sill Plates",
+        description: "Appears in: the part that opens with \"See sill plate options\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: Sill Plates", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Fit around your window sill so the two blend tog...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -962,6 +1013,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "lead_times", label: "Lead Times and Warranty",
+        description: "Appears in: the lead time and warranty table.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Lead Times and Warranty", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: How long your order takes and how it’s covered.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -979,19 +1031,22 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "faq", label: "FAQs",
+        type: "object", name: "faq", label: "FAQ heading",
+        description: "Appears in: above the questions on this page. Edit the questions themselves under FAQs.",
         fields: [
           { type: "string", name: "f1", label: "Heading: FAQs", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "paths_title", label: "Ready to Purchase Our Shutters?",
+        type: "object", name: "paths_title", label: "Dealer call to action: heading",
+        description: "Appears in: near the bottom of the page, above the two cards for homeowners and dealers.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Ready to Purchase Our Shutters?", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "get_started", label: "For Homeowners",
+        type: "object", name: "get_started", label: "Dealer call to action: For Homeowners card",
+        description: "Appears in: near the bottom of the page, under \"Ready to Purchase Our Shutters?\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Homeowners", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Our shutters are sold through local dealers. Fin...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1000,7 +1055,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "dealer_path", label: "For Dealers",
+        type: "object", name: "dealer_path", label: "Dealer call to action: For Dealers card",
+        description: "Appears in: near the bottom of the page, under \"Ready to Purchase Our Shutters?\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Dealers", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Visit our showroom or sign up to carry Onyx shut...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1019,6 +1075,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -1027,14 +1084,16 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "page_title", label: "Indoor Shades",
+        type: "object", name: "page_title", label: "Page heading",
+        description: "Appears in: the very top of the Indoor Shades page.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Indoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: 400+ fabric and color combinations. Explore ever...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "body", label: "{{ c.page_title.f1 | md | safe }}",
+        type: "object", name: "body", label: "Jump links menu and showroom band",
+        description: "Appears in: the \"On This Page\" links at the top, and the \"Visit Our Showroom and Factory\" band near the bottom.",
         fields: [
           { type: "string", name: "f1", label: "Text: On This Page", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Link text: Roller", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1076,7 +1135,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "styles", label: "Roller",
+        type: "object", name: "styles", label: "Shade cards (top of page)",
+        description: "Appears in: the six shade cards near the top, with the photo, \"Best for\" and \"Features\" chips.",
         fields: [
           { type: "image", name: "f1", label: "Image: shade-roller.webp" },
           { type: "string", name: "f2", label: "Image description: Sheer roller shade in a dining room" },
@@ -1084,52 +1144,47 @@ export default defineConfig({
           { type: "string", name: "f4", label: "Term: Best for", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f5", label: "Detail: Simple light control in any room", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f6", label: "Term: Features", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f7", label: "List item: Light filtering", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f8", label: "List item: Room darkening", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "roller_features", label: "Roller: feature chips", list: true, description: "The small rounded labels on the card. Use + to add, drag to reorder, and the trash icon to remove. Keep each one to a few words. Blank ones are hidden." },
           { type: "image", name: "f9", label: "Image: shade-zebra.webp" },
           { type: "string", name: "f10", label: "Image description: Zebra shades in a living room" },
           { type: "string", name: "f11", label: "Link text: Dual / Zebra", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f12", label: "Term: Best for", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f13", label: "Detail: Switching between light and privacy", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f14", label: "Term: Features", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f15", label: "List item: Sheer and solid bands", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f16", label: "List item: Adjustable", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "zebra_features", label: "Dual / Zebra: feature chips", list: true, description: "The small rounded labels on the card. Use + to add, drag to reorder, and the trash icon to remove. Keep each one to a few words. Blank ones are hidden." },
           { type: "image", name: "f17", label: "Image: shade-honeycomb.webp" },
           { type: "string", name: "f18", label: "Image description: Honeycomb shades in a home office" },
           { type: "string", name: "f19", label: "Link text: Honeycomb", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f20", label: "Term: Best for", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f21", label: "Detail: Bedrooms and rooms where you want to block out s...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f22", label: "Term: Features", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f23", label: "List item: Insulating", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f24", label: "List item: Reduces noise", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "honeycomb_features", label: "Honeycomb: feature chips", list: true, description: "The small rounded labels on the card. Use + to add, drag to reorder, and the trash icon to remove. Keep each one to a few words. Blank ones are hidden." },
           { type: "image", name: "f25", label: "Image: shade-sheerview.webp" },
           { type: "string", name: "f26", label: "Image description: Sheerview shades in a city living room" },
           { type: "string", name: "f27", label: "Link text: Sheerview", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f28", label: "Term: Best for", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f29", label: "Detail: Soft, filtered light with privacy", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f30", label: "Term: Features", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f31", label: "List item: Diffused glow", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f32", label: "List item: Adjustable vanes", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "sheerview_features", label: "Sheerview: feature chips", list: true, description: "The small rounded labels on the card. Use + to add, drag to reorder, and the trash icon to remove. Keep each one to a few words. Blank ones are hidden." },
           { type: "image", name: "f33", label: "Image: shade-sunscreen.webp" },
           { type: "string", name: "f34", label: "Image description: Sunscreen shade over a kitchen window" },
           { type: "string", name: "f35", label: "Link text: Sunscreen", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f36", label: "Term: Best for", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f37", label: "Detail: Rooms that get a lot of sun", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f38", label: "Term: Features", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f39", label: "List item: Choose your UV level", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f40", label: "List item: Keeps the view", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "sunscreen_features", label: "Sunscreen: feature chips", list: true, description: "The small rounded labels on the card. Use + to add, drag to reorder, and the trash icon to remove. Keep each one to a few words. Blank ones are hidden." },
           { type: "image", name: "f41", label: "Image: shade-fabric-blinds.webp" },
           { type: "string", name: "f42", label: "Image description: Fabric blinds in a bedroom" },
           { type: "string", name: "f43", label: "Link text: Fabric Blinds", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f44", label: "Term: Best for", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f45", label: "Detail: Adding warmth and texture", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f46", label: "Term: Features", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f47", label: "List item: Soft texture", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f48", label: "List item: Adjustable vanes", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
+          { type: "string", name: "fabric_blinds_features", label: "Fabric Blinds: feature chips", list: true, description: "The small rounded labels on the card. Use + to add, drag to reorder, and the trash icon to remove. Keep each one to a few words. Blank ones are hidden." },
         ],
       },
       {
         type: "object", name: "roller", label: "Roller",
+        description: "Appears in: the full Roller section, below the shade cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Roller", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Timeless and streamlined, with smooth operation ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1167,6 +1222,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "zebra", label: "Dual / Zebra",
+        description: "Appears in: the full Dual / Zebra section, below the shade cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Dual / Zebra", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Alternating sheer and solid bands for a contempo...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1204,6 +1260,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "honeycomb", label: "Honeycomb",
+        description: "Appears in: the full Honeycomb section, below the shade cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Honeycomb", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Air-trapping cells insulate year-round and help ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1244,6 +1301,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "sheerview", label: "Sheerview",
+        description: "Appears in: the full Sheerview section, below the shade cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Sheerview", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Soft fabric vanes between sheer layers give a di...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1280,6 +1338,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "sunscreen", label: "Sunscreen",
+        description: "Appears in: the full Sunscreen section, below the shade cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Sunscreen", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Cuts glare and heat while keeping your view. Cho...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1318,6 +1377,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "fabric_blinds", label: "Fabric Blinds",
+        description: "Appears in: the full Fabric Blinds section, below the shade cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Fabric Blinds", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Warmth, texture and softness, with adjustable va...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1354,6 +1414,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "rails", label: "Head and Bottom Rails",
+        description: "Appears in: the rail photos and plate colors, after the shade sections.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Head and Bottom Rails", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: For Roller, Dual / Zebra and Sunscreen shades.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1408,6 +1469,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "control", label: "Controls",
+        description: "Appears in: the Controls section, with the cord chain, cordless and motorized cards and the chain colors.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Controls", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Choose how you raise and lower the shade. Cord c...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1446,40 +1508,42 @@ export default defineConfig({
       },
       {
         type: "object", name: "colors", label: "Colors",
+        description: "Appears in: the Colors section, with the Roller, Dual / Zebra and Sunscreen color cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Colors", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: 182 colors across 21 fabrics for roller, dual / ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f3", label: "Subheading: Roller", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f4", label: "Text: 96 colors · 11 fabrics", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f5", label: "List item: White and ivory22", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f6", label: "List item: Beige and taupe26", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f7", label: "List item: Grey and silver23", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f8", label: "List item: Brown8", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f9", label: "List item: Charcoal and black12", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f10", label: "List item: Blue and green5", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f5", label: "List item: White and ivory 22", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "List item: Beige and taupe 26", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f7", label: "List item: Grey and silver 23", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f8", label: "List item: Brown 8", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f9", label: "List item: Charcoal and black 12", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f10", label: "List item: Blue and green 5", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f11", label: "Text: Comes in light filtering and blackout. Fabrics i...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f12", label: "Subheading: Dual / Zebra", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f13", label: "Text: 75 colors · 10 fabrics", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f14", label: "List item: White and ivory16", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f15", label: "List item: Beige and taupe27", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f16", label: "List item: Grey and silver19", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f17", label: "List item: Brown5", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f18", label: "List item: Charcoal and black7", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f19", label: "List item: Blue and green1", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f14", label: "List item: White and ivory 16", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f15", label: "List item: Beige and taupe 27", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f16", label: "List item: Grey and silver 19", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f17", label: "List item: Brown 5", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f18", label: "List item: Charcoal and black 7", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f19", label: "List item: Blue and green 1", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f20", label: "Text: Some fabrics come in blackout. Fabrics include C...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f21", label: "Subheading: Sunscreen", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f22", label: "Text: 11 colors", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f23", label: "List item: White and ivory2", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f24", label: "List item: Beige and taupe2", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f25", label: "List item: Grey and silver3", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f26", label: "List item: Brown3", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f27", label: "List item: Charcoal and black1", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f23", label: "List item: White and ivory 2", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f24", label: "List item: Beige and taupe 2", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f25", label: "List item: Grey and silver 3", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f26", label: "List item: Brown 3", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f27", label: "List item: Charcoal and black 1", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f28", label: "Text: Each color comes in 1%, 3% and 5% openness. A lo...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f29", label: "Text: Honeycomb, Sheerview and Fabric Blinds come in m...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
         type: "object", name: "lead_times", label: "Lead Times and Warranty",
+        description: "Appears in: the lead time and warranty table.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Lead Times and Warranty", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: How long your order takes and how it’s covered.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1495,19 +1559,22 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "faq", label: "FAQs",
+        type: "object", name: "faq", label: "FAQ heading",
+        description: "Appears in: above the questions on this page. Edit the questions themselves under FAQs.",
         fields: [
           { type: "string", name: "f1", label: "Heading: FAQs", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "paths_title", label: "Ready to Purchase Our Shades?",
+        type: "object", name: "paths_title", label: "Dealer call to action: heading",
+        description: "Appears in: near the bottom of the page, above the two cards for homeowners and dealers.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Ready to Purchase Our Shades?", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "get_started", label: "For Homeowners",
+        type: "object", name: "get_started", label: "Dealer call to action: For Homeowners card",
+        description: "Appears in: near the bottom of the page, under \"Ready to Purchase Our Shades?\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Homeowners", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Our shades are sold through local dealers. Find ...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1516,7 +1583,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "dealer_path", label: "For Dealers",
+        type: "object", name: "dealer_path", label: "Dealer call to action: For Dealers card",
+        description: "Appears in: near the bottom of the page, under \"Ready to Purchase Our Shades?\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Dealers", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Visit our showroom or sign up to carry Onyx shad...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1535,6 +1603,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -1543,14 +1612,16 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "page_title", label: "Outdoor Shades",
+        type: "object", name: "page_title", label: "Page heading",
+        description: "Appears in: the very top of the Outdoor Shades page.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Outdoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Shade and privacy for patios, balconies, windows...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "body", label: "{{ c.page_title.f1 | md | safe }}",
+        type: "object", name: "body", label: "Jump links menu and showroom band",
+        description: "Appears in: the \"On This Page\" links at the top, and the \"Visit Our Showroom and Factory\" band near the bottom.",
         fields: [
           { type: "string", name: "f1", label: "Text: On This Page", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Link text: Use Cases", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1586,6 +1657,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "spaces", label: "A Variety of Use Cases",
+        description: "Appears in: the five use case photos near the top.",
         fields: [
           { type: "string", name: "f1", label: "Heading: A Variety of Use Cases", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "image", name: "f2", label: "Image: onyx-outdoor-shade.webp" },
@@ -1607,18 +1679,20 @@ export default defineConfig({
       },
       {
         type: "object", name: "openness", label: "Fabric Openness",
+        description: "Appears in: the Fabric Openness section, with the four openness levels.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Fabric Openness", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: The number shows how open the weave is. Lower gi...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f3", label: "Caption: 1% OpennessMost shade and privacy", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f4", label: "Caption: 5% OpennessStrong shade, soft view", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f5", label: "Caption: 10% OpennessBalanced shade and view", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f6", label: "Caption: 20% OpennessMost open view", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f3", label: "Caption: 1% Openness Most shade and privacy", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "Caption: 5% Openness Strong shade, soft view", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f5", label: "Caption: 10% Openness Balanced shade and view", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "Caption: 20% Openness Most open view", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f7", label: "Field label: Lower the Shades" }
         ],
       },
       {
         type: "object", name: "motors", label: "Motor Options",
+        description: "Appears in: the Motor Options section, with the three motor types.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Motor Options", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Three ways to power the shade.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1632,6 +1706,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "lead_times", label: "Lead Times and Warranty",
+        description: "Appears in: the lead time and warranty table.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Lead Times and Warranty", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: How long your order takes and how it’s covered.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1649,13 +1724,15 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "paths_title", label: "Ready to Purchase Our Outdoor Shades?",
+        type: "object", name: "paths_title", label: "Dealer call to action: heading",
+        description: "Appears in: near the bottom of the page, above the two cards for homeowners and dealers.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Ready to Purchase Our Outdoor Shades?", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "get_started", label: "For Homeowners",
+        type: "object", name: "get_started", label: "Dealer call to action: For Homeowners card",
+        description: "Appears in: near the bottom of the page, under \"Ready to Purchase Our Outdoor Shades?\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Homeowners", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Our outdoor shades are sold through local dealer...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1664,7 +1741,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "dealer_path", label: "For Dealers",
+        type: "object", name: "dealer_path", label: "Dealer call to action: For Dealers card",
+        description: "Appears in: near the bottom of the page, under \"Ready to Purchase Our Outdoor Shades?\".",
         fields: [
           { type: "string", name: "f1", label: "Subheading: For Dealers", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Visit our showroom or sign up to carry Onyx outd...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1683,6 +1761,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -1691,20 +1770,22 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "dl_title", label: "Become an Onyx Dealer",
+        type: "object", name: "dl_title", label: "Page heading, contact cards and photo",
+        description: "Appears in: the top of the page, including the \"Not ready to apply yet?\" cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Become an Onyx Dealer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Join the 150+ Southern California dealers who pa...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f3", label: "Heading: Not ready to apply yet?", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f4", label: "Text: Visit the ShowroomTour our showroom and factory ...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f5", label: "Text: Call Us(626) 965-7773Mon to Fri, 8am to 5pm PST", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f6", label: "Text: Email Usinfo@onyxshutters.com", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "Text: Visit the Showroom Tour our showroom and fact...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f5", label: "Text: Call Us (626) 965-7773 Mon to Fri, 8am to 5pm...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f6", label: "Text: Email Us info@onyxshutters.com", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f7", label: "Image: shutters-hero.webp" },
           { type: "string", name: "f8", label: "Image description: Custom white shutters in a bright living" }
         ],
       },
       {
-        type: "object", name: "apply", label: "Apply",
+        type: "object", name: "apply", label: "Apply button (top of page)",
+        description: "Appears in: the main Apply button and the two notes next to it.",
         fields: [
           { type: "string", name: "f1", label: "Text: Have your business details and resale certificat...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: We’ll reply within 1 to 3 business days.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1712,13 +1793,14 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "main", label: "{{ c.dl_title.f1 | md | safe }}",
+        type: "object", name: "main", label: "Stats row and showroom band",
+        description: "Appears in: the row of five numbers (such as 150+ dealers), and the \"Visit Our Showroom and Factory\" band.",
         fields: [
-          { type: "string", name: "f1", label: "List item: 150+Authorized dealers", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f2", label: "List item: 98%Of orders right the first time", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f3", label: "List item: 2–3 weeksIndoor shades and USA made shutters", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f4", label: "List item: 6–8 weeksAll other shutters and outdoor shades", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f5", label: "List item: No minimumOn any order", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f1", label: "List item: 150+ Authorized dealers", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f2", label: "List item: 98% Of orders right the first time", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f3", label: "List item: 2–3 weeks Indoor shades and USA made shutters", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "List item: 6–8 weeks All other shutters and outdoor shades", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f5", label: "List item: No minimum On any order", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "image", name: "f6", label: "Image: showroom-shade-wall.webp" },
           { type: "string", name: "f7", label: "Image description: Showroom wall of shade and blind samples" },
           { type: "image", name: "f8", label: "Image: showroom-sample-books.webp" },
@@ -1747,6 +1829,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "dl_steps_title", label: "How to Become a Dealer",
+        description: "Appears in: the four numbered steps.",
         fields: [
           { type: "string", name: "f1", label: "Heading: How to Become a Dealer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: 01", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1766,6 +1849,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "dl_get_title", label: "What You Get as an Onyx Dealer",
+        description: "Appears in: the three dealer benefits.",
         fields: [
           { type: "string", name: "f1", label: "Heading: What You Get as an Onyx Dealer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Subheading: Dealer pricing", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1778,6 +1862,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "dl_why_title", label: "Why Dealers Switch to Onyx",
+        description: "Appears in: the six reasons to switch.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Why Dealers Switch to Onyx", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Subheading: Family-owned, with real people", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1796,6 +1881,7 @@ export default defineConfig({
       },
       {
         type: "object", name: "dl_lineup_title", label: "What You Can Sell",
+        description: "Appears in: the three product cards.",
         fields: [
           { type: "string", name: "f1", label: "Heading: What You Can Sell", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "image", name: "f2", label: "Image: shutter-basswood.webp" },
@@ -1813,7 +1899,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "dealer_faq", label: "Dealer Questions",
+        type: "object", name: "dealer_faq", label: "FAQ heading and button",
+        description: "Appears in: around the dealer questions. Edit the questions themselves under FAQs.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Dealer Questions", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: What dealers ask before they apply. See all deal...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
@@ -1821,7 +1908,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "dl_start", label: "About you",
+        type: "object", name: "dl_start", label: "Dealer application form (pop-up)",
+        description: "Appears in: the form that opens from any Apply button.",
         fields: [
           { type: "string", name: "f1", label: "Text: Step 1 of 4", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Heading: About you", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -1994,8 +2082,8 @@ export default defineConfig({
           { type: "string", name: "f169", label: "Field label: Google" },
           { type: "string", name: "f170", label: "Field label: Other" },
           { type: "string", name: "f171", label: "Text: Optional. Add these to your application.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f172", label: "Text: Visit the ShowroomTour our showroom and factory ...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f173", label: "Text: Become a DealerApply for a trade account with On...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f172", label: "Text: Visit the Showroom Tour our showroom and fact...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f173", label: "Text: Become a Dealer Apply for a trade account wit...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
           { type: "string", name: "f174", label: "Text: Questions? Call (626) 965-7773, Monday to Friday...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f175", label: "Button text: Back", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f176", label: "Button text: Continue" }
@@ -2013,6 +2101,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -2021,7 +2110,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "main", label: "Find an Onyx Shutter & Shades Dealer Near You",
+        type: "object", name: "main", label: "Page heading and search form",
+        description: "Appears in: the top of the page, with the search fields and the map key.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Find an Onyx Shutter & Shades Dealer Near You", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Enter your ZIP code or city to find Onyx dealers...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -2041,17 +2131,19 @@ export default defineConfig({
           { type: "string", name: "f16", label: "Button text: Search", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f17", label: "Button text: Use my location" },
           { type: "string", name: "f18", label: "Button text: Clear search", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f19", label: "Text: Showroom availableBy appointment only (in-home c...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } }
+          { type: "string", name: "f19", label: "Text: Showroom available By appointment only (in-ho...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "loc_count", label: "Loc count",
+        type: "object", name: "loc_count", label: "Loading message",
+        description: "Appears in: above the dealer list for a moment while it loads.",
         fields: [
           { type: "string", name: "f1", label: "Text: Loading dealers…", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
         type: "object", name: "loc_help_title", label: "Need help finding a dealer?",
+        description: "Appears in: the help box on the page.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Need help finding a dealer?", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Call us at (626) 965-7773 or email info@onyxshut...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -2070,6 +2162,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -2078,7 +2171,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "main", label: "Contact Onyx: Shutter & Shade Manufacturer",
+        type: "object", name: "main", label: "Page heading, form and contact details",
+        description: "Appears in: the contact form, and the phone, email and address details.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Contact Onyx: Shutter & Shade Manufacturer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Homeowners and dealers can both reach us here. F...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -2105,20 +2199,22 @@ export default defineConfig({
           { type: "string", name: "f23", label: "Heading: Email Us", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f24", label: "Link text: info@onyxshutters.com", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f25", label: "Heading: Headquarters Open to Dealers Only", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
-          { type: "string", name: "f26", label: "Text: 20805 Currier RoadWalnut, CA 91789", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "f26", label: "Text: 20805 Currier Road Walnut, CA 91789", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f27", label: "Text: Homeowners, find a dealer near you.", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f28", label: "Heading: Taipei Branch", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f29", label: "Text: 台北市中山區龍江路41號", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "source_other_field", label: "Source other field",
+        type: "object", name: "source_other_field", label: "Form: \"Tell us where\" field",
+        description: "Appears in: the form, only when someone picks \"Other\" for how they heard about us.",
         fields: [
           { type: "string", name: "f1", label: "Field label: Tell us where (optional)", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } }
         ],
       },
       {
-        type: "object", name: "ct_done", label: "Thanks, we got your message",
+        type: "object", name: "ct_done", label: "Thank-you message",
+        description: "Appears in: in place of the form after someone sends it.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Thanks, we got your message", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Our team will be in touch shortly. If it's urgen...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -2137,14 +2233,16 @@ export default defineConfig({
     ui: { allowedActions: { create: false, delete: false } },
     fields: [
       {
-        type: "object", name: "head", label: "Search and sharing",
+        type: "object", name: "head", label: "Search and browser tab",
+        description: "Appears in: Google results and the browser tab. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" }
         ],
       },
       {
-        type: "object", name: "main", label: "Dealer Sign In",
+        type: "object", name: "main", label: "Sign-in form",
+        description: "Appears in: the whole Dealer Sign In page.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Dealer Sign In", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Place and track orders, make payments and view y...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -2168,14 +2266,16 @@ export default defineConfig({
     ui: { allowedActions: { create: false, delete: false } },
     fields: [
       {
-        type: "object", name: "head", label: "Search and sharing",
+        type: "object", name: "head", label: "Search and browser tab",
+        description: "Appears in: Google results and the browser tab. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" }
         ],
       },
       {
-        type: "object", name: "main", label: "Privacy Policy",
+        type: "object", name: "main", label: "Privacy policy text",
+        description: "Appears in: the whole Privacy Policy page.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Privacy Policy", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Effective December 10, 2026", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -2224,6 +2324,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -2232,7 +2333,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "main", label: "Frequently Asked Questions",
+        type: "object", name: "main", label: "Page heading, filter buttons and help box",
+        description: "Appears in: around the questions. Edit the questions themselves under FAQs.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Frequently Asked Questions", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Answers for homeowners and dealers about our pro...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
@@ -2257,6 +2359,7 @@ export default defineConfig({
     fields: [
       {
         type: "object", name: "head", label: "Search and sharing",
+        description: "Appears in: Google results, the browser tab and link previews. Not shown on the page itself.",
         fields: [
           { type: "string", name: "f1", label: "Browser tab and search title" },
           { type: "string", name: "f2", label: "Search description" },
@@ -2265,7 +2368,8 @@ export default defineConfig({
         ],
       },
       {
-        type: "object", name: "main", label: "Guides for Homeowners & Dealers",
+        type: "object", name: "main", label: "Page heading",
+        description: "Appears in: the top of the Blog page. Edit the articles themselves under Blog articles.",
         fields: [
           { type: "string", name: "f1", label: "Heading: Guides for Homeowners & Dealers", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Text: Tips on choosing, caring for and selling shutter...", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }

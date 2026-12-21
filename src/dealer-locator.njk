@@ -1393,6 +1393,14 @@
     .loc-submit { height: 48px; padding: 0 28px; border: 0; background: var(--ink-primary); color: #fff; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; }
     .loc-submit:hover { background: var(--accent-hover); }
     .loc-submit[aria-busy="true"] { opacity: .7; cursor: progress; }
+    .loc-combo { position: relative; }
+    .loc-combo input { width: 100%; box-sizing: border-box; }
+    .loc-suggest { position: absolute; z-index: 1200; top: calc(100% + 4px); left: 0; right: 0; margin: 0; padding: 4px 0; list-style: none; background: #fff; border: 1px solid var(--btn-border); box-shadow: 0 8px 24px rgba(35,28,22,.12); max-height: 320px; overflow-y: auto; }
+    .loc-suggest[hidden] { display: none; }
+    .loc-suggest li { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 0 14px; font-size: 16px; line-height: 24px; color: var(--ink-primary); cursor: pointer; }
+    .loc-suggest li b { font-weight: 600; }
+    .loc-suggest .loc-sug-st { font-size: 14px; color: var(--ink-muted); }
+    .loc-suggest li[aria-selected="true"], .loc-suggest li:hover { background: var(--bg-raised); }
     .loc-error { margin-top: 10px; display: flex; gap: 6px; font-size: 14px; line-height: 20px; color: #b42318; }
     .loc-error[hidden] { display: none; }
     .loc-tools { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 16px; }
@@ -1413,6 +1421,7 @@
     .loc-card-top { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
     .loc-card h3 { font-family: var(--font-display); font-size: 20px; line-height: 28px; font-weight: 700; }
     .loc-dist { flex: none; font-size: 14px; color: var(--ink-muted); }
+    .loc-far { margin-top: 12px; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--ink-primary); }
     .loc-badge { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 4px 10px; font-size: 13px; line-height: 18px; font-weight: 500; }
     .loc-badge svg { width: 16px; height: 16px; }
     .loc-badge--showroom { background: var(--accent-pale); color: var(--accent-hover); }
@@ -1527,14 +1536,15 @@
 <div class="loc-fields">
 <div class="loc-field loc-field--zip">
 <label for="loc-zip">{{ c.main.f3 | md | safe }}</label>
-<input aria-describedby="loc-error" autocapitalize="words" autocomplete="off" id="loc-zip" name="zip" placeholder="{{ c.main.f4 }}" spellcheck="false" type="text"/>
+<div class="loc-combo"><input aria-autocomplete="list" aria-controls="loc-suggest" aria-describedby="loc-error" aria-expanded="false" autocapitalize="words" autocomplete="off" id="loc-zip" name="zip" placeholder="{{ c.main.f4 }}" role="combobox" spellcheck="false" type="text"/>
+<ul class="loc-suggest" hidden="" id="loc-suggest" role="listbox" aria-label="Matching cities"></ul></div>
 </div>
 <div class="loc-field">
 <label for="loc-radius">{{ c.main.f5 | md | safe }}</label>
 <select id="loc-radius" name="radius">
 <option value="10">{{ c.main.f6 | md | safe }}</option>
-<option selected="" value="15">{{ c.main.f7 | md | safe }}</option>
-<option value="25">{{ c.main.f8 | md | safe }}</option>
+<option value="15">{{ c.main.f7 | md | safe }}</option>
+<option selected="" value="25">{{ c.main.f8 | md | safe }}</option>
 <option value="50">{{ c.main.f9 | md | safe }}</option>
 <option value="100">{{ c.main.f10 | md | safe }}</option>
 <option value="99999">{{ c.main.f11 | md | safe }}</option>
@@ -1717,6 +1727,7 @@
       'San Joaquin County': 'Sacramento Valley', 'Placer County': 'Sacramento Valley', 'Sutter County': 'Sacramento Valley',
       'Alameda County': 'Bay Area', 'Contra Costa County': 'Bay Area', 'San Francisco County': 'Bay Area',
       'San Mateo County': 'Bay Area', 'Santa Clara County': 'Bay Area', 'Sonoma County': 'Bay Area',
+      'Marin County': 'Bay Area', 'Napa County': 'Bay Area', 'Solano County': 'Bay Area',
       'Bexar County': 'South Texas', 'Comal County': 'South Texas', 'Kendall County': 'South Texas',
       'Medina County': 'South Texas', 'Atascosa County': 'South Texas'
     };
@@ -1802,6 +1813,7 @@
       li.innerHTML = '<div class="loc-card-top"><h3>' + esc(d.name) + '</h3>' +
         (d._distance != null ? '<span class="loc-dist">' + (d._distance < 10 ? d._distance.toFixed(1) : Math.round(d._distance)) + ' mi</span>' : '') + '</div>' +
         '<span class="loc-badge ' + (showroom ? 'loc-badge--showroom">' + I.store + 'Showroom available' : 'loc-badge--consult">' + I.car + 'In-home consultation') + '</span>' +
+        (d._beyond ? '<p class="loc-far">' + Math.round(d._distance) + ' miles away, farther than your ' + d._beyond + '-mile search.</p>' : '') +
         lines(d, m) +
         (d.serviceAreas && d.serviceAreas.length ? '<p class="loc-area">Service area: ' + esc(d.serviceAreas.join(', ')) + '</p>' : '');
       if (located) li.addEventListener('click', function (e) {
@@ -2007,10 +2019,14 @@
       if (search && search.outside) { render([], { region: null, label: searchLabel, gap: true, outside: true }); return; }
       var rad = parseFloat(radius.value), norcal = NORCAL_REGIONS.indexOf(region) > -1;
       var out = all.filter(function (d) {
-        d._distance = null;
+        d._distance = null; d._beyond = null;
         if (!typeOk(d)) return false;
-        if (norcal && d.name === NORCAL_PRIORITY_DEALER) return true;
         var located = d.lat != null && d.lng != null;
+        // Bay Home always shows for Bay Area and Sacramento searches. When it's past the chosen distance, its card says so.
+        if (norcal && d.name === NORCAL_PRIORITY_DEALER) {
+          if (search && located) { d._distance = miles(search.lat, search.lng, d.lat, d.lng); if (d._distance > rad) d._beyond = rad; }
+          return true;
+        }
         if (search) {
           if (located) { d._distance = miles(search.lat, search.lng, d.lat, d.lng); return d._distance <= rad; }
           return !!(region && d.serviceAreas && d.serviceAreas.indexOf(region) > -1);
@@ -2051,17 +2067,85 @@
     }
     // Turns "Irvine", "Irvine, CA" or "pasadena tx" into a key for data/cities.js.
     var STATE_WORDS = { ca: 'CA', california: 'CA', tx: 'TX', texas: 'TX' };
+    // Lowercase, no accents or periods, so "St. Helena", "la canada" and "La Cañada" all match the data's keys.
+    function normCity(q) { return q.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[.]/g, '').replace(/\s+/g, ' ').trim(); }
     function cityLookup(q) {
-      var t = q.toLowerCase().replace(/[.]/g, '').replace(/\s+/g, ' ').trim(), st = null;
+      var t = normCity(q), st = null;
       var m = t.match(/^(.*?)[,\s]+(ca|california|tx|texas)$/);
       if (m) { t = m[1].replace(/,$/, '').trim(); st = STATE_WORDS[m[2]]; }
       var c = window.ONYX_CITIES || {}, order = st ? [st] : ['CA', 'TX'];
       for (var i = 0; i < order.length; i++) {
         var hit = c[t + '|' + order[i]];
-        if (hit) return { hit: hit, name: t.replace(/\b\w/g, function (x) { return x.toUpperCase(); }) + ', ' + order[i] };
+        if (hit) return { hit: hit, name: (hit[3] || t.replace(/\b\w/g, function (x) { return x.toUpperCase(); })) + ', ' + order[i] };
       }
       return null;
     }
+    // City suggestions as you type. Cities closest to an Onyx dealer come first, so "San" offers nearby places, not alphabetical ones.
+    var suggest = $('loc-suggest'), sugItems = [], sugActive = -1, cityIndex = null;
+    function buildIndex() {
+      cityIndex = [];
+      var c = window.ONYX_CITIES || {};
+      Object.keys(c).forEach(function (k) { var p = k.split('|'); cityIndex.push({ key: p[0], st: p[1], v: c[k] }); });
+    }
+    function nearestDealer(v) {
+      var best = Infinity;
+      all.forEach(function (d) { if (d.lat != null && d.lng != null) { var m = miles(v[0], v[1], d.lat, d.lng); if (m < best) best = m; } });
+      return best;
+    }
+    function matches(q) {
+      var t = normCity(q), st = null, m = t.match(/^(.*?)[,\s]+(ca|california|tx|texas)$/);
+      if (m) { t = m[1].replace(/,$/, '').trim(); st = STATE_WORDS[m[2]]; }
+      if (t.length < 2 || /^\d/.test(t)) return [];
+      if (!cityIndex) buildIndex();
+      var starts = [], words = [];
+      cityIndex.forEach(function (e) {
+        if (e.v[4] || (st && e.st !== st)) return;
+        if (e.key.indexOf(t) === 0) starts.push(e);
+        else if (e.key.indexOf(' ' + t) > -1 || e.key.indexOf('-' + t) > -1) words.push(e);
+      });
+      function rank(list) {
+        list.forEach(function (e) { if (e.near == null) e.near = nearestDealer(e.v); });
+        return list.sort(function (a, b) { return (a.st === b.st ? 0 : a.st === 'CA' ? -1 : 1) || Math.round(a.near / 10) - Math.round(b.near / 10) || a.key.length - b.key.length || a.key.localeCompare(b.key); });
+      }
+      return rank(starts).concat(rank(words)).slice(0, 6);
+    }
+    function closeSuggest() { suggest.hidden = true; suggest.innerHTML = ''; sugItems = []; sugActive = -1; zip.setAttribute('aria-expanded', 'false'); zip.removeAttribute('aria-activedescendant'); }
+    function setActive(i) {
+      sugActive = i;
+      Array.prototype.forEach.call(suggest.children, function (li, k) { li.setAttribute('aria-selected', k === i ? 'true' : 'false'); });
+      if (i > -1) { zip.setAttribute('aria-activedescendant', 'loc-sug-' + i); suggest.children[i].scrollIntoView({ block: 'nearest' }); }
+      else zip.removeAttribute('aria-activedescendant');
+    }
+    function pick(i) {
+      var e = sugItems[i]; if (!e) return;
+      zip.value = e.v[3] + ', ' + e.st; closeSuggest();
+      if (form.requestSubmit) form.requestSubmit(); else form.dispatchEvent(new Event('submit', { cancelable: true }));
+    }
+    function openSuggest() {
+      sugItems = matches(zip.value);
+      if (!sugItems.length) { closeSuggest(); return; }
+      var t = zip.value.replace(/[,\s]+(ca|california|tx|texas)$/i, '').trim().toLowerCase();
+      suggest.innerHTML = '';
+      sugItems.forEach(function (e, i) {
+        var li = document.createElement('li'), name = e.v[3], at = name.toLowerCase().indexOf(t);
+        li.id = 'loc-sug-' + i; li.setAttribute('role', 'option'); li.setAttribute('aria-selected', 'false');
+        li.innerHTML = '<span class="loc-sug-name">' + (at > -1 && t ? esc(name.slice(0, at)) + '<b>' + esc(name.slice(at, at + t.length)) + '</b>' + esc(name.slice(at + t.length)) : esc(name)) + '</span><span class="loc-sug-st">' + e.st + '</span>';
+        li.addEventListener('mousedown', function (ev) { ev.preventDefault(); pick(i); });
+        suggest.appendChild(li);
+      });
+      suggest.hidden = false; zip.setAttribute('aria-expanded', 'true'); sugActive = -1;
+    }
+    zip.addEventListener('input', openSuggest);
+    zip.addEventListener('keydown', function (e) {
+      if (suggest.hidden) return;
+      if (e.key === 'ArrowDown') { e.preventDefault(); setActive((sugActive + 1) % sugItems.length); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(sugActive <= 0 ? sugItems.length - 1 : sugActive - 1); }
+      else if (e.key === 'Enter' && sugActive > -1) { e.preventDefault(); pick(sugActive); }
+      else if (e.key === 'Escape') { e.preventDefault(); closeSuggest(); }
+    });
+    zip.addEventListener('blur', function () { setTimeout(closeSuggest, 100); });
+    form.addEventListener('submit', closeSuggest);
+
     function geocode(q) {
       // California and Texas ZIP codes (data/zips.js) and cities (data/cities.js) are built in.
       // Onyx has no dealers anywhere else, so any other ZIP code returns no results without calling an outside service.
@@ -2101,7 +2185,7 @@
       }, { timeout: 8000 });
     });
     reset.addEventListener('click', function () {
-      zip.value = ''; search = null; searchRegion = null; searchLabel = ''; manualRegion = null; type.value = ''; radius.value = '15';
+      zip.value = ''; search = null; searchRegion = null; searchLabel = ''; manualRegion = null; type.value = ''; radius.value = '25';
       showError(''); apply(); zip.focus();
     });
 
