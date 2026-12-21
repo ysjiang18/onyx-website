@@ -55,60 +55,48 @@
     "f4": "Best for",
     "f5": "Simple light control in any room",
     "f6": "Features",
-    "roller_features": [
-      "Light filtering",
-      "Room darkening"
-    ],
+    "f7": "Light filtering",
+    "f8": "Room darkening",
     "f9": "/images/site/shade-zebra.webp",
     "f10": "Zebra shades in a living room",
     "f11": "Dual / Zebra",
     "f12": "Best for",
     "f13": "Switching between light and privacy",
     "f14": "Features",
-    "zebra_features": [
-      "Sheer and solid bands",
-      "Adjustable"
-    ],
+    "f15": "Sheer and solid bands",
+    "f16": "Adjustable",
     "f17": "/images/site/shade-honeycomb.webp",
     "f18": "Honeycomb shades in a home office",
     "f19": "Honeycomb",
     "f20": "Best for",
     "f21": "Bedrooms and rooms where you want to block out sound",
     "f22": "Features",
-    "honeycomb_features": [
-      "Insulating",
-      "Reduces noise"
-    ],
+    "f23": "Insulating",
+    "f24": "Reduces noise",
     "f25": "/images/site/shade-sheerview.webp",
     "f26": "Sheerview shades in a city living room",
     "f27": "Sheerview",
     "f28": "Best for",
     "f29": "Soft, filtered light with privacy",
     "f30": "Features",
-    "sheerview_features": [
-      "Diffused glow",
-      "Adjustable vanes"
-    ],
+    "f31": "Diffused glow",
+    "f32": "Adjustable vanes",
     "f33": "/images/site/shade-sunscreen.webp",
     "f34": "Sunscreen shade over a kitchen window",
     "f35": "Sunscreen",
     "f36": "Best for",
     "f37": "Rooms that get a lot of sun",
     "f38": "Features",
-    "sunscreen_features": [
-      "Choose your UV level",
-      "Keeps the view"
-    ],
+    "f39": "Choose your UV level",
+    "f40": "Keeps the view",
     "f41": "/images/site/shade-fabric-blinds.webp",
     "f42": "Fabric blinds in a bedroom",
     "f43": "Fabric Blinds",
     "f44": "Best for",
     "f45": "Adding warmth and texture",
     "f46": "Features",
-    "fabric_blinds_features": [
-      "Soft texture",
-      "Adjustable vanes"
-    ]
+    "f47": "Soft texture",
+    "f48": "Adjustable vanes"
   },
   "roller": {
     "f1": "Roller",
@@ -460,7 +448,7 @@
   },
   "dealer_path": {
     "f1": "For Dealers",
-    "f2": "Visit our showroom or sign up to carry Onyx shades.",
+    "f2": "Sign up to carry Onyx shades, or schedule a dealer visit to our showroom.",
     "f3": "Become a Dealer"
   }
 }
