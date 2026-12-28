@@ -6,7 +6,7 @@
     "dev": "tinacms dev -c \"eleventy --serve\"",
     "build": "node scripts/build.mjs",
     "build:site": "eleventy",
-    "check": "eleventy --quiet && node scripts/check-site.mjs",
+    "check": "eleventy --quiet && node scripts/seo.mjs && node scripts/check-site.mjs",
     "compare": "node scripts/compare.mjs"
   },
   "dependencies": {

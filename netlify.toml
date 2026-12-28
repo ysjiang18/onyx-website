@@ -24,3 +24,73 @@
   from = "/blog/shutter-shade-blog-1/tag/*"
   to = "/blog"
   status = 301
+
+# More old Odoo addresses that Google has indexed (from www.onyxshutters.com/sitemap.xml and Google results).
+# Each one points to the closest page on the new site, so its search ranking carries over.
+[[redirects]]
+  from = "/ai-training"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/portfolio"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/wall-panel"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/shop"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/shop/*"
+  to = "/"
+  status = 301
+[[redirects]]
+  from = "/terms"
+  to = "/privacy-policy"
+  status = 301
+# The thank-you screen after the contact form keeps the old address. Visitors see the contact page with its thank-you message.
+[[redirects]]
+  from = "/contactus-thank-you"
+  to = "/contact-us.html"
+  status = 200
+[[redirects]]
+  from = "/trade-accout"
+  to = "/window-treatment-dealers#apply"
+  status = 301
+[[redirects]]
+  from = "/trade-account"
+  to = "/window-treatment-dealers#apply"
+  status = 301
+[[redirects]]
+  from = "/find-a-dealer"
+  to = "/dealer-locator"
+  status = 301
+[[redirects]]
+  from = "/store/locator"
+  to = "/dealer-locator"
+  status = 301
+[[redirects]]
+  from = "/blog/shutter-shade-blog-1"
+  to = "/blog"
+  status = 301
+[[redirects]]
+  from = "/blog/shutter-shade-blog-1/feed"
+  to = "/blog"
+  status = 301
+[[redirects]]
+  from = "/blog/page/*"
+  to = "/blog"
+  status = 301
+[[redirects]]
+  from = "/blog/shutter-shade-blog-1/page/*"
+  to = "/blog"
+  status = 301
+
+# Keep the Tina editor out of search results
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

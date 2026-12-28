@@ -24,7 +24,8 @@
     "f22": "Privacy Policy",
     "f23": "/images/onyx-logo.svg",
     "f24": "Onyx home",
-    "f25": "<span>© 2026 Onyx. All Rights Reserved. </span>\n<span>Southern California Authorized Dealer Network</span>\n<span>Made in the USA </span>"
+    "f25": "<span>© 2026 Onyx. All Rights Reserved. </span>\n<span>Southern California Authorized Dealer Network</span>\n<span>Made in the USA </span>",
+    "f26": "About Us"
   },
   "main_nav": {
     "f1": "Shutters",
@@ -36,7 +37,8 @@
     "f7": "Contact",
     "f8": "Find a Dealer",
     "f9": "Become a Dealer",
-    "f10": "Sign In"
+    "f10": "Sign In",
+    "f11": "About Us"
   },
   "blog": {
     "backToBlog": "Back to blog",
@@ -46,5 +48,11 @@
     "keepReading": "Keep reading",
     "readArticle": "Read article",
     "allTopics": "All"
+  },
+  "utility_bar": {
+    "phone": "(626) 965-7773",
+    "phoneLink": "+16269657773",
+    "email": "info@onyxshutters.com",
+    "hours": "Monday through Friday, 8am to 5pm PST"
   }
 }

@@ -10,6 +10,9 @@ if (process.env.TINA_CLIENT_ID && process.env.TINA_TOKEN) {
 }
 run('npx @11ty/eleventy');
 
+// Clean links, sitemap.xml and robots.txt for search engines
+run('node scripts/seo.mjs');
+
 // Stop here if a page is broken. Netlify then keeps the last good version online.
 try { run('node scripts/check-site.mjs'); } catch { process.exit(1); }
 

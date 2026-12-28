@@ -123,7 +123,18 @@ export default defineConfig({
           { type: "string", name: "f22", label: "Link text: Privacy Policy", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "image", name: "f23", label: "Image: onyx-logo.svg" },
           { type: "string", name: "f24", label: "Image description: Onyx home" },
-          { type: "string", name: "f25", label: "Text: © 2026 Onyx. All Rights Reserved. Southern Calif...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } }
+          { type: "string", name: "f25", label: "Text: © 2026 Onyx. All Rights Reserved. Southern Calif...", description: "Contains HTML formatting. Edit the words, and keep the tags around them.", ui: { component: "textarea" } },
+          { type: "string", name: "f26", label: "Link text: About Us", description: "Footer, Company column. Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
+        ],
+      },
+      {
+        type: "object", name: "utility_bar", label: "Contact bar (top of every page)",
+        description: "Appears in: the thin bar above the menu on every page. Keep these the same as the Contact page.",
+        fields: [
+          { type: "string", name: "phone", label: "Phone number as shown", description: "For example (626) 965-7773." },
+          { type: "string", name: "phoneLink", label: "Phone number for tap-to-call", description: "Digits only with +1 in front, for example +16269657773." },
+          { type: "string", name: "email", label: "Email address" },
+          { type: "string", name: "hours", label: "Opening hours", description: "Hidden on phones to save space." }
         ],
       },
       {
@@ -133,13 +144,14 @@ export default defineConfig({
           { type: "string", name: "f1", label: "Link text: Shutters", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f2", label: "Link text: Indoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f3", label: "Link text: Outdoor Shades", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f4", label: "Link text: Why Onyx", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "f4", label: "Link text: Why Onyx (not shown; removed from the top menu)", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f5", label: "Link text: FAQ", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f6", label: "Link text: Blog", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f7", label: "Link text: Contact", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f8", label: "Link text: Find a Dealer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
           { type: "string", name: "f9", label: "Link text: Become a Dealer", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
-          { type: "string", name: "f10", label: "Link text: Sign In", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
+          { type: "string", name: "f10", label: "Link text: Sign In", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "f11", label: "Link text: About Us", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
         ],
       },
       {
@@ -2255,6 +2267,91 @@ export default defineConfig({
           { type: "string", name: "f9", label: "Link text: Apply to become a dealer" }
         ],
       }
+    ],
+  },
+  {
+    name: "page_about_us",
+    label: "Page: About Us",
+    path: "content/pages",
+    format: "json",
+    match: { include: "about-us" },
+    ui: { allowedActions: { create: false, delete: false } },
+    fields: [
+      {
+        type: "object", name: "head", label: "Search and browser tab",
+        description: "Appears in: Google results and the browser tab. Not shown on the page itself.",
+        fields: [
+          { type: "string", name: "title", label: "Browser tab and search title" },
+          { type: "string", name: "description", label: "Search description" }
+        ],
+      },
+      {
+        type: "object", name: "hero", label: "Top of page",
+        description: "Appears in: the heading, intro, three facts and photo at the top of the About page.",
+        fields: [
+          { type: "string", name: "heading", label: "Heading", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "intro", label: "Intro", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "fact1", label: "Fact 1 (with a home icon)" },
+          { type: "string", name: "fact2", label: "Fact 2 (with a map pin icon)" },
+          { type: "string", name: "fact3", label: "Fact 3 (with a tools icon)" },
+          { type: "image", name: "photo", label: "Photo beside the heading" },
+          { type: "string", name: "photoAlt", label: "Photo description, for screen readers and Google" }
+        ],
+      },
+      {
+        type: "object", name: "start", label: "How we started",
+        description: "Appears in: the first section, with text on the left and a photo on the right.",
+        fields: [
+          { type: "string", name: "heading", label: "Heading", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "text1", label: "First paragraph", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "text2", label: "Second paragraph", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "image", name: "photo", label: "Photo", description: "Leave empty to show a placeholder box." },
+          { type: "string", name: "photoAlt", label: "Photo description, for screen readers and Google" },
+          { type: "string", name: "placeholder", label: "Placeholder text, shown when there is no photo" }
+        ],
+      },
+      {
+        type: "object", name: "today", label: "Growing into Onyx",
+        description: "Appears in: the second section, with a photo on the left and text on the right.",
+        fields: [
+          { type: "string", name: "heading", label: "Heading", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "text1", label: "First paragraph", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "text2", label: "Second paragraph", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "image", name: "photo", label: "Photo", description: "Leave empty to show a placeholder box." },
+          { type: "string", name: "photoAlt", label: "Photo description, for screen readers and Google" },
+          { type: "string", name: "placeholder", label: "Placeholder text, shown when there is no photo" }
+        ],
+      },
+      {
+        type: "object", name: "quote", label: "Founder quote",
+        description: "Appears in: the gray quote band in the middle of the page.",
+        fields: [
+          { type: "string", name: "text", label: "Quote", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "by", label: "Who said it", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } }
+        ],
+      },
+      {
+        type: "object", name: "family", label: "Still a family business",
+        description: "Appears in: the third section, with text on the left and a photo on the right.",
+        fields: [
+          { type: "string", name: "heading", label: "Heading", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "text1", label: "First paragraph", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "text2", label: "Second paragraph", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "image", name: "photo", label: "Photo", description: "Leave empty to show a placeholder box." },
+          { type: "string", name: "photoAlt", label: "Photo description, for screen readers and Google" },
+          { type: "string", name: "placeholder", label: "Placeholder text, shown when there is no photo" }
+        ],
+      },
+      {
+        type: "object", name: "cta", label: "Work with us",
+        description: "Appears in: the last section, above the footer.",
+        fields: [
+          { type: "string", name: "heading", label: "Heading", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "text", label: "Text", description: "Supports **bold**, _italic_ and [links](page.html).", ui: { component: "textarea" } },
+          { type: "string", name: "primary", label: "Orange button text (goes to Become a Dealer)" },
+          { type: "string", name: "secondary", label: "Outline button text (goes to Find a Dealer)" }
+        ],
+      },
     ],
   },
   {

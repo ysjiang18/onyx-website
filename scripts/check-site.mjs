@@ -116,7 +116,7 @@ function checkImages(page, $) {
 // ---------- 4. Key parts are in place ----------
 const EVERY_PAGE = { 'top menu': 'header.site-header #main-nav a', 'footer': 'footer.site-footer a', 'main heading': 'h1' };
 const KEY_PARTS = {
-  'index.html': { 'hero slideshow': '.stage .scene img', 'Find a Dealer button': '.stage a[href="dealer-locator.html"]', 'questions': '#faq button' },
+  'index.html': { 'hero slideshow': '.stage .scene img', 'Find a Dealer button': '.stage a[href^="dealer-locator"]', 'questions': '#faq button' },
   'shades.html': { 'shade cards': '#styles .sh-material', 'questions': '#faq button' },
   'shutters.html': { 'material cards': '#materials .sh-material', 'questions': '#faq button' },
   'outdoor-shades.html': { 'use case photos': '#spaces img' },

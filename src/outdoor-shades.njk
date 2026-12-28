@@ -919,6 +919,10 @@
     .wordmark img, .footer-logo img { height: auto; object-fit: contain; mix-blend-mode: multiply; }
     .wordmark img { width: 140px; }
     .footer-logo { display: flex; justify-content: center; margin-top: 72px; }
+    /* the logo leads the footer in place of the tagline */
+    .footer-brand { display: inline-block; padding: 8px 0; }
+    .footer-brand img { display: block; width: 220px; max-width: 100%; height: auto; mix-blend-mode: multiply; }
+    @media (max-width: 760px) { .footer-brand img { width: 180px; } }
     .footer-logo img { width: 280px; max-width: 100%; }
     @media (max-width: 760px) { .wordmark img { width: 120px; } .footer-logo { margin-top: 48px; } .footer-logo img { width: 220px; } }
 
@@ -1068,8 +1072,19 @@
     @media (max-width: 1100px) { .material-label { justify-content: center; } }
 
     /* Sticky header: stays at the top and gets shorter once the page is scrolled */
-    html { scroll-padding-top: 72px; }
+    html { scroll-padding-top: calc(72px + var(--ubar-h)); }
     .site-header { position: sticky; top: 0; z-index: 50; background: var(--bg-page); transition: padding 180ms ease; }
+    /* Contact bar: phone, email and hours above the menu, sticky with the header */
+    :root { --ubar-h: 40px; }
+    .utility-bar { position: sticky; top: 0; z-index: 51; height: var(--ubar-h); background: #fbf1ea; border-bottom: 1px solid #f1dccd; }
+    .ub-inner { display: flex; align-items: center; justify-content: flex-end; gap: 28px; height: 100%; padding: 0 var(--gutter); font-size: 14px; line-height: 20px; color: var(--ink-primary); }
+    .ub-item { display: inline-flex; align-items: center; gap: 8px; min-height: 100%; white-space: nowrap; color: inherit; text-decoration: none; }
+    a.ub-item:hover span { text-decoration: underline; text-underline-offset: 3px; }
+    .ub-icon { flex: none; }
+    .site-header { top: var(--ubar-h); }
+    @media (max-width: 1100px) { :root { --ubar-h: 44px; } }
+    @media (max-width: 640px) { .ub-hours { display: none; } .ub-inner { gap: 20px; } }
+
     .wordmark img { transition: width 180ms ease; }
     .site-header.is-scrolled { padding-top: 12px; padding-bottom: 12px; }
     .site-header.is-scrolled .wordmark img { width: 112px; }
@@ -1078,14 +1093,14 @@
     .btn-header-find { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 16px; margin-right: -12px; border: 1px solid var(--btn-border); font-size: 16px; line-height: 20px; color: var(--ink-primary); white-space: nowrap; transition: border-color 150ms ease; }
     .btn-header-find:hover { border-color: var(--ink-primary); }
     @media (max-width: 1180px) {
-      html { scroll-padding-top: 128px; }
+      html { scroll-padding-top: calc(128px + var(--ubar-h)); }
       .site-header.is-scrolled { padding-top: 10px; padding-bottom: 10px; }
-      .main-nav.is-open { max-height: calc(100vh - 140px); overflow-y: auto; }
+      .main-nav.is-open { max-height: calc(100vh - 140px - var(--ubar-h)); overflow-y: auto; }
     }
-    @media (min-width: 761px) and (max-width: 1180px) { html { scroll-padding-top: 72px; } }
+    @media (min-width: 761px) and (max-width: 1180px) { html { scroll-padding-top: calc(72px + var(--ubar-h)); } }
     /* Phones: Sign In lives in the menu so both buttons fit. While scrolled, the header keeps only Find a Dealer; the menu lists Become a Dealer and Sign In, since Find a Dealer is always in the header. */
     @media (max-width: 480px) {
-      html { scroll-padding-top: 72px; }
+      html { scroll-padding-top: calc(72px + var(--ubar-h)); }
       .site-header.is-scrolled { column-gap: 10px; }
       .site-header.is-scrolled .wordmark img { width: 92px; }
       .site-header.is-scrolled .header-right { order: 2; width: auto; }
@@ -1098,7 +1113,7 @@
       .site-header.is-scrolled .btn-header-find { flex: none; margin-right: 0; }
       .main-nav .nav-partner { display: block; }
     }
-    @media (max-width: 359px) { html { scroll-padding-top: 128px; } }
+    @media (max-width: 359px) { html { scroll-padding-top: calc(128px + var(--ubar-h)); } }
     @media (prefers-reduced-motion: reduce) { .site-header, .wordmark img { transition: none; } }
     /* Stacked on phones, the primary button still comes first */
     @media (max-width: 760px) { .spec-strip .action-lead { order: -1; } }
@@ -1296,7 +1311,7 @@
     .explorer .material-tab[aria-selected="true"], .line-section--raised .explorer .material-tab[aria-selected="true"] { background: var(--accent-pale); }
   
     /* ---- Shutters page ---- */
-    html { scroll-padding-top: 136px; }
+    html { scroll-padding-top: calc(136px + var(--ubar-h)); }
     .main-nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px; }
     .sh-intro { padding: 48px 0; }
     .sh-intro-grid { display: grid; grid-template-columns: 1fr 1.35fr; gap: 40px; align-items: center; }
@@ -1375,7 +1390,7 @@
   
     /* Side nav on wide screens; narrower screens keep the row of links under the header */
     @media (min-width: 1101px) {
-      html { scroll-padding-top: 92px; }
+      html { scroll-padding-top: calc(92px + var(--ubar-h)); }
       .sh-layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); column-gap: 48px; align-items: start; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 var(--gutter); }
       .sh-layout > section { grid-column: 2; }
       .sh-layout .container { max-width: none; padding: 0; }
@@ -1694,7 +1709,7 @@
 
       // Keeps the in-page links parked just under the header, whatever its height
       new ResizeObserver(function () {
-        document.documentElement.style.setProperty('--header-height', header.offsetHeight + 'px');
+        document.documentElement.style.setProperty('--header-height', (header.offsetHeight + ((document.querySelector('.utility-bar') || {}).offsetHeight || 0)) + 'px');
       }).observe(header, { box: 'border-box' });  // padding changes count too
     })();
   {% endraw %}</script>

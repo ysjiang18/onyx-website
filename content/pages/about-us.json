@@ -1,0 +1,49 @@
+{
+  "head": {
+    "title": "About Onyx: Family-Run Shutter & Shade Manufacturer | Onyx",
+    "description": "Meet the Lee family behind Onyx, a family-run manufacturer of custom shutters and shades in Walnut, California, since 2007."
+  },
+  "hero": {
+    "heading": "About Onyx",
+    "intro": "Onyx is a family-run shutter and shade manufacturer in Walnut, California. The Lee family started it in 2007, and we still run it the way we always have: every detail, thoughtfully considered.",
+    "photo": "/images/showroom/showroom-roller-samples.webp",
+    "photoAlt": "Roller shade samples on display in the Onyx showroom",
+    "fact1": "Family-owned since 2007",
+    "fact2": "Based in Walnut, California",
+    "fact3": "Shutters made locally"
+  },
+  "start": {
+    "heading": "How We Started",
+    "text1": "Onyx began in 2007 as TJE Shutters, a small retail store in a city just outside Los Angeles. The name came from the initials of the Lee family's three children.",
+    "text2": "In those early years, we served local homeowners one home at a time. We focused on careful craftsmanship, good service and quality that lasts.",
+    "photo": "/images/showroom/showroom-sample-books.webp",
+    "photoAlt": "Sample books for honeycomb shades and fabric blinds on a consultation table",
+    "placeholder": "Photo: an early TJE Shutters store or the Lee family's first shop"
+  },
+  "today": {
+    "heading": "Growing Into Onyx",
+    "text1": "As demand grew, we moved from retail to wholesale and built a wider network of dealers. We changed our name to Onyx to match the bigger role we'd grown into.",
+    "text2": "Today, we're one of the largest distributors in Southern California, with operations in Los Angeles and Orange County and dealers across California and beyond. We also make our own shutters locally now, which gives us more control over quality and lead times.",
+    "photo": "/images/showroom/showroom-shade-wall.webp",
+    "photoAlt": "Onyx showroom wall of shade and blind samples, with plantation shutters on a door in the back",
+    "placeholder": "Photo: the Onyx showroom or factory in Walnut"
+  },
+  "quote": {
+    "text": "“At the heart of what we do is craftsmanship. Every window covering we create is designed to elevate a room, not just today, but for years to come.”",
+    "by": "Steven Lee, Founder"
+  },
+  "family": {
+    "heading": "Still a Family Business",
+    "text1": "We've grown a lot since 2007, but Onyx is still owned by the Lee family, and our team is still small and close-knit.",
+    "text2": "We build relationships as carefully as we build our products. That means precision, integrity and high standards, and treating every dealer like a partner.",
+    "photo": "/images/showroom/showroom-outdoor-shade.webp",
+    "photoAlt": "Outdoor shade on a wood frame display, with plantation shutters in the back",
+    "placeholder": "Photo: the Lee family"
+  },
+  "cta": {
+    "heading": "Work With Us",
+    "text": "Onyx is sold through independent dealers. If you sell window treatments, we'd love to be your partner. If you're shopping for your home, a local Onyx dealer can help you choose, measure and install.",
+    "primary": "Become a Dealer",
+    "secondary": "Find a Dealer"
+  }
+}

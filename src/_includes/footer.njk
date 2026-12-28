@@ -1,7 +1,7 @@
 <footer class="site-footer container">
 <div class="footer-cols">
 <div>
-<p class="footer-tagline">{{ g.body.f6 | md | safe }}</p>
+<a{% if navf["index.html"] %} aria-current="{{ navf["index.html"] }}"{% endif %} href="{{ root }}index.html" class="footer-brand"><img alt="{{ g.body.f24 }}" height="119" src="{{ root }}{{ g.body.f23 | asset }}" width="322"/></a>
 </div>
 <div>
 <h3 class="footer-col-heading">{{ g.body.f7 | md | safe }}</h3>
@@ -14,6 +14,7 @@
 <div>
 <h3 class="footer-col-heading">{{ g.body.f11 | md | safe }}</h3>
 <ul class="footer-links">
+<li><a{% if navf["about-us.html"] %} aria-current="{{ navf["about-us.html"] }}"{% endif %} href="{{ root }}about-us.html">{{ g.body.f26 | md | safe }}</a></li>
 <li><a{% if navf["index.html#why-onyx"] %} aria-current="{{ navf["index.html#why-onyx"] }}"{% endif %} href='{{ "#why-onyx" if home else root + "index.html#why-onyx" }}'>{{ g.body.f12 | md | safe }}</a></li>
 <li><a{% if navf["faq.html"] %} aria-current="{{ navf["faq.html"] }}"{% endif %} href="{{ root }}faq.html">{{ g.body.f13 | md | safe }}</a></li>
 <li><a{% if navf["blog.html"] %} aria-current="{{ navf["blog.html"] }}"{% endif %} href="{{ root }}blog.html">{{ g.body.f14 | md | safe }}</a></li>
@@ -31,9 +32,6 @@
 <li><a{% if navf["privacy-policy.html"] %} aria-current="{{ navf["privacy-policy.html"] }}"{% endif %} href="{{ root }}privacy-policy.html">{{ g.body.f22 | md | safe }}</a></li>
 </ul>
 </div>
-</div>
-<div class="footer-logo">
-<a{% if navf["index.html"] %} aria-current="{{ navf["index.html"] }}"{% endif %} href="{{ root }}index.html" style="display:inline-block"><img alt="{{ g.body.f24 }}" height="119" src="{{ root }}{{ g.body.f23 | asset }}" width="322"/></a>
 </div>
 <div class="footer-legal">
 {{ g.body.f25 | safe }}
